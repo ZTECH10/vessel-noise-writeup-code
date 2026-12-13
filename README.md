@@ -21,7 +21,7 @@ below. Code: MIT (`LICENSE`). Data keep their own licences (`DATA_LICENCES.md`).
 | Ocean Networks Canada, Oceans 3.0 hydrophone audio and AIS logs 2016–2017 | https://doi.org/10.17616/R3RW43 (CC BY 4.0; free account) | nothing to rerun here: the audio reaches us through VTUAD, and the AIS log was used once to audit VTUAD's labels (counts in `results/ais_audit_counts.json`) |
 | Global Fishing Watch `public-global-presence`, GFW API v3 | https://globalfishingwatch.org/our-apis/ (CC BY-NC 4.0, "Powered by Global Fishing Watch"); free API token | the AIS check, Figure 5d–e |
 | Natural Earth 1:10m coastline | public domain; extract shipped in `wu/` | maps |
-| Trained weights: 21 models | Hugging Face dataset, **link provided at the challenge close** (13 Dec 2026) | every step that runs a model |
+| Trained weights: 21 models | Hugging Face dataset: https://huggingface.co/datasets/mzidan000/vessel-writeup-weights | every step that runs a model |
 
 No South African AIS in training; Global Fishing Watch AIS used only to check results. No pretrained models. No step reads the
 challenge's `Test.csv`.

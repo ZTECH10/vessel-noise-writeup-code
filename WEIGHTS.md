@@ -10,7 +10,7 @@ They are hosted in one Hugging Face dataset, one folder per model:
 | 2 | `vessel_holdout/D50`, `D25` | fewer training vessels, round 0 with 50% / 25% of its training vessels (`colab/PREREGISTRATION_DOSE.md`; the 100% model is `F0`) | Table 2 |
 | 7 | `station_holdout/`: `R`, `S_richards_bay`, `S_st_croix_bird`, `S_st_francis`, `S_saldanha`, `S_fish_hoek`, `S_durban` | leave-station-out: reference and one model per left-out station group (`colab/PREREGISTRATION_STATION.md`) | Section 4, Figure 2 |
 
-The link is given at the challenge close (13 December 2026). In the dataset the folders sit under `G3/` (`G3/G3_s2` … `G3/G3_s9`),
+Link: https://huggingface.co/datasets/mzidan000/vessel-writeup-weights. In the dataset the folders sit under `G3/` (`G3/G3_s2` … `G3/G3_s9`),
 `vessel_holdout/` (`F0`–`F3`, `D50`, `D25`) and `station_holdout/` (`R`, `S_*`). The analysis steps expect `weights/G3_sN/model.pt`:
 
     mkdir -p weights
