@@ -1,0 +1,16 @@
+{
+ "gpu": "Tesla T4",
+ "win_per_s": 5618,
+ "size": "reduced",
+ "fixed": 600000,
+ "steps": 9375,
+ "folds": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "eval_every": 3125,
+ "projected_min": 74,
+ "made_utc": "2026-12-09T20:06:40.942789"
+}

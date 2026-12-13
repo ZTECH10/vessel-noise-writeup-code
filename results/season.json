@@ -1,0 +1,878 @@
+{
+ "label": "exploratory",
+ "stations": {
+  "01_Richards_Bay": {
+   "monthly": {
+    "1": {
+     "days": 47,
+     "obs_hours": 966.7333333333333,
+     "events": 19.0,
+     "proxy": 1281.0,
+     "events_per_obs_hour": 0.01965381697813944,
+     "proxy_per_obs_hour": 1.325081028894559
+    },
+    "2": {
+     "days": 60,
+     "obs_hours": 1188.65,
+     "events": 13.0,
+     "proxy": 1401.0,
+     "events_per_obs_hour": 0.010936777015942456,
+     "proxy_per_obs_hour": 1.1786480461027216
+    },
+    "3": {
+     "days": 63,
+     "obs_hours": 1431.4166666666667,
+     "events": 22.0,
+     "proxy": 1548.0,
+     "events_per_obs_hour": 0.015369389299644874,
+     "proxy_per_obs_hour": 1.0814461198113756
+    },
+    "4": {
+     "days": 70,
+     "obs_hours": 1601.7,
+     "events": 46.0,
+     "proxy": 2133.0,
+     "events_per_obs_hour": 0.028719485546606728,
+     "proxy_per_obs_hour": 1.3317100580633077
+    },
+    "5": {
+     "days": 81,
+     "obs_hours": 1851.9166666666667,
+     "events": 27.0,
+     "proxy": 1541.0,
+     "events_per_obs_hour": 0.014579489717859875,
+     "proxy_per_obs_hour": 0.8321108761193358
+    },
+    "6": {
+     "days": 68,
+     "obs_hours": 1555.0833333333333,
+     "events": 45.0,
+     "proxy": 2466.0,
+     "events_per_obs_hour": 0.02893735598306629,
+     "proxy_per_obs_hour": 1.5857671078720326
+    },
+    "7": {
+     "days": 93,
+     "obs_hours": 2110.0,
+     "events": 107.0,
+     "proxy": 2340.0,
+     "events_per_obs_hour": 0.05071090047393365,
+     "proxy_per_obs_hour": 1.1090047393364928
+    },
+    "8": {
+     "days": 64,
+     "obs_hours": 1428.9333333333334,
+     "events": 28.0,
+     "proxy": 1692.0,
+     "events_per_obs_hour": 0.019595035924232528,
+     "proxy_per_obs_hour": 1.1841000279929084
+    },
+    "9": {
+     "days": 51,
+     "obs_hours": 1207.35,
+     "events": 35.0,
+     "proxy": 1545.0,
+     "events_per_obs_hour": 0.028989108377852322,
+     "proxy_per_obs_hour": 1.2796620698223382
+    },
+    "10": {
+     "days": 45,
+     "obs_hours": 1053.6166666666666,
+     "events": 31.0,
+     "proxy": 852.0,
+     "events_per_obs_hour": 0.02942246547605866,
+     "proxy_per_obs_hour": 0.8086432446968379
+    },
+    "11": {
+     "days": 50,
+     "obs_hours": 1000.3166666666667,
+     "events": 28.0,
+     "proxy": 1246.0,
+     "events_per_obs_hour": 0.02799113614022226,
+     "proxy_per_obs_hour": 1.2456055582398906
+    },
+    "12": {
+     "days": 50,
+     "obs_hours": 1144.6833333333334,
+     "events": 29.0,
+     "proxy": 1564.0,
+     "events_per_obs_hour": 0.025334517552161442,
+     "proxy_per_obs_hour": 1.3663167397096723
+    }
+   },
+   "humpback_months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "fish_chorus_months": [],
+   "humpback_vs_other": {
+    "ev": {
+     "ratio": 1.7206316457510311,
+     "ci95": [
+      1.3466024620150996,
+      2.2093371316013806
+     ],
+     "days": [
+      371,
+      371
+     ],
+     "events": [
+      274,
+      156
+     ]
+    },
+    "proxy": {
+     "ratio": 1.0492632814071943,
+     "ci95": [
+      0.9672242876982201,
+      1.1291986498464401
+     ],
+     "days": [
+      371,
+      371
+     ],
+     "events": [
+      10141,
+      9468
+     ]
+    }
+   }
+  },
+  "02_Durban": {
+   "monthly": {
+    "10": {
+     "days": 4,
+     "obs_hours": 96.0,
+     "events": 1.0,
+     "proxy": 71.0,
+     "events_per_obs_hour": 0.010416666666666666,
+     "proxy_per_obs_hour": 0.7395833333333334
+    },
+    "11": {
+     "days": 21,
+     "obs_hours": 504.0,
+     "events": 7.0,
+     "proxy": 505.0,
+     "events_per_obs_hour": 0.013888888888888888,
+     "proxy_per_obs_hour": 1.001984126984127
+    },
+    "12": {
+     "days": 6,
+     "obs_hours": 144.0,
+     "events": 6.0,
+     "proxy": 101.0,
+     "events_per_obs_hour": 0.041666666666666664,
+     "proxy_per_obs_hour": 0.7013888888888888
+    }
+   },
+   "humpback_months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "fish_chorus_months": [],
+   "humpback_vs_other": {
+    "ev": {
+     "ratio": 0.32,
+     "ci95": [
+      0.10278571428571429,
+      2.1659999999999946
+     ],
+     "days": [
+      25,
+      6
+     ],
+     "events": [
+      8,
+      6
+     ]
+    },
+    "proxy": {
+     "ratio": 1.3687128712871288,
+     "ci95": [
+      0.9886367270788913,
+      1.9613988816402608
+     ],
+     "days": [
+      25,
+      6
+     ],
+     "events": [
+      576,
+      101
+     ]
+    }
+   }
+  },
+  "03_Cape_Recife": {
+   "monthly": {
+    "3": {
+     "days": 19,
+     "obs_hours": 98.58333333333333,
+     "events": 0.0,
+     "proxy": 49.0,
+     "events_per_obs_hour": 0.0,
+     "proxy_per_obs_hour": 0.49704142011834324
+    }
+   },
+   "humpback_months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fish_chorus_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+   ],
+   "humpback_vs_other": {
+    "ev": null,
+    "proxy": null
+   },
+   "fish_chorus_vs_other": {
+    "ev": null,
+    "proxy": null
+   }
+  },
+  "04_Bird_Island": {
+   "monthly": {
+    "3": {
+     "days": 6,
+     "obs_hours": 71.66666666666667,
+     "events": 0.0,
+     "proxy": 178.0,
+     "events_per_obs_hour": 0.0,
+     "proxy_per_obs_hour": 2.483720930232558
+    },
+    "4": {
+     "days": 15,
+     "obs_hours": 173.41666666666666,
+     "events": 2.0,
+     "proxy": 438.0,
+     "events_per_obs_hour": 0.011532916866890919,
+     "proxy_per_obs_hour": 2.525708793849111
+    },
+    "5": {
+     "days": 7,
+     "obs_hours": 90.0,
+     "events": 0.0,
+     "proxy": 176.0,
+     "events_per_obs_hour": 0.0,
+     "proxy_per_obs_hour": 1.9555555555555555
+    },
+    "6": {
+     "days": 19,
+     "obs_hours": 246.25,
+     "events": 0.0,
+     "proxy": 372.0,
+     "events_per_obs_hour": 0.0,
+     "proxy_per_obs_hour": 1.5106598984771573
+    },
+    "7": {
+     "days": 5,
+     "obs_hours": 53.75,
+     "events": 1.0,
+     "proxy": 70.0,
+     "events_per_obs_hour": 0.018604651162790697,
+     "proxy_per_obs_hour": 1.302325581395349
+    },
+    "8": {
+     "days": 13,
+     "obs_hours": 150.0,
+     "events": 2.0,
+     "proxy": 229.0,
+     "events_per_obs_hour": 0.013333333333333334,
+     "proxy_per_obs_hour": 1.5266666666666666
+    },
+    "9": {
+     "days": 1,
+     "obs_hours": 6.0,
+     "events": 0.0,
+     "proxy": 13.0,
+     "events_per_obs_hour": 0.0,
+     "proxy_per_obs_hour": 2.1666666666666665
+    }
+   },
+   "humpback_months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fish_chorus_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+   ],
+   "humpback_vs_other": {
+    "ev": {
+     "ratio": 1.1022478070175439,
+     "ci95": [
+      0.0,
+      null
+     ],
+     "days": [
+      38,
+      28
+     ],
+     "events": [
+      3,
+      2
+     ]
+    },
+    "proxy": {
+     "ratio": 0.6346275252525253,
+     "ci95": [
+      0.5095938107165751,
+      0.758071972231638
+     ],
+     "days": [
+      38,
+      28
+     ],
+     "events": [
+      684,
+      792
+     ]
+    }
+   },
+   "fish_chorus_vs_other": {
+    "ev": {
+     "ratio": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "days": [
+      6,
+      60
+     ],
+     "events": [
+      0,
+      5
+     ]
+    },
+    "proxy": {
+     "ratio": 1.3766026444977961,
+     "ci95": [
+      1.139457999057066,
+      1.6856942285456504
+     ],
+     "days": [
+      6,
+      60
+     ],
+     "events": [
+      178,
+      1298
+     ]
+    }
+   }
+  },
+  "05_St_Croix_Island": {
+   "monthly": {
+    "4": {
+     "days": 25,
+     "obs_hours": 430.5833333333333,
+     "events": 17.0,
+     "proxy": 315.0,
+     "events_per_obs_hour": 0.039481323785562225,
+     "proxy_per_obs_hour": 0.7315657054383589
+    },
+    "5": {
+     "days": 76,
+     "obs_hours": 1300.4833333333333,
+     "events": 33.0,
+     "proxy": 648.0,
+     "events_per_obs_hour": 0.025375181022440376,
+     "proxy_per_obs_hour": 0.4982762818951928
+    },
+    "6": {
+     "days": 65,
+     "obs_hours": 972.8666666666667,
+     "events": 46.0,
+     "proxy": 721.0,
+     "events_per_obs_hour": 0.047282943877201396,
+     "proxy_per_obs_hour": 0.7411087507709175
+    },
+    "7": {
+     "days": 53,
+     "obs_hours": 637.0,
+     "events": 26.0,
+     "proxy": 323.0,
+     "events_per_obs_hour": 0.04081632653061224,
+     "proxy_per_obs_hour": 0.5070643642072213
+    },
+    "8": {
+     "days": 55,
+     "obs_hours": 654.0,
+     "events": 12.0,
+     "proxy": 426.0,
+     "events_per_obs_hour": 0.01834862385321101,
+     "proxy_per_obs_hour": 0.6513761467889908
+    },
+    "9": {
+     "days": 17,
+     "obs_hours": 181.45,
+     "events": 4.0,
+     "proxy": 113.0,
+     "events_per_obs_hour": 0.02204464039680353,
+     "proxy_per_obs_hour": 0.6227610912096997
+    }
+   },
+   "humpback_months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fish_chorus_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+   ],
+   "humpback_vs_other": {
+    "ev": {
+     "ratio": 1.2459234318663568,
+     "ci95": [
+      0.7733826736177459,
+      1.9800493907538723
+     ],
+     "days": [
+      190,
+      101
+     ],
+     "events": [
+      88,
+      50
+     ]
+    },
+    "proxy": {
+     "ratio": 1.1636793121899147,
+     "ci95": [
+      0.9770256870563726,
+      1.3858814292231794
+     ],
+     "days": [
+      190,
+      101
+     ],
+     "events": [
+      1583,
+      963
+     ]
+    }
+   },
+   "fish_chorus_vs_other": {
+    "ev": null,
+    "proxy": null
+   }
+  },
+  "06_Riy_Banks": {
+   "monthly": {
+    "3": {
+     "days": 10,
+     "obs_hours": 48.31666666666667,
+     "events": 0.0,
+     "proxy": 9.0,
+     "events_per_obs_hour": 0.0,
+     "proxy_per_obs_hour": 0.18627112797516385
+    },
+    "4": {
+     "days": 4,
+     "obs_hours": 20.15,
+     "events": 0.0,
+     "proxy": 3.0,
+     "events_per_obs_hour": 0.0,
+     "proxy_per_obs_hour": 0.14888337468982632
+    }
+   },
+   "humpback_months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fish_chorus_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+   ],
+   "humpback_vs_other": {
+    "ev": null,
+    "proxy": null
+   },
+   "fish_chorus_vs_other": {
+    "ev": null,
+    "proxy": {
+     "ratio": 1.251121076233184,
+     "ci95": null,
+     "days": [
+      10,
+      4
+     ]
+    }
+   }
+  },
+  "07_St_Francis": {
+   "monthly": {
+    "1": {
+     "days": 43,
+     "obs_hours": 253.16666666666666,
+     "events": 1.0,
+     "proxy": 456.0,
+     "events_per_obs_hour": 0.003949967083607637,
+     "proxy_per_obs_hour": 1.8011849901250823
+    },
+    "2": {
+     "days": 28,
+     "obs_hours": 164.83333333333334,
+     "events": 9.0,
+     "proxy": 134.0,
+     "events_per_obs_hour": 0.05460060667340748,
+     "proxy_per_obs_hour": 0.8129423660262891
+    },
+    "3": {
+     "days": 15,
+     "obs_hours": 90.01666666666667,
+     "events": 0.0,
+     "proxy": 7.0,
+     "events_per_obs_hour": 0.0,
+     "proxy_per_obs_hour": 0.07776337715237919
+    },
+    "4": {
+     "days": 32,
+     "obs_hours": 192.0,
+     "events": 4.0,
+     "proxy": 163.0,
+     "events_per_obs_hour": 0.020833333333333332,
+     "proxy_per_obs_hour": 0.8489583333333334
+    },
+    "5": {
+     "days": 43,
+     "obs_hours": 254.95,
+     "events": 6.0,
+     "proxy": 225.0,
+     "events_per_obs_hour": 0.02353402627966268,
+     "proxy_per_obs_hour": 0.8825259854873505
+    },
+    "6": {
+     "days": 29,
+     "obs_hours": 172.83333333333334,
+     "events": 4.0,
+     "proxy": 126.0,
+     "events_per_obs_hour": 0.02314368370298939,
+     "proxy_per_obs_hour": 0.7290260366441659
+    },
+    "7": {
+     "days": 39,
+     "obs_hours": 234.0,
+     "events": 11.0,
+     "proxy": 212.0,
+     "events_per_obs_hour": 0.04700854700854701,
+     "proxy_per_obs_hour": 0.905982905982906
+    },
+    "8": {
+     "days": 33,
+     "obs_hours": 191.33333333333334,
+     "events": 0.0,
+     "proxy": 200.0,
+     "events_per_obs_hour": 0.0,
+     "proxy_per_obs_hour": 1.0452961672473866
+    },
+    "9": {
+     "days": 40,
+     "obs_hours": 234.0,
+     "events": 4.0,
+     "proxy": 330.0,
+     "events_per_obs_hour": 0.017094017094017096,
+     "proxy_per_obs_hour": 1.4102564102564104
+    },
+    "10": {
+     "days": 62,
+     "obs_hours": 368.5833333333333,
+     "events": 8.0,
+     "proxy": 501.0,
+     "events_per_obs_hour": 0.02170472529957043,
+     "proxy_per_obs_hour": 1.359258421885598
+    },
+    "11": {
+     "days": 44,
+     "obs_hours": 261.0,
+     "events": 2.0,
+     "proxy": 270.0,
+     "events_per_obs_hour": 0.007662835249042145,
+     "proxy_per_obs_hour": 1.0344827586206897
+    },
+    "12": {
+     "days": 68,
+     "obs_hours": 408.0,
+     "events": 5.0,
+     "proxy": 543.0,
+     "events_per_obs_hour": 0.012254901960784314,
+     "proxy_per_obs_hour": 1.3308823529411764
+    }
+   },
+   "humpback_months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fish_chorus_months": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+   ],
+   "humpback_vs_other": {
+    "ev": {
+     "ratio": 0.8682675937068235,
+     "ci95": [
+      0.4386348811161752,
+      1.982490479019067
+     ],
+     "days": [
+      315,
+      161
+     ],
+     "events": [
+      34,
+      20
+     ]
+    },
+    "proxy": {
+     "ratio": 1.1314182678222091,
+     "ci95": [
+      0.9572906849679074,
+      1.3792837213534475
+     ],
+     "days": [
+      315,
+      161
+     ],
+     "events": [
+      2182,
+      985
+     ]
+    }
+   },
+   "fish_chorus_vs_other": {
+    "ev": {
+     "ratio": 0.7134360647057424,
+     "ci95": [
+      0.3516367595614674,
+      1.3950361663253943
+     ],
+     "days": [
+      260,
+      216
+     ],
+     "events": [
+      25,
+      29
+     ]
+    },
+    "proxy": {
+     "ratio": 1.2591692124180744,
+     "ci95": [
+      1.1016955649068843,
+      1.4564234756317267
+     ],
+     "days": [
+      260,
+      216
+     ],
+     "events": [
+      1911,
+      1256
+     ]
+    }
+   }
+  },
+  "09_Fish_Hoek": {
+   "monthly": {
+    "1": {
+     "days": 15,
+     "obs_hours": 180.01666666666668,
+     "events": 2.0,
+     "proxy": 366.0,
+     "events_per_obs_hour": 0.011110082399777798,
+     "proxy_per_obs_hour": 2.033145079159337
+    },
+    "2": {
+     "days": 2,
+     "obs_hours": 19.666666666666668,
+     "events": 0.0,
+     "proxy": 40.0,
+     "events_per_obs_hour": 0.0,
+     "proxy_per_obs_hour": 2.0338983050847457
+    },
+    "9": {
+     "days": 22,
+     "obs_hours": 291.0833333333333,
+     "events": 6.0,
+     "proxy": 600.0,
+     "events_per_obs_hour": 0.020612653879186947,
+     "proxy_per_obs_hour": 2.0612653879186946
+    },
+    "10": {
+     "days": 15,
+     "obs_hours": 179.86666666666667,
+     "events": 5.0,
+     "proxy": 289.0,
+     "events_per_obs_hour": 0.027798369162342476,
+     "proxy_per_obs_hour": 1.6067457375833951
+    },
+    "11": {
+     "days": 14,
+     "obs_hours": 165.23333333333332,
+     "events": 7.0,
+     "proxy": 272.0,
+     "events_per_obs_hour": 0.042364333266088364,
+     "proxy_per_obs_hour": 1.646156949768005
+    },
+    "12": {
+     "days": 5,
+     "obs_hours": 60.05,
+     "events": 3.0,
+     "proxy": 131.0,
+     "events_per_obs_hour": 0.04995836802664447,
+     "proxy_per_obs_hour": 2.181515403830142
+    }
+   },
+   "humpback_months": [
+    10,
+    11
+   ],
+   "fish_chorus_months": [],
+   "humpback_vs_other": {
+    "ev": {
+     "ratio": 1.7412080819788731,
+     "ci95": [
+      0.7176784855994546,
+      5.083188144723925
+     ],
+     "days": [
+      29,
+      44
+     ],
+     "events": [
+      12,
+      11
+     ]
+    },
+    "proxy": {
+     "ratio": 0.7875252912556161,
+     "ci95": [
+      0.655585472578723,
+      0.9372066140827056
+     ],
+     "days": [
+      29,
+      44
+     ],
+     "events": [
+      561,
+      1137
+     ]
+    }
+   }
+  },
+  "10_Sea_Point": {
+   "monthly": {
+    "10": {
+     "days": 3,
+     "obs_hours": 61.0,
+     "events": 1.0,
+     "proxy": 51.0,
+     "events_per_obs_hour": 0.01639344262295082,
+     "proxy_per_obs_hour": 0.8360655737704918
+    }
+   },
+   "humpback_months": [
+    10,
+    11
+   ],
+   "fish_chorus_months": [],
+   "humpback_vs_other": {
+    "ev": null,
+    "proxy": null
+   }
+  },
+  "13_Saldhana_Bay": {
+   "monthly": {
+    "3": {
+     "days": 22,
+     "obs_hours": 437.26666666666665,
+     "events": 5.0,
+     "proxy": 567.0,
+     "events_per_obs_hour": 0.011434669919195,
+     "proxy_per_obs_hour": 1.2966915688367129
+    },
+    "4": {
+     "days": 34,
+     "obs_hours": 682.1166666666667,
+     "events": 11.0,
+     "proxy": 766.0,
+     "events_per_obs_hour": 0.016126273609108902,
+     "proxy_per_obs_hour": 1.1229750531434017
+    },
+    "5": {
+     "days": 48,
+     "obs_hours": 1126.0,
+     "events": 9.0,
+     "proxy": 1616.0,
+     "events_per_obs_hour": 0.007992895204262877,
+     "proxy_per_obs_hour": 1.4351687388987566
+    }
+   },
+   "humpback_months": [
+    10,
+    11
+   ],
+   "fish_chorus_months": [],
+   "humpback_vs_other": {
+    "ev": null,
+    "proxy": null
+   }
+  }
+ }
+}

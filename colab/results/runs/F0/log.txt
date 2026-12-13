@@ -1,0 +1,56 @@
+{"recipe": "B2ma", "seed": 0, "model": "old2", "steps": 9375, "batch": 512, "lr": 0.002, "out": "/content/vessel_unseen/out/runs/F0", "val": ["/content/vessel_unseen/kit/data/val_B2.npz"], "eval_every": 3125, "w_cell": 0.5, "w_bce": 0.01, "compile": 0, "fixed": 600000, "oldtrain": 1, "prep": "/content/vessel_unseen/kit/data/prep.npz", "holdout_vessels": "/content/vessel_unseen/kit/data/folds.json", "fold": 0, "max_seconds": 0, "ckpt": "/content/vessel_unseen/out/runs/F0/ckpt.pt", "ckpt_min": 10.0, "kaggle_store": "", "kaggle_prefix": "f0", "kaggle_min": 15.0, "amp": "torch.float16", "dev": "cuda", "gpu": "Tesla T4", "nparam": 2887106, "n_pass_pool": 386, "n_excluded": 101}
+fixed set 600000 windows built in 0.0 min (share checksum 121354.119286)
+step 1  rmse_batch 0.3689  cell 0.6838  bce 0.701  lr 8.00e-05  665 win/s  nonfinite 0
+step 200  rmse_batch 0.1961  cell 0.2946  bce 0.515  lr 8.23e-04  5653 win/s  nonfinite 0
+step 400  rmse_batch 0.1396  cell 0.2119  bce 0.395  lr 1.90e-03  5696 win/s  nonfinite 0
+step 600  rmse_batch 0.0910  cell 0.1517  bce 0.386  lr 2.00e-03  5644 win/s  nonfinite 0
+THROUGHPUT 5621 win/s (659 steps in 60 s); this model needs 13.2 more min of training
+step 800  rmse_batch 0.0665  cell 0.1313  bce 0.317  lr 1.99e-03  5547 win/s  nonfinite 0
+step 1000  rmse_batch 0.0734  cell 0.1281  bce 0.353  lr 1.98e-03  5420 win/s  nonfinite 0
+step 1200  rmse_batch 0.0614  cell 0.1219  bce 0.333  lr 1.97e-03  5326 win/s  nonfinite 0
+step 1400  rmse_batch 0.0608  cell 0.1167  bce 0.342  lr 1.95e-03  5297 win/s  nonfinite 0
+step 1600  rmse_batch 0.0600  cell 0.1187  bce 0.268  lr 1.92e-03  5283 win/s  nonfinite 0
+step 1800  rmse_batch 0.0561  cell 0.1095  bce 0.318  lr 1.89e-03  5257 win/s  nonfinite 0
+step 2000  rmse_batch 0.0494  cell 0.1067  bce 0.263  lr 1.86e-03  5235 win/s  nonfinite 0
+step 2200  rmse_batch 0.0477  cell 0.1109  bce 0.254  lr 1.82e-03  5219 win/s  nonfinite 0
+step 2400  rmse_batch 0.0311  cell 0.1049  bce 0.269  lr 1.78e-03  5209 win/s  nonfinite 0
+step 2600  rmse_batch 0.0509  cell 0.1144  bce 0.275  lr 1.73e-03  5197 win/s  nonfinite 0
+step 2800  rmse_batch 0.0423  cell 0.1043  bce 0.240  lr 1.68e-03  5186 win/s  nonfinite 0
+step 3000  rmse_batch 0.0473  cell 0.1046  bce 0.229  lr 1.63e-03  5178 win/s  nonfinite 0
+EVAL step 3125 {"val_B2": 0.08586788922548294}
+step 3200  rmse_batch 0.0373  cell 0.1027  bce 0.194  lr 1.57e-03  5150 win/s  nonfinite 0
+step 3400  rmse_batch 0.0448  cell 0.1109  bce 0.202  lr 1.51e-03  5147 win/s  nonfinite 0
+step 3600  rmse_batch 0.0302  cell 0.0952  bce 0.265  lr 1.45e-03  5144 win/s  nonfinite 0
+step 3800  rmse_batch 0.0321  cell 0.0940  bce 0.214  lr 1.39e-03  5140 win/s  nonfinite 0
+step 4000  rmse_batch 0.0357  cell 0.0974  bce 0.239  lr 1.32e-03  5137 win/s  nonfinite 0
+step 4200  rmse_batch 0.0347  cell 0.0896  bce 0.228  lr 1.25e-03  5134 win/s  nonfinite 0
+step 4400  rmse_batch 0.0262  cell 0.0871  bce 0.223  lr 1.18e-03  5131 win/s  nonfinite 0
+step 4600  rmse_batch 0.0346  cell 0.0965  bce 0.221  lr 1.11e-03  5128 win/s  nonfinite 0
+step 4800  rmse_batch 0.0267  cell 0.0839  bce 0.204  lr 1.04e-03  5125 win/s  nonfinite 0
+step 5000  rmse_batch 0.0255  cell 0.0899  bce 0.182  lr 9.72e-04  5123 win/s  nonfinite 0
+step 5200  rmse_batch 0.0266  cell 0.0944  bce 0.233  lr 9.02e-04  5121 win/s  nonfinite 0
+step 5400  rmse_batch 0.0290  cell 0.0866  bce 0.209  lr 8.32e-04  5119 win/s  nonfinite 0
+step 5600  rmse_batch 0.0258  cell 0.1036  bce 0.192  lr 7.63e-04  5117 win/s  nonfinite 0
+step 5800  rmse_batch 0.0287  cell 0.0909  bce 0.207  lr 6.95e-04  5115 win/s  nonfinite 0
+checkpoint step 5993 -> /content/vessel_unseen/out/runs/F0/ckpt.pt
+step 6000  rmse_batch 0.0232  cell 0.0813  bce 0.200  lr 6.28e-04  5112 win/s  nonfinite 0
+step 6200  rmse_batch 0.0238  cell 0.0855  bce 0.185  lr 5.64e-04  5111 win/s  nonfinite 0
+EVAL step 6250 {"val_B2": 0.0868750810623169}
+step 6400  rmse_batch 0.0307  cell 0.0921  bce 0.190  lr 5.02e-04  5100 win/s  nonfinite 0
+step 6600  rmse_batch 0.0244  cell 0.0833  bce 0.174  lr 4.42e-04  5099 win/s  nonfinite 0
+step 6800  rmse_batch 0.0216  cell 0.0868  bce 0.170  lr 3.85e-04  5099 win/s  nonfinite 0
+step 7000  rmse_batch 0.0242  cell 0.0887  bce 0.164  lr 3.31e-04  5098 win/s  nonfinite 0
+step 7200  rmse_batch 0.0185  cell 0.0853  bce 0.178  lr 2.80e-04  5097 win/s  nonfinite 0
+step 7400  rmse_batch 0.0190  cell 0.0814  bce 0.143  lr 2.33e-04  5097 win/s  nonfinite 0
+step 7600  rmse_batch 0.0190  cell 0.0831  bce 0.165  lr 1.89e-04  5097 win/s  nonfinite 0
+step 7800  rmse_batch 0.0226  cell 0.0966  bce 0.146  lr 1.50e-04  5097 win/s  nonfinite 0
+step 8000  rmse_batch 0.0196  cell 0.0901  bce 0.178  lr 1.15e-04  5098 win/s  nonfinite 0
+step 8200  rmse_batch 0.0158  cell 0.0754  bce 0.126  lr 8.45e-05  5098 win/s  nonfinite 0
+step 8400  rmse_batch 0.0185  cell 0.0882  bce 0.149  lr 5.84e-05  5097 win/s  nonfinite 0
+step 8600  rmse_batch 0.0185  cell 0.0833  bce 0.156  lr 3.70e-05  5096 win/s  nonfinite 0
+step 8800  rmse_batch 0.0186  cell 0.0885  bce 0.151  lr 2.04e-05  5095 win/s  nonfinite 0
+step 9000  rmse_batch 0.0171  cell 0.0829  bce 0.150  lr 8.70e-06  5094 win/s  nonfinite 0
+step 9200  rmse_batch 0.0171  cell 0.0811  bce 0.161  lr 1.89e-06  5093 win/s  nonfinite 0
+EVAL step 9375 {"val_B2": 0.09134305268526077}
+checkpoint step 9375 -> /content/vessel_unseen/out/runs/F0/ckpt.pt
+DONE 15.8 min (this session; nonfinite losses 0)

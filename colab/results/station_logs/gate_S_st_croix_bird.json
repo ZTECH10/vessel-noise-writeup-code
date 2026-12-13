@@ -1,0 +1,12 @@
+{
+ "name": "S_st_croix_bird",
+ "model": "/content/vessel_unseen/out/runs/S_st_croix_bird/model.pt",
+ "station_exclude": [
+  "04_Bird_Island",
+  "05_St_Croix_Island"
+ ],
+ "gate_rmse": 0.024296317249536514,
+ "threshold": 0.023790000000000002,
+ "passed": false,
+ "val_B2_all_stations": 0.02355029620230198
+}

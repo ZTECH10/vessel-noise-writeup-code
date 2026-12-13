@@ -1,0 +1,41 @@
+{
+ "pooled": {
+  "stations": [
+   "01_Richards_Bay",
+   "04_Bird_Island",
+   "05_St_Croix_Island",
+   "07_St_Francis",
+   "09_Fish_Hoek",
+   "13_Saldhana_Bay"
+  ],
+  "events": 675,
+  "power_by_weekend_drop": {
+   "0.1": 0.0685,
+   "0.2": 0.169,
+   "0.3": 0.396,
+   "0.4": 0.746,
+   "0.5": 0.9675,
+   "0.6": 0.999,
+   "0.7": 1.0,
+   "0.8": 1.0
+  },
+  "weekend_drop_detectable_80pct": 0.5
+ },
+ "Richards Bay": {
+  "stations": [
+   "01_Richards_Bay"
+  ],
+  "events": 430,
+  "power_by_weekend_drop": {
+   "0.1": 0.0805,
+   "0.2": 0.223,
+   "0.3": 0.533,
+   "0.4": 0.862,
+   "0.5": 0.988,
+   "0.6": 0.9995,
+   "0.7": 1.0,
+   "0.8": 1.0
+  },
+  "weekend_drop_detectable_80pct": 0.4
+ }
+}

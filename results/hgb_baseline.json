@@ -1,0 +1,24 @@
+{
+ "model": "HistGradientBoostingRegressor",
+ "sklearn": "1.10.0",
+ "features": 100,
+ "n_train": 20000,
+ "settings": {
+  "learning_rate": 0.1,
+  "max_iter": 500,
+  "n_iter_used": 186,
+  "max_leaf_nodes": 31,
+  "min_samples_leaf": 20,
+  "early_stopping": "10% of training mixtures",
+  "random_state": 0
+ },
+ "heldout_rmse": 0.176516187425138,
+ "heldout_ci_block": [
+  0.17188896911296941,
+  0.18298057698511958
+ ],
+ "heldout_rmse_no_ship": 0.15178684455376454,
+ "n_heldout": 20000,
+ "seconds": 1.5,
+ "peak_rss_mb": 1215.6
+}

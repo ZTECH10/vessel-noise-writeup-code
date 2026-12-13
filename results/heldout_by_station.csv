@@ -1,0 +1,14 @@
+kind,key,n,days,error,ci_lo,ci_hi,always_zero,threshold_tuned
+station,01_Richards_Bay,7877,113.0,0.0136,0.0122,0.0151,0.4118,0.4123
+station,02_Durban,810,4.0,0.0158,,,0.4151,0.27
+station,04_Bird_Island,802,11.0,0.0147,0.0123,0.0169,0.4042,0.289
+station,05_St_Croix_Island,2882,51.0,0.0143,0.0123,0.016,0.4085,0.263
+station,07_St_Francis,4493,67.0,0.0234,0.0195,0.027,0.3368,0.301
+station,09_Fish_Hoek,1274,9.0,0.0186,0.0145,0.0231,0.3486,0.309
+station,10_Sea_Point,524,3.0,0.0138,,,0.4167,0.2449
+station,13_Saldhana_Bay,1338,18.0,0.0167,0.0129,0.0208,0.4045,0.2711
+added share,none,6413,,0.0061,,,,0.3423
+added share,0-0.05,3143,,0.0106,,,,0.3731
+added share,0.05-0.2,2889,,0.0214,,,,0.3188
+added share,0.2-0.5,2821,,0.026,,,,0.3016
+added share,0.5-1,4734,,0.0205,,,,0.351

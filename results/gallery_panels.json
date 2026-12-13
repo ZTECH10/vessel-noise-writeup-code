@@ -1,0 +1,46 @@
+{
+ "cases": {
+  "a": [
+   "rise across bands",
+   "no model-free rise"
+  ],
+  "b": [
+   "rise in low bands",
+   "model-free rise"
+  ],
+  "c": [
+   "5 of 15 minutes observed",
+   "rise across bands"
+  ],
+  "d": [
+   "12 kHz unit, top bands blanked",
+   "rise in high bands"
+  ]
+ },
+ "gallery": {
+  "a": [
+   "rise across bands",
+   "no model-free rise"
+  ],
+  "b": [
+   "rise across bands",
+   "no model-free rise"
+  ],
+  "c": [
+   "rise in high bands",
+   "model-free rise"
+  ],
+  "d": [
+   "rise in low bands",
+   "no model-free rise"
+  ],
+  "e": [
+   "rise across bands",
+   "no model-free rise"
+  ],
+  "f": [
+   "rise in high bands",
+   "model-free rise"
+  ]
+ }
+}

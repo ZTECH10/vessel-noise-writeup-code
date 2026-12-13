@@ -1,0 +1,9 @@
+{
+ "name": "R",
+ "model": "/content/vessel_unseen/out/runs/R/model.pt",
+ "station_exclude": [],
+ "gate_rmse": 0.021903453394770622,
+ "threshold": 0.023790000000000002,
+ "passed": true,
+ "val_B2_all_stations": 0.021902291104197502
+}

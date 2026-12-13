@@ -1,0 +1,11 @@
+{
+ "name": "S_saldanha",
+ "model": "/content/vessel_unseen/out/runs/S_saldanha/model.pt",
+ "station_exclude": [
+  "13_Saldhana_Bay"
+ ],
+ "gate_rmse": 0.022745618596673012,
+ "threshold": 0.023790000000000002,
+ "passed": true,
+ "val_B2_all_stations": 0.02323387749493122
+}

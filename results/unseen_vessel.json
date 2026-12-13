@@ -1,0 +1,311 @@
+{
+ "source": "colab/results/results_pooled.json",
+ "run": {
+  "_source": "Platform, size and steps: colab/results/plan.json and the per-fold logs colab/results/runs/F*/log.txt (read again by scripts/32_unseen_adapter.py); gate values, val_B2 and held-out fractions are read from results_pooled.json and diag_f*.json. The fold-2 restart is visible in runs/F2/log.txt (a second start after the step-3,125 evaluation, before the first checkpoint).",
+  "platform": "Google Colab, NVIDIA T4, fp16 with gradient scaling",
+  "size": "reduced",
+  "fixed_windows": 600000,
+  "passes": 8,
+  "steps": 9375,
+  "batch": 512,
+  "folds": 4,
+  "seeds": "0-3 (one per fold)",
+  "unheard_vessels_per_fold": "25-26",
+  "unheard_vessels_total": 103,
+  "vessels_total": 172,
+  "gate_limit": 0.0238,
+  "fold2_note": "fold 2 was interrupted once at about step 3,125, before its first checkpoint, and retrained from scratch",
+  "weights": "the four fold models (11.6 MB each) are not in the repository; available on request and released with the code at the challenge close"
+ },
+ "plan": {
+  "gpu": "Tesla T4",
+  "win_per_s": 5618,
+  "size": "reduced",
+  "fixed": 600000,
+  "steps": 9375,
+  "folds": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "eval_every": 3125,
+  "projected_min": 74,
+  "made_utc": "2026-12-09T20:06:40.942789"
+ },
+ "logs": {
+  "0": {
+   "seed": 0,
+   "steps": 9375,
+   "batch": 512,
+   "fixed": 600000,
+   "amp": "torch.float16",
+   "gpu": "Tesla T4",
+   "starts": 1,
+   "minutes": [
+    "DONE 15.8 min (this session; nonfinite losses 0)"
+   ]
+  },
+  "1": {
+   "seed": 1,
+   "steps": 9375,
+   "batch": 512,
+   "fixed": 600000,
+   "amp": "torch.float16",
+   "gpu": "Tesla T4",
+   "starts": 1,
+   "minutes": [
+    "DONE 15.9 min (this session; nonfinite losses 0)"
+   ]
+  },
+  "2": {
+   "seed": 2,
+   "steps": 9375,
+   "batch": 512,
+   "fixed": 600000,
+   "amp": "torch.float16",
+   "gpu": "Tesla T4",
+   "starts": 2,
+   "minutes": [
+    "DONE 15.8 min (this session; nonfinite losses 0)"
+   ]
+  },
+  "3": {
+   "seed": 3,
+   "steps": 9375,
+   "batch": 512,
+   "fixed": 600000,
+   "amp": "torch.float16",
+   "gpu": "Tesla T4",
+   "starts": 1,
+   "minutes": [
+    "DONE 16.0 min (this session; nonfinite losses 0)"
+   ]
+  }
+ },
+ "heldout_frac_of_valB2": {
+  "1": 0.1829833984375,
+  "0": 0.193359375
+ },
+ "gate": [
+  {
+   "fold": 0,
+   "rmse": 0.022014673799276352,
+   "limit": 0.023790000000000002,
+   "passed": true,
+   "size": "reduced",
+   "valB2_all_clips": 0.0913378894329071
+  },
+  {
+   "fold": 1,
+   "rmse": 0.020175084471702576,
+   "limit": 0.023790000000000002,
+   "passed": true,
+   "size": "reduced",
+   "valB2_all_clips": 0.0856180414557457
+  },
+  {
+   "fold": 2,
+   "rmse": 0.021442115306854248,
+   "limit": 0.023790000000000002,
+   "passed": true,
+   "size": "reduced",
+   "valB2_all_clips": 0.07986166328191757
+  },
+  {
+   "fold": 3,
+   "rmse": 0.02346647158265114,
+   "limit": 0.023790000000000002,
+   "passed": true,
+   "size": "reduced",
+   "valB2_all_clips": 0.08539438247680664
+  }
+ ],
+ "folds_used": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "band": [
+  "0.0099-0.02",
+  "0.02-0.05"
+ ],
+ "n_windows": {
+  "a": 8364,
+  "c": 8343
+ },
+ "n_vessels_unheard": 98,
+ "n_vessels_trained": 164,
+ "clean": {
+  "decision": "thesis supported",
+  "det_trained": 0.8409851745576279,
+  "det_unheard": 0.6455711374805226,
+  "delta": 0.19541403707710525,
+  "delta_ci": [
+   0.15770043470540385,
+   0.23295934484132824
+  ],
+  "det_new_clip": 0.7007299270072993,
+  "new_clip_minus_unheard": 0.055158789526776664,
+  "new_clip_minus_unheard_ci": [
+   0.0009763480087613383,
+   0.1102214443263885
+  ],
+  "trained_minus_new_clip": 0.1402552475503286,
+  "trained_minus_new_clip_ci": [
+   0.09548876162756617,
+   0.18592645307774266
+  ],
+  "recordings_reading": "neither pattern"
+ },
+ "uncounted": {
+  "decision": "thesis supported",
+  "det_trained": 0.7945221721603035,
+  "det_unheard": 0.6432727704548153,
+  "delta": 0.15124940170548817,
+  "delta_ci": [
+   0.12077181428531232,
+   0.18354691561030684
+  ],
+  "det_new_clip": 0.689259877573734,
+  "new_clip_minus_unheard": 0.045987107118918624,
+  "new_clip_minus_unheard_ci": [
+   0.004348686065408178,
+   0.09036368102478042
+  ],
+  "trained_minus_new_clip": 0.10526229458656955,
+  "trained_minus_new_clip_ci": [
+   0.06951405542417645,
+   0.13961525806193995
+  ],
+  "recordings_reading": "memorisation of recordings supported"
+ },
+ "ais_flagged_included": {
+  "clean": {
+   "decision": "thesis supported",
+   "det_trained": 0.8443140794223827,
+   "det_unheard": 0.647702901004628,
+   "delta": 0.19661117841775466,
+   "delta_ci": [
+    0.1596357967694229,
+    0.2330506705570132
+   ],
+   "det_new_clip": 0.7007299270072993,
+   "new_clip_minus_unheard": 0.053027026002671285,
+   "new_clip_minus_unheard_ci": [
+    -0.0015550641854727733,
+    0.10735217960840049
+   ],
+   "trained_minus_new_clip": 0.14358415241508338,
+   "trained_minus_new_clip_ci": [
+    0.09905478550053003,
+    0.18992530606373395
+   ],
+   "recordings_reading": "neither pattern"
+  },
+  "uncounted": {
+   "decision": "thesis supported",
+   "det_trained": 0.797233995092572,
+   "det_unheard": 0.6467628312646763,
+   "delta": 0.15047116382789572,
+   "delta_ci": [
+    0.12097930463169718,
+    0.18162989976143548
+   ],
+   "det_new_clip": 0.689259877573734,
+   "new_clip_minus_unheard": 0.04249704630905771,
+   "new_clip_minus_unheard_ci": [
+    0.001431821486362725,
+    0.08598899165478831
+   ],
+   "trained_minus_new_clip": 0.10797411751883801,
+   "trained_minus_new_clip_ci": [
+    0.0723941560674228,
+    0.14221438902342598
+   ],
+   "recordings_reading": "memorisation of recordings supported"
+  }
+ },
+ "per_fold": {
+  "0": {
+   "delta": 0.2894290865305358,
+   "ci": [
+    0.18629826906548025,
+    0.39454802059021704
+   ],
+   "decision": "thesis supported",
+   "n_vessels_unheard": 26
+  },
+  "1": {
+   "delta": 0.19471526414937645,
+   "ci": [
+    0.12996722244113706,
+    0.262863603017529
+   ],
+   "decision": "thesis supported",
+   "n_vessels_unheard": 24
+  },
+  "2": {
+   "delta": 0.18732170269028658,
+   "ci": [
+    0.09888151798972268,
+    0.2733626934289424
+   ],
+   "decision": "thesis supported",
+   "n_vessels_unheard": 24
+  },
+  "3": {
+   "delta": 0.08843078594764942,
+   "ci": [
+    0.030102505679933746,
+    0.15155131220697882
+   ],
+   "decision": "inconclusive",
+   "n_vessels_unheard": 24
+  }
+ },
+ "rmse_band": {
+  "trained": 0.010916400696327025,
+  "new_clip": 0.015146018700483413,
+  "unheard": 0.016893776580694898,
+  "ratio_unheard": 1.5475592231035493,
+  "ratio_unheard_ci": [
+   1.4450289646613934,
+   1.6565777571431883
+  ]
+ },
+ "rmse_all_shares": {
+  "trained": 0.023482993879220156,
+  "new_clip": 0.20688299729212623,
+  "unheard": 0.2490821450386449,
+  "note": "n-weighted pool of by_share_bin RMSEs, all seven share bins, clean condition"
+ },
+ "mechanism_auc": {
+  "unheard": 0.5214178805962957,
+  "unheard_ci": [
+   0.3824877891267603,
+   0.6636487142211686
+  ],
+  "new_clip": 0.6168423241295883,
+  "new_clip_ci": [
+   0.5184711039261212,
+   0.7033304773910181
+  ]
+ },
+ "false_alarm": {
+  "nothing_added": 0.015970873786407765,
+  "nothing_added_ci": [
+   0.012067352666043031,
+   0.018218063393850337
+  ],
+  "nonship_only": 0.051553398058252424,
+  "nonship_only_ci": [
+   0.045901070266022206,
+   0.0559416838578219
+  ]
+ },
+ "decision": "thesis supported",
+ "rmse_unheard_vessel": 0.2490821450386449,
+ "rmse_trained_vessel": 0.023482993879220156
+}

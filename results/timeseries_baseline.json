@@ -1,0 +1,6 @@
+{
+ "baseline": "energy above the window floor, 80th percentile (tuned on training time)",
+ "median_baseline": 0.1546607579073312,
+ "median_network": 0.0004448564723134041,
+ "windows": 288
+}

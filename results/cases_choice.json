@@ -1,0 +1,26 @@
+{
+ "weak": {
+  "gallery_panel": "c",
+  "station": "01_Richards_Bay",
+  "recorder": "7005_Richards_Bay_7005.1.24000",
+  "t_start": "2023-07-20 21:29:00"
+ },
+ "interference?": {
+  "gallery_panel": "f",
+  "station": "04_Bird_Island",
+  "recorder": "URN.BirdIsland.2022_6509.1.24000",
+  "t_start": "2022-04-21 19:05:00"
+ },
+ "missing data": {
+  "gallery_panel": "i",
+  "station": "07_St_Francis",
+  "recorder": "SM2M_Cape_StFrancis_SM2M.1.48000",
+  "t_start": "2017-02-17 09:00:00"
+ },
+ "failure": {
+  "gallery_panel": "h",
+  "station": "05_St_Croix_Island",
+  "recorder": "URN_8321_8321.1.12000",
+  "t_start": "2025-07-14 00:45:00"
+ }
+}

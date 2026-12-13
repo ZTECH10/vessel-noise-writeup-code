@@ -1,0 +1,17 @@
+{
+ "_source": "Platform, size and steps: colab/results/plan.json and the per-fold logs colab/results/runs/F*/log.txt (read again by scripts/32_unseen_adapter.py); gate values, val_B2 and held-out fractions are read from results_pooled.json and diag_f*.json. The fold-2 restart is visible in runs/F2/log.txt (a second start after the step-3,125 evaluation, before the first checkpoint).",
+ "platform": "Google Colab, NVIDIA T4, fp16 with gradient scaling",
+ "size": "reduced",
+ "fixed_windows": 600000,
+ "passes": 8,
+ "steps": 9375,
+ "batch": 512,
+ "folds": 4,
+ "seeds": "0-3 (one per fold)",
+ "unheard_vessels_per_fold": "25-26",
+ "unheard_vessels_total": 103,
+ "vessels_total": 172,
+ "gate_limit": 0.0238,
+ "fold2_note": "fold 2 was interrupted once at about step 3,125, before its first checkpoint, and retrained from scratch",
+ "weights": "the four fold models (11.6 MB each) are not in the repository; available on request and released with the code at the challenge close"
+}

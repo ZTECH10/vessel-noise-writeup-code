@@ -1,0 +1,118 @@
+01_Richards_Bay | 201383949_Richards_Bay full {'windows': 32807, 'median_obs_per_window': 15.0, 'obs_days': 341.674, 'events': 327, 'runs': 285, 'proxy': 10285, 'events_per_24h_obs': 0.957, 'runs_per_24h_obs': 0.834, 'proxy_per_24h_obs': 30.102, 'events_per_window': 0.01, 'proxy_per_window': 0.314}
+01_Richards_Bay | 201383949_Richards_Bay 5on_15off (St Francis 2017-18) {'windows': 24603, 'median_obs_per_window': 5.0, 'obs_days': 85.427, 'events': 229, 'runs': 211, 'proxy': 1212, 'events_per_24h_obs': 2.681, 'runs_per_24h_obs': 2.47, 'proxy_per_24h_obs': 14.188, 'events_per_window': 0.009, 'proxy_per_window': 0.049}
+01_Richards_Bay | 201383949_Richards_Bay 13on_47off (Cape Recife, Riy Banks) {'windows': 8207, 'median_obs_per_window': 13.0, 'obs_days': 74.077, 'events': 43, 'runs': 42, 'proxy': 2226, 'events_per_24h_obs': 0.58, 'runs_per_24h_obs': 0.567, 'proxy_per_24h_obs': 30.05, 'events_per_window': 0.005, 'proxy_per_window': 0.271}
+01_Richards_Bay | 201383949_Richards_Bay 15on_45off (St Francis 2015) {'windows': 8207, 'median_obs_per_window': 15.0, 'obs_days': 85.474, 'events': 49, 'runs': 47, 'proxy': 2584, 'events_per_24h_obs': 0.573, 'runs_per_24h_obs': 0.55, 'proxy_per_24h_obs': 30.231, 'events_per_window': 0.006, 'proxy_per_window': 0.315}
+01_Richards_Bay | 201383949_Richards_Bay 5on_5off (Fish Hoek) {'windows': 24606, 'median_obs_per_window': 10.0, 'obs_days': 170.852, 'events': 267, 'runs': 251, 'proxy': 5648, 'events_per_24h_obs': 1.563, 'runs_per_24h_obs': 1.469, 'proxy_per_24h_obs': 33.058, 'events_per_window': 0.011, 'proxy_per_window': 0.23}
+02_Durban | 8230_ST600_8230.1.48000 full {'windows': 2976, 'median_obs_per_window': 15.0, 'obs_days': 31.0, 'events': 14, 'runs': 13, 'proxy': 677, 'events_per_24h_obs': 0.452, 'runs_per_24h_obs': 0.419, 'proxy_per_24h_obs': 21.839, 'events_per_window': 0.005, 'proxy_per_window': 0.227}
+02_Durban | 8230_ST600_8230.1.48000 5on_15off (St Francis 2017-18) {'windows': 2232, 'median_obs_per_window': 5.0, 'obs_days': 7.75, 'events': 13, 'runs': 13, 'proxy': 83, 'events_per_24h_obs': 1.677, 'runs_per_24h_obs': 1.677, 'proxy_per_24h_obs': 10.71, 'events_per_window': 0.006, 'proxy_per_window': 0.037}
+02_Durban | 8230_ST600_8230.1.48000 13on_47off (Cape Recife, Riy Banks) {'windows': 744, 'median_obs_per_window': 13.0, 'obs_days': 6.717, 'events': 4, 'runs': 4, 'proxy': 155, 'events_per_24h_obs': 0.596, 'runs_per_24h_obs': 0.596, 'proxy_per_24h_obs': 23.077, 'events_per_window': 0.005, 'proxy_per_window': 0.208}
+02_Durban | 8230_ST600_8230.1.48000 15on_45off (St Francis 2015) {'windows': 744, 'median_obs_per_window': 15.0, 'obs_days': 7.75, 'events': 4, 'runs': 4, 'proxy': 179, 'events_per_24h_obs': 0.516, 'runs_per_24h_obs': 0.516, 'proxy_per_24h_obs': 23.097, 'events_per_window': 0.005, 'proxy_per_window': 0.241}
+02_Durban | 8230_ST600_8230.1.48000 5on_5off (Fish Hoek) {'windows': 2232, 'median_obs_per_window': 10.0, 'obs_days': 15.5, 'events': 14, 'runs': 14, 'proxy': 388, 'events_per_24h_obs': 0.903, 'runs_per_24h_obs': 0.903, 'proxy_per_24h_obs': 25.032, 'events_per_window': 0.006, 'proxy_per_window': 0.174}
+13_Saldhana_Bay | ST300_5344_ST5344.1.96 full {'windows': 4065, 'median_obs_per_window': 15.0, 'obs_days': 42.3, 'events': 16, 'runs': 16, 'proxy': 1243, 'events_per_24h_obs': 0.378, 'runs_per_24h_obs': 0.378, 'proxy_per_24h_obs': 29.385, 'events_per_window': 0.004, 'proxy_per_window': 0.306}
+13_Saldhana_Bay | ST300_5344_ST5344.1.96 5on_15off (St Francis 2017-18) {'windows': 3048, 'median_obs_per_window': 5.0, 'obs_days': 10.583, 'events': 12, 'runs': 12, 'proxy': 126, 'events_per_24h_obs': 1.134, 'runs_per_24h_obs': 1.134, 'proxy_per_24h_obs': 11.906, 'events_per_window': 0.004, 'proxy_per_window': 0.041}
+13_Saldhana_Bay | ST300_5344_ST5344.1.96 13on_47off (Cape Recife, Riy Banks) {'windows': 1017, 'median_obs_per_window': 13.0, 'obs_days': 9.18, 'events': 6, 'runs': 6, 'proxy': 283, 'events_per_24h_obs': 0.654, 'runs_per_24h_obs': 0.654, 'proxy_per_24h_obs': 30.828, 'events_per_window': 0.006, 'proxy_per_window': 0.278}
+13_Saldhana_Bay | ST300_5344_ST5344.1.96 15on_45off (St Francis 2015) {'windows': 1017, 'median_obs_per_window': 15.0, 'obs_days': 10.591, 'events': 5, 'runs': 5, 'proxy': 320, 'events_per_24h_obs': 0.472, 'runs_per_24h_obs': 0.472, 'proxy_per_24h_obs': 30.214, 'events_per_window': 0.005, 'proxy_per_window': 0.315}
+13_Saldhana_Bay | ST300_5344_ST5344.1.96 5on_5off (Fish Hoek) {'windows': 3049, 'median_obs_per_window': 10.0, 'obs_days': 21.168, 'events': 17, 'runs': 16, 'proxy': 784, 'events_per_24h_obs': 0.803, 'runs_per_24h_obs': 0.756, 'proxy_per_24h_obs': 37.037, 'events_per_window': 0.006, 'proxy_per_window': 0.257}
+13_Saldhana_Bay | ST500_5350_ST500_5350. full {'windows': 4933, 'median_obs_per_window': 15.0, 'obs_days': 51.258, 'events': 22, 'runs': 21, 'proxy': 1706, 'events_per_24h_obs': 0.429, 'runs_per_24h_obs': 0.41, 'proxy_per_24h_obs': 33.283, 'events_per_window': 0.004, 'proxy_per_window': 0.346}
+13_Saldhana_Bay | ST500_5350_ST500_5350. 5on_15off (St Francis 2017-18) {'windows': 3688, 'median_obs_per_window': 5.0, 'obs_days': 12.806, 'events': 12, 'runs': 12, 'proxy': 216, 'events_per_24h_obs': 0.937, 'runs_per_24h_obs': 0.937, 'proxy_per_24h_obs': 16.868, 'events_per_window': 0.003, 'proxy_per_window': 0.059}
+13_Saldhana_Bay | ST500_5350_ST500_5350. 13on_47off (Cape Recife, Riy Banks) {'windows': 1231, 'median_obs_per_window': 13.0, 'obs_days': 11.109, 'events': 4, 'runs': 4, 'proxy': 377, 'events_per_24h_obs': 0.36, 'runs_per_24h_obs': 0.36, 'proxy_per_24h_obs': 33.936, 'events_per_window': 0.003, 'proxy_per_window': 0.306}
+13_Saldhana_Bay | ST500_5350_ST500_5350. 15on_45off (St Francis 2015) {'windows': 1234, 'median_obs_per_window': 15.0, 'obs_days': 12.826, 'events': 5, 'runs': 5, 'proxy': 418, 'events_per_24h_obs': 0.39, 'runs_per_24h_obs': 0.39, 'proxy_per_24h_obs': 32.591, 'events_per_window': 0.004, 'proxy_per_window': 0.339}
+13_Saldhana_Bay | ST500_5350_ST500_5350. 5on_5off (Fish Hoek) {'windows': 3700, 'median_obs_per_window': 10.0, 'obs_days': 25.66, 'events': 17, 'runs': 17, 'proxy': 1015, 'events_per_24h_obs': 0.663, 'runs_per_24h_obs': 0.663, 'proxy_per_24h_obs': 39.556, 'events_per_window': 0.005, 'proxy_per_window': 0.274}
+{
+ "5on_15off (St Francis 2017-18)": {
+  "ev": {
+   "ratio": 2.8071913431376765,
+   "ci95": [
+    2.408733624329327,
+    3.288321698908911
+   ]
+  },
+  "px": {
+   "ratio": 0.4706736851519317,
+   "ci95": [
+    0.4425791220361295,
+    0.49678962407944316
+   ]
+  },
+  "runs": {
+   "ratio": 2.96098674362245,
+   "ci95": [
+    2.5631016652048797,
+    3.489405182313474
+   ]
+  },
+  "days": 508
+ },
+ "13on_47off (Cape Recife, Riy Banks)": {
+  "ev": {
+   "ratio": 0.6936510489512898,
+   "ci95": [
+    0.5228303640995118,
+    0.8767588058679959
+   ]
+  },
+  "px": {
+   "ratio": 1.0082389505052427,
+   "ci95": [
+    0.9825060395664998,
+    1.0339173171906262
+   ]
+  },
+  "runs": {
+   "ratio": 0.7709897807249109,
+   "ci95": [
+    0.5401326901088105,
+    1.0084977060240499
+   ]
+  },
+  "days": 507
+ },
+ "15on_45off (St Francis 2015)": {
+  "ev": {
+   "ratio": 0.6644039128042037,
+   "ci95": [
+    0.5006828219777306,
+    0.8452272895551826
+   ]
+  },
+  "px": {
+   "ratio": 1.0059226847062095,
+   "ci95": [
+    0.9831250996115986,
+    1.0277858835300504
+   ]
+  },
+  "runs": {
+   "ratio": 0.7278063994371183,
+   "ci95": [
+    0.5278690186960295,
+    0.9302950911994727
+   ]
+  },
+  "days": 507
+ },
+ "5on_5off (Fish Hoek)": {
+  "ev": {
+   "ratio": 1.6618112093627107,
+   "ci95": [
+    1.4736355962287169,
+    1.8688427457715626
+   ]
+  },
+  "px": {
+   "ratio": 1.1261363846608181,
+   "ci95": [
+    1.1045492690374954,
+    1.148228162674226
+   ]
+  },
+  "runs": {
+   "ratio": 1.7786143720241012,
+   "ci95": [
+    1.5745442180953,
+    2.005249359799277
+   ]
+  },
+  "days": 508
+ }
+}

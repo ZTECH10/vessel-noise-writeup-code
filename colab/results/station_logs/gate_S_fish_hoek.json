@@ -1,0 +1,12 @@
+{
+ "name": "S_fish_hoek",
+ "model": "/content/vessel_unseen/out/runs/S_fish_hoek/model.pt",
+ "station_exclude": [
+  "09_Fish_Hoek",
+  "10_Sea_Point"
+ ],
+ "gate_rmse": 0.023008719086647034,
+ "threshold": 0.023790000000000002,
+ "passed": true,
+ "val_B2_all_stations": 0.02239467017352581
+}

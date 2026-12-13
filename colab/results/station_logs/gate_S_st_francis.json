@@ -1,0 +1,11 @@
+{
+ "name": "S_st_francis",
+ "model": "/content/vessel_unseen/out/runs/S_st_francis/model.pt",
+ "station_exclude": [
+  "07_St_Francis"
+ ],
+ "gate_rmse": 0.018058178946375847,
+ "threshold": 0.023790000000000002,
+ "passed": true,
+ "val_B2_all_stations": 0.028416654095053673
+}

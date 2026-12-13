@@ -1,0 +1,27 @@
+{
+ "fold": 1,
+ "model": "/content/vessel_unseen/out/runs/F1/model.pt",
+ "n": 8192,
+ "autocast_dtype": "torch.float16",
+ "frac_windows": {
+  "trained_only": 0.82080078125,
+  "unheard_vessel_c": 0.1043701171875,
+  "unheard_clip_b": 0.07861328125
+ },
+ "fp32": {
+  "all": 0.0856068804860115,
+  "trained_only": 0.019490549340844154,
+  "unheard_vessel_c": 0.20343467593193054,
+  "unheard_clip_b": 0.1898583620786667,
+  "mean_pred_minus_true_c": -0.11362206190824509
+ },
+ "autocast": {
+  "all": 0.08560171723365784,
+  "trained_only": 0.019487468525767326,
+  "unheard_vessel_c": 0.20342974364757538,
+  "unheard_clip_b": 0.18983809649944305,
+  "mean_pred_minus_true_c": -0.11361319571733475
+ },
+ "max_abs_diff_fp32_vs_autocast": 0.006119966506958008,
+ "val_B2_npz_first8192_fp32": 0.0856180414557457
+}

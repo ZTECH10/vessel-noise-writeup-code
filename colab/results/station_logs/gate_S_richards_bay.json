@@ -1,0 +1,11 @@
+{
+ "name": "S_richards_bay",
+ "model": "/content/vessel_unseen/out/runs/S_richards_bay/model.pt",
+ "station_exclude": [
+  "01_Richards_Bay"
+ ],
+ "gate_rmse": 0.02501649782061577,
+ "threshold": 0.023790000000000002,
+ "passed": false,
+ "val_B2_all_stations": 0.02477842941880226
+}

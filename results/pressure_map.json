@@ -1,0 +1,347 @@
+{
+ "total_sound": "L50 - L90 (dB) of the energy mean of the 63.1 and 125.9 Hz decidecade bands (MSFD D11C2), within each unit",
+ "floor_percentile": 80,
+ "stations": {
+  "01_Richards_Bay": {
+   "code": 1,
+   "heldout_windows": 10395,
+   "heldout_blocks": 19,
+   "heldout_days": 111,
+   "units": 3,
+   "total_sound_l50_minus_l90_db": 12.61180925752431,
+   "total_sound_ci95": [
+    5.515124873808593,
+    16.731910723140512
+   ],
+   "broadband_l50_minus_l90_db": 12.234747142650741,
+   "net_share_mean": 0.0005577150851340395,
+   "net_share_ci95": [
+    0.00035964881159173176,
+    0.0008075280991508112
+   ],
+   "energy_rule_share_mean": 0.376917924104208,
+   "energy_rule_share_ci95": [
+    0.3303379189188491,
+    0.41718871820157327
+   ],
+   "interval_over": "9-day blocks"
+  },
+  "02_Durban": {
+   "code": 2,
+   "heldout_windows": 384,
+   "heldout_blocks": 1,
+   "heldout_days": 4,
+   "units": 1,
+   "total_sound_l50_minus_l90_db": 6.500154361989786,
+   "total_sound_ci95": null,
+   "broadband_l50_minus_l90_db": 6.409971770061873,
+   "net_share_mean": 0.0005082912096098374,
+   "net_share_ci95": null,
+   "energy_rule_share_mean": 0.10297354422725546,
+   "energy_rule_share_ci95": null,
+   "interval_over": null
+  },
+  "04_Bird_Island": {
+   "code": 4,
+   "heldout_windows": 502,
+   "heldout_blocks": 2,
+   "heldout_days": 11,
+   "units": 1,
+   "total_sound_l50_minus_l90_db": 8.99741962282748,
+   "total_sound_ci95": [
+    6.454876992617772,
+    11.860955446260816
+   ],
+   "broadband_l50_minus_l90_db": 8.498104257317223,
+   "net_share_mean": 0.0004055311628658086,
+   "net_share_ci95": [
+    0.00011596820228880621,
+    0.0007240096512404333
+   ],
+   "energy_rule_share_mean": 0.3040971905049361,
+   "energy_rule_share_ci95": [
+    0.2541831514091194,
+    0.3524348873995358
+   ],
+   "interval_over": "days"
+  },
+  "05_St_Croix_Island": {
+   "code": 5,
+   "heldout_windows": 3001,
+   "heldout_blocks": 6,
+   "heldout_days": 51,
+   "units": 3,
+   "total_sound_l50_minus_l90_db": 4.387609830244645,
+   "total_sound_ci95": [
+    3.6339166877061224,
+    5.439735753955599
+   ],
+   "broadband_l50_minus_l90_db": 4.1154070382683745,
+   "net_share_mean": 0.0010478657283929074,
+   "net_share_ci95": [
+    0.0008500212484220161,
+    0.0013774203996755495
+   ],
+   "energy_rule_share_mean": 0.11901696420131568,
+   "energy_rule_share_ci95": [
+    0.09743906998715292,
+    0.14724150463926902
+   ],
+   "interval_over": "9-day blocks"
+  },
+  "07_St_Francis": {
+   "code": 7,
+   "heldout_windows": 3360,
+   "heldout_blocks": 9,
+   "heldout_days": 66,
+   "units": 1,
+   "total_sound_l50_minus_l90_db": 8.666843245847062,
+   "total_sound_ci95": [
+    6.3337386891774985,
+    11.154616381362752
+   ],
+   "broadband_l50_minus_l90_db": 8.074797576539197,
+   "net_share_mean": 0.001253468511925401,
+   "net_share_ci95": [
+    0.0007387839075956601,
+    0.0018489701736999148
+   ],
+   "energy_rule_share_mean": 0.1769011651165462,
+   "energy_rule_share_ci95": [
+    0.12910983469461684,
+    0.2456826860797347
+   ],
+   "interval_over": "9-day blocks"
+  },
+  "09_Fish_Hoek": {
+   "code": 9,
+   "heldout_windows": 576,
+   "heldout_blocks": 2,
+   "heldout_days": 8,
+   "units": 1,
+   "total_sound_l50_minus_l90_db": 5.50121517083663,
+   "total_sound_ci95": [
+    4.567251263414555,
+    6.158301730906849
+   ],
+   "broadband_l50_minus_l90_db": 5.464705375463922,
+   "net_share_mean": 0.0005411301015261216,
+   "net_share_ci95": [
+    0.0002770751833930558,
+    0.0008504489387865189
+   ],
+   "energy_rule_share_mean": 0.3048712942473893,
+   "energy_rule_share_ci95": [
+    0.28063745882257324,
+    0.3297496111591291
+   ],
+   "interval_over": "days"
+  },
+  "10_Sea_Point": {
+   "code": 10,
+   "heldout_windows": 244,
+   "heldout_blocks": 1,
+   "heldout_days": 3,
+   "units": 1,
+   "total_sound_l50_minus_l90_db": 10.468434051935297,
+   "total_sound_ci95": null,
+   "broadband_l50_minus_l90_db": 12.454214958099428,
+   "net_share_mean": 0.00020434998066270752,
+   "net_share_ci95": null,
+   "energy_rule_share_mean": 0.1295037685324207,
+   "energy_rule_share_ci95": null,
+   "interval_over": null
+  },
+  "13_Saldhana_Bay": {
+   "code": 13,
+   "heldout_windows": 1365,
+   "heldout_blocks": 2,
+   "heldout_days": 18,
+   "units": 2,
+   "total_sound_l50_minus_l90_db": 6.71531827585587,
+   "total_sound_ci95": [
+    5.348423489025885,
+    7.322911228369545
+   ],
+   "broadband_l50_minus_l90_db": 6.225916621070274,
+   "net_share_mean": 0.0005585262008006529,
+   "net_share_ci95": [
+    0.00037030618909382197,
+    0.000807435316024364
+   ],
+   "energy_rule_share_mean": 0.1535867181151649,
+   "energy_rule_share_ci95": [
+    0.13232474977217928,
+    0.17849549674971346
+   ],
+   "interval_over": "days"
+  }
+ },
+ "units": [
+  {
+   "station": "01_Richards_Bay",
+   "recorder": "201383949_Richards_Bay_201383949.1.24000",
+   "heldout_windows": 4680,
+   "heldout_minutes": 70190,
+   "l50_minus_l90_db": 20.34858056025842,
+   "broadband_l50_minus_l90_db": 19.95574423755805,
+   "net_share": 0.0004252490453596754,
+   "energy_rule_share": 0.37540766590829444
+  },
+  {
+   "station": "01_Richards_Bay",
+   "recorder": "5708_Richards_Bay_5708.1.24000",
+   "heldout_windows": 1799,
+   "heldout_minutes": 26624,
+   "l50_minus_l90_db": 6.4691120423212425,
+   "broadband_l50_minus_l90_db": 4.9753587241993955,
+   "net_share": 0.000976526568061715,
+   "energy_rule_share": 0.36181086151772907
+  },
+  {
+   "station": "01_Richards_Bay",
+   "recorder": "7005_Richards_Bay_7005.1.24000",
+   "heldout_windows": 3916,
+   "heldout_minutes": 58733,
+   "l50_minus_l90_db": 6.150351353427112,
+   "broadband_l50_minus_l90_db": 6.29834292630396,
+   "net_share": 0.0005236239738871387,
+   "energy_rule_share": 0.3856629736317746
+  },
+  {
+   "station": "02_Durban",
+   "recorder": "8230_ST600_8230.1.48000",
+   "heldout_windows": 384,
+   "heldout_minutes": 5760,
+   "l50_minus_l90_db": 6.500154361989786,
+   "broadband_l50_minus_l90_db": 6.409971770061873,
+   "net_share": 0.0005082912096098374,
+   "energy_rule_share": 0.10297354422725546
+  },
+  {
+   "station": "04_Bird_Island",
+   "recorder": "URN.BirdIsland.2022_6509.1.24000",
+   "heldout_windows": 502,
+   "heldout_minutes": 7525,
+   "l50_minus_l90_db": 8.99741962282748,
+   "broadband_l50_minus_l90_db": 8.498104257317223,
+   "net_share": 0.0004055311628658086,
+   "energy_rule_share": 0.3040971905049361
+  },
+  {
+   "station": "05_St_Croix_Island",
+   "recorder": "URN.BirdIsland.2022_6509.1.24000",
+   "heldout_windows": 480,
+   "heldout_minutes": 7200,
+   "l50_minus_l90_db": 5.622242830190359,
+   "broadband_l50_minus_l90_db": 5.28732488534034,
+   "net_share": 0.0006957833945664404,
+   "energy_rule_share": 0.14250897035765941
+  },
+  {
+   "station": "05_St_Croix_Island",
+   "recorder": "URN.StCroix.2022_6509.1.24000",
+   "heldout_windows": 913,
+   "heldout_minutes": 13695,
+   "l50_minus_l90_db": 4.939096697542226,
+   "broadband_l50_minus_l90_db": 4.845163372198684,
+   "net_share": 0.001004371936593663,
+   "energy_rule_share": 0.15386907354814183
+  },
+  {
+   "station": "05_St_Croix_Island",
+   "recorder": "URN_8321_8321.1.12000",
+   "heldout_windows": 1608,
+   "heldout_minutes": 24120,
+   "l50_minus_l90_db": 3.7059361052343007,
+   "broadband_l50_minus_l90_db": 3.3512353346160637,
+   "net_share": 0.0011776601016201553,
+   "energy_rule_share": 0.09221588286506115
+  },
+  {
+   "station": "07_St_Francis",
+   "recorder": "SM2M_Cape_StFrancis_SM2M.1.48000",
+   "heldout_windows": 3360,
+   "heldout_minutes": 23760,
+   "l50_minus_l90_db": 8.666843245847062,
+   "broadband_l50_minus_l90_db": 8.074797576539197,
+   "net_share": 0.001253468511925401,
+   "energy_rule_share": 0.1769011651165462
+  },
+  {
+   "station": "09_Fish_Hoek",
+   "recorder": "ST300_201650217_ST201650217.1.96000",
+   "heldout_windows": 576,
+   "heldout_minutes": 5762,
+   "l50_minus_l90_db": 5.50121517083663,
+   "broadband_l50_minus_l90_db": 5.464705375463922,
+   "net_share": 0.0005411301015261216,
+   "energy_rule_share": 0.3048712942473893
+  },
+  {
+   "station": "10_Sea_Point",
+   "recorder": "ST300_201650217_ST201650217.1.96000",
+   "heldout_windows": 244,
+   "heldout_minutes": 3660,
+   "l50_minus_l90_db": 10.468434051935297,
+   "broadband_l50_minus_l90_db": 12.454214958099428,
+   "net_share": 0.00020434998066270752,
+   "energy_rule_share": 0.1295037685324207
+  },
+  {
+   "station": "13_Saldhana_Bay",
+   "recorder": "ST300_5344_ST5344.1.96000",
+   "heldout_windows": 597,
+   "heldout_minutes": 8945,
+   "l50_minus_l90_db": 6.1630133594001535,
+   "broadband_l50_minus_l90_db": 6.215208015963356,
+   "net_share": 0.0005095680162428888,
+   "energy_rule_share": 0.15020397219507925
+  },
+  {
+   "station": "13_Saldhana_Bay",
+   "recorder": "ST500_5350_ST500_5350.1.48000",
+   "heldout_windows": 768,
+   "heldout_minutes": 11482,
+   "l50_minus_l90_db": 7.145588914916694,
+   "broadband_l50_minus_l90_db": 6.234259111288125,
+   "net_share": 0.0005965835395779773,
+   "energy_rule_share": 0.15621627451398146
+  }
+ ],
+ "spearman_stations": {
+  "total_vs_net": {
+   "rho": -0.3571428571428572,
+   "p": 0.3851206435562562,
+   "n": 8
+  },
+  "total_vs_rule": {
+   "rho": 0.4523809523809524,
+   "p": 0.2604047674368854,
+   "n": 8
+  },
+  "net_vs_rule": {
+   "rho": 0.04761904761904763,
+   "p": 0.9108491685195836,
+   "n": 8
+  }
+ },
+ "spearman_units": {
+  "total_vs_net": {
+   "rho": -0.5989010989010989,
+   "p": 0.03055411417293787,
+   "n": 13
+  },
+  "total_vs_rule": {
+   "rho": 0.24175824175824176,
+   "p": 0.4261755195945089,
+   "n": 13
+  },
+  "net_vs_rule": {
+   "rho": -0.08241758241758242,
+   "p": 0.788950927847518,
+   "n": 13
+  }
+ },
+ "note": "held-out time only; stations 3 (Cape Recife) and 6 (Riy Banks) have no held-out time"
+}

@@ -1,0 +1,474 @@
+{
+ "01_Richards_Bay": {
+  "code": 1,
+  "name": "Richards Bay",
+  "lat": -28.808731,
+  "lon": 32.089663,
+  "lat_alt": null,
+  "lon_alt": null,
+  "schedule_group": "continuous",
+  "recorders": 3,
+  "first": "2017-05-09",
+  "last": "2024-05-25",
+  "days": 742,
+  "windows": 66225,
+  "obs_hours": 16540.4,
+  "detections": {
+   "per_obs_hour": 0.025996952915286205,
+   "count": 430,
+   "obs_hours": 16540.4,
+   "day_clusters": 742,
+   "ci95": [
+    0.023136030558436837,
+    0.029128812072033987
+   ]
+  },
+  "detections_held_out": {
+   "per_obs_hour": 0.033944724102682795,
+   "count": 88,
+   "obs_hours": 2592.45,
+   "day_clusters": 111,
+   "ci95": [
+    0.024825611591589275,
+    0.043621510969994275
+   ]
+  },
+  "held_out_windows": 10395,
+  "proxy": {
+   "per_obs_hour": 1.1855215109670865,
+   "count": 19609,
+   "obs_hours": 16540.4,
+   "day_clusters": 742,
+   "ci95": [
+    1.1438472165705693,
+    1.2295014507343986
+   ]
+  },
+  "trimmed_rate_per_24h": 0.6239703369806245,
+  "untrimmed_rate_per_24h": 0.6239268699668691,
+  "l50_minus_l90_db": 11.894903448369144,
+  "l10_minus_l50_db": 12.533989317137776
+ },
+ "02_Durban": {
+  "code": 2,
+  "name": "Durban",
+  "lat": -29.90829,
+  "lon": 31.05867,
+  "lat_alt": null,
+  "lon_alt": null,
+  "schedule_group": "continuous",
+  "recorders": 1,
+  "first": "2025-10-28",
+  "last": "2025-12-06",
+  "days": 31,
+  "windows": 2976,
+  "obs_hours": 744.0,
+  "detections": {
+   "per_obs_hour": 0.01881720430107527,
+   "count": 14,
+   "obs_hours": 744.0,
+   "day_clusters": 31,
+   "ci95": [
+    0.009408602150537635,
+    0.02956989247311828
+   ]
+  },
+  "detections_held_out": {
+   "per_obs_hour": 0.0625,
+   "count": 6,
+   "obs_hours": 96.0,
+   "day_clusters": 4,
+   "ci95": null
+  },
+  "held_out_windows": 384,
+  "proxy": {
+   "per_obs_hour": 0.9099462365591398,
+   "count": 677,
+   "obs_hours": 744.0,
+   "day_clusters": 31,
+   "ci95": [
+    0.7634408602150538,
+    1.0685819892473118
+   ]
+  },
+  "trimmed_rate_per_24h": 0.4444444444444444,
+  "untrimmed_rate_per_24h": 0.45161290322580644,
+  "l50_minus_l90_db": 11.80330153379198,
+  "l10_minus_l50_db": 20.100518869507837
+ },
+ "03_Cape_Recife": {
+  "code": 3,
+  "name": "Cape Recife",
+  "lat": -34.049,
+  "lon": 25.709,
+  "lat_alt": null,
+  "lon_alt": null,
+  "schedule_group": "13 on / 47 off",
+  "recorders": 1,
+  "first": "2024-03-05",
+  "last": "2024-03-23",
+  "days": 19,
+  "windows": 455,
+  "obs_hours": 98.58333333333333,
+  "detections": {
+   "per_obs_hour": 0.0,
+   "count": 0,
+   "obs_hours": 98.58333333333333,
+   "day_clusters": 19,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "poisson_upper95": 0.030431107354184278
+  },
+  "detections_held_out": null,
+  "held_out_windows": 0,
+  "proxy": {
+   "per_obs_hour": 0.497041420118343,
+   "count": 49,
+   "obs_hours": 98.58333333333333,
+   "day_clusters": 19,
+   "ci95": [
+    0.2948153168417484,
+    0.7404902789518171
+   ]
+  },
+  "trimmed_rate_per_24h": 0.0,
+  "untrimmed_rate_per_24h": 0.0,
+  "l50_minus_l90_db": 9.278203723943122,
+  "l10_minus_l50_db": 14.013430398952721
+ },
+ "04_Bird_Island": {
+  "code": 4,
+  "name": "Bird Island",
+  "lat": -33.89823,
+  "lon": 26.29143,
+  "lat_alt": null,
+  "lon_alt": null,
+  "schedule_group": "continuous",
+  "recorders": 2,
+  "first": "2022-03-21",
+  "last": "2024-06-29",
+  "days": 66,
+  "windows": 3165,
+  "obs_hours": 791.0833333333334,
+  "detections": {
+   "per_obs_hour": 0.006320446644896239,
+   "count": 5,
+   "obs_hours": 791.0833333333334,
+   "day_clusters": 66,
+   "ci95": [
+    0.0012428761192371275,
+    0.01349865469045848
+   ]
+  },
+  "detections_held_out": {
+   "per_obs_hour": 0.03189368770764119,
+   "count": 4,
+   "obs_hours": 125.41666666666667,
+   "day_clusters": 11,
+   "ci95": [
+    0.005954198473282451,
+    0.06640101646067152
+   ]
+  },
+  "held_out_windows": 502,
+  "proxy": {
+   "per_obs_hour": 1.8657958495733697,
+   "count": 1476,
+   "obs_hours": 791.0833333333334,
+   "day_clusters": 66,
+   "ci95": [
+    1.6552024983677522,
+    2.0588692024912523
+   ]
+  },
+  "trimmed_rate_per_24h": null,
+  "untrimmed_rate_per_24h": 0.15169071947750973,
+  "l50_minus_l90_db": 8.878768956402723,
+  "l10_minus_l50_db": 13.29774220746008
+ },
+ "05_St_Croix_Island": {
+  "code": 5,
+  "name": "St Croix",
+  "lat": -33.82657,
+  "lon": 25.75107,
+  "lat_alt": null,
+  "lon_alt": null,
+  "schedule_group": "continuous",
+  "recorders": 3,
+  "first": "2022-04-05",
+  "last": "2025-09-20",
+  "days": 291,
+  "windows": 16707,
+  "obs_hours": 4176.383333333333,
+  "detections": {
+   "per_obs_hour": 0.033042943854930305,
+   "count": 138,
+   "obs_hours": 4176.383333333333,
+   "day_clusters": 291,
+   "ci95": [
+    0.025139106009320542,
+    0.041159027627238685
+   ]
+  },
+  "detections_held_out": {
+   "per_obs_hour": 0.07464178607130956,
+   "count": 56,
+   "obs_hours": 750.25,
+   "day_clusters": 51,
+   "ci95": [
+    0.047819046095219635,
+    0.10807236620434994
+   ]
+  },
+  "held_out_windows": 3001,
+  "proxy": {
+   "per_obs_hour": 0.6096183699612504,
+   "count": 2546,
+   "obs_hours": 4176.383333333333,
+   "day_clusters": 291,
+   "ci95": [
+    0.5581207085758206,
+    0.6629964185291626
+   ]
+  },
+  "trimmed_rate_per_24h": 0.9520958083832336,
+  "untrimmed_rate_per_24h": 0.7930306525183272,
+  "l50_minus_l90_db": 5.109849244059632,
+  "l10_minus_l50_db": 7.1051291295077945
+ },
+ "06_Riy_Banks": {
+  "code": 6,
+  "name": "Riy Banks",
+  "lat": -33.989,
+  "lon": 25.888,
+  "lat_alt": null,
+  "lon_alt": null,
+  "schedule_group": "13 on / 47 off",
+  "recorders": 1,
+  "first": "2024-03-05",
+  "last": "2024-04-05",
+  "days": 14,
+  "windows": 316,
+  "obs_hours": 68.46666666666667,
+  "detections": {
+   "per_obs_hour": 0.0,
+   "count": 0,
+   "obs_hours": 68.46666666666667,
+   "day_clusters": 14,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "poisson_upper95": 0.043816942551119765
+  },
+  "detections_held_out": null,
+  "held_out_windows": 0,
+  "proxy": {
+   "per_obs_hour": 0.17526777020447898,
+   "count": 12,
+   "obs_hours": 68.46666666666667,
+   "day_clusters": 14,
+   "ci95": [
+    0.07166746297181079,
+    0.3096832050966972
+   ]
+  },
+  "trimmed_rate_per_24h": null,
+  "untrimmed_rate_per_24h": 0.0,
+  "l50_minus_l90_db": 3.1697446399985267,
+  "l10_minus_l50_db": 7.885923823821287
+ },
+ "07_St_Francis": {
+  "code": 7,
+  "name": "St Francis",
+  "lat": -34.1245,
+  "lon": 24.9494,
+  "lat_alt": null,
+  "lon_alt": null,
+  "schedule_group": "duty-cycled: 15 on / 45 off (2015), 5 on / 15 off (2017-18)",
+  "recorders": 1,
+  "first": "2015-04-21",
+  "last": "2018-02-28",
+  "days": 476,
+  "windows": 27153,
+  "obs_hours": 2824.7166666666667,
+  "detections": {
+   "per_obs_hour": 0.01911696158316764,
+   "count": 54,
+   "obs_hours": 2824.7166666666667,
+   "day_clusters": 476,
+   "ci95": [
+    0.01346868423061676,
+    0.0257625392744681
+   ]
+  },
+  "detections_held_out": {
+   "per_obs_hour": 0.07070707070707075,
+   "count": 28,
+   "obs_hours": 396.0,
+   "day_clusters": 66,
+   "ci95": [
+    0.04040404040404042,
+    0.10612373737373737
+   ]
+  },
+  "held_out_windows": 3360,
+  "proxy": {
+   "per_obs_hour": 1.1211743950720727,
+   "count": 3167,
+   "obs_hours": 2824.7166666666667,
+   "day_clusters": 476,
+   "ci95": [
+    1.0381870187701305,
+    1.1983474323547874
+   ]
+  },
+  "trimmed_rate_per_24h": 0.4397006235877671,
+  "untrimmed_rate_per_24h": 0.45880707799602316,
+  "l50_minus_l90_db": 8.357873093597362,
+  "l10_minus_l50_db": 11.955044150809456
+ },
+ "09_Fish_Hoek": {
+  "code": 9,
+  "name": "Fish Hoek",
+  "lat": -34.14036,
+  "lon": 18.44275,
+  "lat_alt": null,
+  "lon_alt": null,
+  "schedule_group": "5 on / 5 off (Fish Hoek unit 201650217)",
+  "recorders": 2,
+  "first": "2016-09-13",
+  "last": "2021-09-28",
+  "days": 73,
+  "windows": 5261,
+  "obs_hours": 895.9166666666666,
+  "detections": {
+   "per_obs_hour": 0.025672030508789898,
+   "count": 23,
+   "obs_hours": 895.9166666666666,
+   "day_clusters": 73,
+   "ci95": [
+    0.014487134571971491,
+    0.037432596959743866
+   ]
+  },
+  "detections_held_out": {
+   "per_obs_hour": 0.06247830614370015,
+   "count": 6,
+   "obs_hours": 96.03333333333333,
+   "day_clusters": 8,
+   "ci95": [
+    0.02082971706300991,
+    0.11450381679389322
+   ]
+  },
+  "held_out_windows": 576,
+  "proxy": {
+   "per_obs_hour": 1.895265556692402,
+   "count": 1698,
+   "obs_hours": 895.9166666666666,
+   "day_clusters": 73,
+   "ci95": [
+    1.7544228200187064,
+    2.0383520349782094
+   ]
+  },
+  "trimmed_rate_per_24h": 0.662229214570979,
+  "untrimmed_rate_per_24h": 0.6161287322109571,
+  "l50_minus_l90_db": 5.388802315774663,
+  "l10_minus_l50_db": 10.126214845206725
+ },
+ "10_Sea_Point": {
+  "code": 10,
+  "name": "Sea Point",
+  "lat": -33.9195,
+  "lon": 18.3521,
+  "lat_alt": null,
+  "lon_alt": null,
+  "schedule_group": "continuous",
+  "recorders": 1,
+  "first": "2018-10-11",
+  "last": "2018-10-13",
+  "days": 3,
+  "windows": 244,
+  "obs_hours": 61.0,
+  "detections": {
+   "per_obs_hour": 0.01639344262295082,
+   "count": 1,
+   "obs_hours": 61.0,
+   "day_clusters": 3,
+   "ci95": null
+  },
+  "detections_held_out": {
+   "per_obs_hour": 0.01639344262295082,
+   "count": 1,
+   "obs_hours": 61.0,
+   "day_clusters": 3,
+   "ci95": null
+  },
+  "held_out_windows": 244,
+  "proxy": {
+   "per_obs_hour": 0.8360655737704918,
+   "count": 51,
+   "obs_hours": 61.0,
+   "day_clusters": 3,
+   "ci95": null
+  },
+  "trimmed_rate_per_24h": 0.0,
+  "untrimmed_rate_per_24h": 0.39344262295081966,
+  "l50_minus_l90_db": 12.454214958099428,
+  "l10_minus_l50_db": 10.751089329679743
+ },
+ "13_Saldhana_Bay": {
+  "code": 13,
+  "name": "Saldanha Bay",
+  "lat": -33.0472,
+  "lon": 17.9546,
+  "lat_alt": -33.08636,
+  "lon_alt": 17.89876,
+  "schedule_group": "continuous",
+  "recorders": 2,
+  "first": "2022-03-22",
+  "last": "2023-05-29",
+  "days": 104,
+  "windows": 8998,
+  "obs_hours": 2245.383333333333,
+  "detections": {
+   "per_obs_hour": 0.01113395634004587,
+   "count": 25,
+   "obs_hours": 2245.383333333333,
+   "day_clusters": 104,
+   "ci95": [
+    0.006870902767195516,
+    0.015848301494892504
+   ]
+  },
+  "detections_held_out": {
+   "per_obs_hour": 0.0146864444118079,
+   "count": 5,
+   "obs_hours": 340.45,
+   "day_clusters": 18,
+   "ci95": [
+    0.00325182543715618,
+    0.026294356854374545
+   ]
+  },
+  "held_out_windows": 1365,
+  "proxy": {
+   "per_obs_hour": 1.313361489871811,
+   "count": 2949,
+   "obs_hours": 2245.383333333333,
+   "day_clusters": 104,
+   "ci95": [
+    1.2221552197984324,
+    1.4077828132127448
+   ]
+  },
+  "trimmed_rate_per_24h": 0.20557812358048566,
+  "untrimmed_rate_per_24h": 0.2672149521611009,
+  "l50_minus_l90_db": 6.133898162878017,
+  "l10_minus_l50_db": 14.18875701764986
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "name": "S_durban",
+ "model": "/content/vessel_unseen/out/runs/S_durban/model.pt",
+ "station_exclude": [
+  "02_Durban"
+ ],
+ "gate_rmse": 0.023700127378106117,
+ "threshold": 0.023790000000000002,
+ "passed": true,
+ "val_B2_all_stations": 0.0223760437220335
+}

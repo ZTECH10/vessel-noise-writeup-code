@@ -1,0 +1,28 @@
+{'segments': 591, 'windows': 131500, 'windows_within_1h': 4212, 'windows_within_24h': 44403, 'rates': {'all': 0.5821570277180804, 'edge_1h': 0.2355751141066959, 'interior_1h': 0.5950308362334402, 'edge_24h': 0.5773370392703101, 'interior_24h': 0.5849668201610996}, 'hour_pct': {'untrimmed': {'peak_hour': 6, 'peak_pct': 0.9749052175482938, 'pct_06': 0.9749052175482938, 'median_pct': 0.47068947435382247}, 'trim_24h': {'peak_hour': 6, 'peak_pct': 0.8999181892555222, 'pct_06': 0.8999181892555222, 'median_pct': 0.5106643471750933}}}
+01_Richards_Bay      {'untrimmed': 0.624, 'trim_1h': 0.631, 'trim_24h': 0.624, 'edge_24h': 0.624, 'events': 430, 'events_trim_24h': 298, 'windows_trim_24h': 45899}
+02_Durban            {'untrimmed': 0.452, 'trim_1h': 0.454, 'trim_24h': 0.444, 'edge_24h': 0.5, 'events': 14, 'events_trim_24h': 12, 'windows_trim_24h': 2592}
+03_Cape_Recife       {'untrimmed': 0.0, 'trim_1h': 0.0, 'trim_24h': 0.0, 'edge_24h': 0.0, 'events': 0, 'events_trim_24h': 0, 'windows_trim_24h': 407}
+04_Bird_Island       {'untrimmed': 0.152, 'trim_1h': 0.167, 'trim_24h': nan, 'edge_24h': 0.152, 'events': 5, 'events_trim_24h': 0, 'windows_trim_24h': 0}
+05_St_Croix_Island   {'untrimmed': 0.793, 'trim_1h': 0.821, 'trim_24h': 0.952, 'edge_24h': 0.718, 'events': 138, 'events_trim_24h': 53, 'windows_trim_24h': 5344}
+06_Riy_Banks         {'untrimmed': 0.0, 'trim_1h': 0.0, 'trim_24h': nan, 'edge_24h': 0.0, 'events': 0, 'events_trim_24h': 0, 'windows_trim_24h': 0}
+07_St_Francis        {'untrimmed': 0.459, 'trim_1h': 0.462, 'trim_24h': 0.44, 'edge_24h': 0.586, 'events': 54, 'events_trim_24h': 45, 'windows_trim_24h': 23553}
+09_Fish_Hoek         {'untrimmed': 0.616, 'trim_1h': 0.623, 'trim_24h': 0.662, 'edge_24h': 0.463, 'events': 23, 'events_trim_24h': 19, 'windows_trim_24h': 4126}
+10_Sea_Point         {'untrimmed': 0.393, 'trim_1h': 0.421, 'trim_24h': 0.0, 'edge_24h': 0.444, 'events': 1, 'events_trim_24h': 0, 'windows_trim_24h': 28}
+13_Saldhana_Bay      {'untrimmed': 0.267, 'trim_1h': 0.285, 'trim_24h': 0.206, 'edge_24h': 0.35, 'events': 25, 'events_trim_24h': 11, 'windows_trim_24h': 5148}
+== untrimmed
+01_Richards_Bay | 201383949_Richards_Bay_201383949.1.24000   weekly p=0.720 holm=1.000 {'Mon': 0.936, 'Tue': 0.6, 'Wed': 0.661, 'Thu': 0.666, 'Fri': 0.569, 'Sat': 0.689, 'Sun': 0.786} | hourly p=0.001 holm=0.009 peak 06h r06=1.43 med=0.62
+01_Richards_Bay | 5708_Richards_Bay_5708.1.24000             weekly p=0.004 holm=0.036 {'Mon': 0.606, 'Tue': 0.604, 'Wed': 0.239, 'Thu': 0.408, 'Fri': 0.839, 'Sat': 0.66, 'Sun': 1.818} | hourly p=0.003 holm=0.018 peak 06h r06=3.08 med=0.67
+01_Richards_Bay | 7005_Richards_Bay_7005.1.24000             weekly p=0.115 holm=0.713 {'Mon': 0.643, 'Tue': 0.245, 'Wed': 0.443, 'Thu': 0.45, 'Fri': 0.706, 'Sat': 0.432, 'Sun': 0.8} | hourly p=0.078 holm=0.312 peak 05h r06=0.58 med=0.54
+04_Bird_Island | URN.BirdIsland.2022_6509.1.24000            weekly p=0.163 holm=0.814 {'Mon': 0.0, 'Tue': 0.0, 'Wed': 0.189, 'Thu': 0.674, 'Fri': 0.0, 'Sat': 0.167, 'Sun': 0.0} | hourly p=0.527 holm=1.000 peak 07h r06=0.00 med=0.00
+05_St_Croix_Island | URN.BirdIsland.2022_6509.1.24000        weekly p=0.275 holm=0.824 {'Mon': 0.0, 'Tue': 0.419, 'Wed': 0.8, 'Thu': 1.4, 'Fri': 0.4, 'Sat': 0.603, 'Sun': 0.489} | hourly p=0.615 holm=1.000 peak 13h r06=0.75 med=0.75
+05_St_Croix_Island | URN.StCroix.2022_6509.1.24000           weekly p=0.068 holm=0.543 {'Mon': 0.226, 'Tue': 0.0, 'Wed': 0.675, 'Thu': 0.0, 'Fri': 0.447, 'Sat': 1.471, 'Sun': 0.543} | hourly p=0.016 holm=0.080 peak 09h r06=0.48 med=0.00
+05_St_Croix_Island | URN_8321_8321.1.12000                   weekly p=0.165 holm=0.814 {'Mon': 1.818, 'Tue': 1.399, 'Wed': 1.241, 'Thu': 0.828, 'Fri': 1.006, 'Sat': 0.333, 'Sun': 0.545} | hourly p=0.001 holm=0.009 peak 11h r06=0.77 med=0.77
+07_St_Francis | SM2M_Cape_StFrancis_SM2M.1.48000             weekly p=0.681 holm=1.000 {'Mon': 0.321, 'Tue': 0.632, 'Wed': 0.638, 'Thu': 0.486, 'Fri': 0.384, 'Sat': 0.437, 'Sun': 0.162} | hourly p=0.002 holm=0.014 peak 09h r06=0.20 med=0.41
+09_Fish_Hoek | ST300_201650217_ST201650217.1.96000           weekly p=0.102 holm=0.713 {'Mon': 0.0, 'Tue': 1.25, 'Wed': 0.492, 'Thu': 1.033, 'Fri': 0.991, 'Sat': 0.2, 'Sun': 0.0} | hourly p=0.927 holm=1.000 peak 08h r06=0.69 med=0.70
+== trim_24h
+01_Richards_Bay | 201383949_Richards_Bay_201383949.1.24000   weekly p=0.307 holm=0.821 {'Mon': 1.123, 'Tue': 0.683, 'Wed': 0.559, 'Thu': 0.604, 'Fri': 0.626, 'Sat': 0.352, 'Sun': 0.647} | hourly p=0.020 holm=0.080 peak 12h r06=1.15 med=0.58
+01_Richards_Bay | 5708_Richards_Bay_5708.1.24000             weekly p=0.011 holm=0.066 {'Mon': 0.56, 'Tue': 0.505, 'Wed': 0.299, 'Thu': 0.469, 'Fri': 0.839, 'Sat': 0.546, 'Sun': 1.962} | hourly p=0.012 holm=0.060 peak 06h r06=2.75 med=0.63
+01_Richards_Bay | 7005_Richards_Bay_7005.1.24000             weekly p=0.274 holm=0.821 {'Mon': 0.578, 'Tue': 0.297, 'Wed': 0.465, 'Thu': 0.453, 'Fri': 0.79, 'Sat': 0.525, 'Sun': 0.815} | hourly p=0.039 holm=0.117 peak 05h r06=0.70 med=0.60
+05_St_Croix_Island | URN_8321_8321.1.12000                   weekly p=0.148 holm=0.739 {'Mon': 1.0, 'Tue': 1.375, 'Wed': 1.25, 'Thu': 1.0, 'Fri': 1.5, 'Sat': 0.0, 'Sun': 0.5} | hourly p=0.262 holm=0.523 peak 11h r06=0.87 med=0.86
+07_St_Francis | SM2M_Cape_StFrancis_SM2M.1.48000             weekly p=0.794 holm=0.821 {'Mon': 0.33, 'Tue': 0.412, 'Wed': 0.657, 'Thu': 0.503, 'Fri': 0.395, 'Sat': 0.5, 'Sun': 0.164} | hourly p=0.005 holm=0.030 peak 09h r06=0.23 med=0.47
+09_Fish_Hoek | ST300_201650217_ST201650217.1.96000           weekly p=0.150 holm=0.739 {'Mon': 0.0, 'Tue': 1.666, 'Wed': 0.567, 'Thu': 0.979, 'Fri': 0.992, 'Sat': 0.286, 'Sun': 0.0} | hourly p=0.983 holm=0.983 peak 09h r06=0.83 med=0.85

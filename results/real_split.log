@@ -1,0 +1,39 @@
+           station  windows  days  median_gap_min  median_obs_per_window  duty_cycle  events  rate_obs  rate_obs_lo  rate_obs_hi  rate_windows
+   01_Richards_Bay    66225   742            15.0                   15.0       0.362     430     0.624        0.555        0.699         0.623
+         02_Durban     2976    31            15.0                   15.0       0.775      14     0.452        0.226        0.710         0.452
+    03_Cape_Recife      455    19            60.0                   13.0       0.217       0     0.000        0.000        0.000         0.000
+    04_Bird_Island     3165    66            15.0                   15.0       0.194       5     0.152        0.029        0.314         0.152
+05_St_Croix_Island    16707   291            15.0                   15.0       0.093     138     0.793        0.607        1.008         0.793
+      06_Riy_Banks      316    14            60.0                   13.0       0.089       0     0.000        0.000        0.000         0.000
+     07_St_Francis    27153   476            20.0                    5.0       0.113      54     0.459        0.315        0.610         0.191
+      09_Fish_Hoek     5261    73            20.0                   10.0       0.082      23     0.616        0.352        0.866         0.420
+      10_Sea_Point      244     3            15.0                   15.0       0.984       1     0.393        0.000        1.043         0.393
+   13_Saldhana_Bay     8998   104            15.0                   15.0       0.619      25     0.267        0.164        0.387         0.267
+pooled 0.582
+{
+ "held-out blocks": {
+  "windows": 19827,
+  "stations": 8,
+  "share_median": 4.1335799323860556e-05,
+  "share_q999": 0.04894120039045505,
+  "share_max": 0.2001005858182907,
+  "share_gt_0_05": 20,
+  "events": 194,
+  "rate_obs": 1.0445082555635319,
+  "rate_obs_lo": 0.8543428226106229,
+  "rate_obs_hi": 1.253129505683327
+ },
+ "training blocks": {
+  "windows": 111673,
+  "stations": 9,
+  "share_median": 5.147456977283582e-05,
+  "share_q999": 0.0217592801004639,
+  "share_max": 0.11620141565799713,
+  "share_gt_0_05": 10,
+  "events": 496,
+  "rate_obs": 0.4962412283749045,
+  "rate_obs_lo": 0.4438224579743763,
+  "rate_obs_hi": 0.5510696820935075
+ }
+}
+{"01_Richards_Bay": {"held-out": {"windows": 10395, "days": 111, "obs_days": 108.01875, "events": 88, "rate_obs": 0.814673378464387, "rate_obs_lo": 0.5954173860449334, "rate_obs_hi": 1.0541462558365484}, "training": {"windows": 55830, "days": 631, "obs_days": 581.1645833333333, "events": 342, "rate_obs": 0.5884735749697985, "rate_obs_lo": 0.5146442554551821, "rate_obs_hi": 0.6699140854277518}}, "02_Durban": {"held-out": {"windows": 384, "days": 4, "obs_days": 4.0, "events": 6, "rate_obs": 1.5, "rate_obs_lo": 0.5, "rate_obs_hi": 2.5}, "training": {"windows": 2592, "days": 27, "obs_days": 27.0, "events": 8, "rate_obs": 0.2962962962962963, "rate_obs_lo": 0.1111111111111111, "rate_obs_hi": 0.5185185185185186}}, "03_Cape_Recife": {"training": {"windows": 455, "days": 19, "obs_days": 4.107638888888889, "events": 0, "rate_obs": 0.0, "rate_obs_lo": 0.0, "rate_obs_hi": 0.0}}, "04_Bird_Island": {"held-out": {"windows": 502, "days": 11, "obs_days": 5.225694444444445, "events": 4, "rate_obs": 0.7654485049833888, "rate_obs_lo": 0.0, "rate_obs_hi": 1.5401069518716577}, "training": {"windows": 2663, "days": 55, "obs_days": 27.73611111111111, "events": 1, "rate_obs": 0.03605408112168253, "rate_obs_lo": 0.0, "rate_obs_hi": 0.11457822926438406}}, "05_St_Croix_Island": {"held-out": {"windows": 3001, "days": 51, "obs_days": 31.260416666666668, "events": 56, "rate_obs": 1.7914028657114296, "rate_obs_lo": 1.1292363902082572, "rate_obs_hi": 2.556156605595511}, "training": {"windows": 13706, "days": 243, "obs_days": 142.75555555555556, "events": 82, "rate_obs": 0.5744084682440848, "rate_obs_lo": 0.4262837474963187, "rate_obs_hi": 0.7302821719898537}}, "06_Riy_Banks": {"training": {"windows": 316, "days": 14, "obs_days": 2.852777777777778, "events": 0, "rate_obs": 0.0, "rate_obs_lo": 0.0, "rate_obs_hi": 0.0}}, "07_St_Francis": {"held-out": {"windows": 3360, "days": 66, "obs_days": 16.5, "events": 28, "rate_obs": 1.6969696969696968, "rate_obs_lo": 0.9696969696969697, "rate_obs_hi": 2.6060606060606064}, "training": {"windows": 23793, "days": 410, "obs_days": 101.19652777777777, "events": 26, "rate_obs": 0.2569258112995203, "rate_obs_lo": 0.15897176186005094, "rate_obs_hi": 0.35753257367050073}}, "09_Fish_Hoek": {"held-out": {"windows": 576, "days": 8, "obs_days": 4.001388888888889, "events": 6, "rate_obs": 1.4994793474488024, "rate_obs_lo": 0.25, "rate_obs_hi": 2.748091603053435}, "training": {"windows": 4685, "days": 65, "obs_days": 33.328472222222224, "events": 17, "rate_obs": 0.5100743858479362, "rate_obs_lo": 0.28935178479148743, "rate_obs_hi": 0.7901357146543574}}, "10_Sea_Point": {"held-out": {"windows": 244, "days": 3, "obs_days": 2.5416666666666665, "events": 1, "rate_obs": 0.39344262295081966, "rate_obs_lo": 0.0, "rate_obs_hi": 1.0434782608695652}}, "13_Saldhana_Bay": {"held-out": {"windows": 1365, "days": 18, "obs_days": 14.185416666666667, "events": 5, "rate_obs": 0.35247466588338966, "rate_obs_lo": 0.13224704218916794, "rate_obs_hi": 0.6270063673780086}, "training": {"windows": 7633, "days": 86, "obs_days": 79.37222222222222, "events": 20, "rate_obs": 0.2519773220410163, "rate_obs_lo": 0.13616019252488107, "rate_obs_hi": 0.37476485531540643}}}

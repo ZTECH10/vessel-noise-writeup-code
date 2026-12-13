@@ -1,0 +1,67 @@
+{
+ "cpu": {
+  "device": "cpu",
+  "threads": 2,
+  "torch": "2.15.0",
+  "n_windows": 4096,
+  "models": 8,
+  "seconds": 135.6357983329799,
+  "windows_per_s_ensemble": 30.19851728187938,
+  "peak_rss_mb": 2335.09375,
+  "model_file_mb": [
+   11.566684,
+   11.566684,
+   11.566684,
+   11.566684,
+   11.566684,
+   11.566684,
+   11.566684,
+   11.566684
+  ],
+  "parameters": [
+   2887106,
+   2887106,
+   2887106,
+   2887106,
+   2887106,
+   2887106,
+   2887106,
+   2887106
+  ],
+  "peak_process_rss_MB_decimal": 2448.523264,
+  "gpu_driver_allocated_MB": null
+ },
+ "mps": {
+  "device": "mps",
+  "threads": 2,
+  "torch": "2.15.0",
+  "n_windows": 4096,
+  "models": 8,
+  "seconds": 13.87743316590786,
+  "windows_per_s_ensemble": 295.1554477713127,
+  "peak_rss_mb": 401.484375,
+  "peak_process_rss_MB_decimal": 420.98688,
+  "gpu_driver_allocated_MB": 3427.467264,
+  "model_file_mb": [
+   11.566684,
+   11.566684,
+   11.566684,
+   11.566684,
+   11.566684,
+   11.566684,
+   11.566684,
+   11.566684
+  ],
+  "parameters": [
+   2887106,
+   2887106,
+   2887106,
+   2887106,
+   2887106,
+   2887106,
+   2887106,
+   2887106
+  ]
+ },
+ "real_inference_log_last_line": "saved 131500 windows to results/real_windows_G3.parquet in 1056s"
+}

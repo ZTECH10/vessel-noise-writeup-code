@@ -1,0 +1,6 @@
+{
+ "n": 4096,
+ "models": 8,
+ "max_abs_diff_share": 3.0081719160079956e-07,
+ "max_abs_diff_evidence": 3.5762786865234375e-06
+}

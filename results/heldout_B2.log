@@ -1,0 +1,49 @@
+./.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1593: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a,
+base done 204s
+ablations done 741s
+{
+ "overall": {
+  "ensemble (8 models)": {
+   "rmse": 0.017026740262359088,
+   "ci95": [
+    0.016278055991008122,
+    0.017804236250914575
+   ]
+  },
+  "one model": {
+   "rmse": 0.018280366579771286,
+   "ci95": [
+    0.01756737379586152,
+    0.019018625350701847
+   ]
+  },
+  "baseline: zero": {
+   "rmse": 0.39126868315891516,
+   "ci95": [
+    0.3870103937117359,
+    0.3952901103707132
+   ]
+  },
+  "baseline: constant 0.243": {
+   "rmse": 0.30643947969506624,
+   "ci95": [
+    0.30401808777243955,
+    0.30886877227604076
+   ]
+  },
+  "baseline: energy above floor": {
+   "rmse": 0.5319362167629212,
+   "ci95": [
+    0.5280734064283293,
+    0.5359670312468398
+   ]
+  }
+ },
+ "auc_evidence": 0.9953435323808149,
+ "ablations": {
+  "low bands removed (<200 Hz)": 0.22424051246507704,
+  "high bands removed (>2 kHz)": 0.08124556651360548,
+  "minutes shuffled": 0.0269902228928066
+ }
+}

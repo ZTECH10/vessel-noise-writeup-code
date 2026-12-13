@@ -1,0 +1,4411 @@
+{
+ "credit": "Vessel presence: Global Fishing Watch, CC BY-NC 4.0 (public-global-presence v5.0, 4Wings API; https://globalfishingwatch.org/our-apis/)",
+ "attribution": "Copyright 2026, Global Fishing Watch, Inc., https://globalfishingwatch.org/our-apis/ (bibliography form, GFW API terms; year from the copyright notice on globalfishingwatch.org, read 2026-12-10). On graphics: \"Powered by Global Fishing Watch.\"",
+ "license": "CC BY-NC 4.0 (non-commercial use only)",
+ "prereg": "PREREG_GFW.md",
+ "departures": [
+  "Distinct vessels per day (P1 as first written) replaced by peak vessels in any hour: the API answers group-by VESSEL_ID/MMSI with HTTP 404 \"temporarily unavailable\" (PREREG_GFW.md amendment 1, before download).",
+  "Hourly presence pulled for every station, so E1 uses every recorder with >= 10 qualifying days, not only the best covered.",
+  "E3 risk ratio has a ceiling (>= 1 vessel within 5 km in ~93% of hours); post-hoc P-c added (amendment 2).",
+  "Post-hoc checks P-a to P-d (amendment 2) were written after the first run and are reported under post_hoc only."
+ ],
+ "dataset": {
+  "id": "public-global-presence:v5.0",
+  "coverage": "2012-01-01 to 2026-12-06",
+  "resolution": "hourly, 0.01 deg cells, group-by FLAG"
+ },
+ "settings": {
+  "min_observed_hours_per_day": 12,
+  "min_days_to_pool": 10,
+  "n_perm": 1999,
+  "n_boot": 2000,
+  "permutation": "presence shuffled among days of the same recorder and year-month",
+  "pooling": "weighted mean of within-recorder Spearman rho, weights = days; CI by station-cluster bootstrap",
+  "energy_rule_floor_percentile": 80,
+  "day": "UTC date = export-clock date (clock offset unverified; see E1)"
+ },
+ "coverage": {
+  "stations": 7,
+  "recorders": 14,
+  "station_days": 1107,
+  "recorder_days": 1107,
+  "recorders_pooled": 11
+ },
+ "confirmatory": {
+  "H1_A1_vs_P1_box10": {
+   "rho": -0.0055743431020690345,
+   "ci95": [
+    -0.08002425587377811,
+    0.20186388016276005
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.9075,
+   "perm_null_sd": 0.01910914339029438,
+   "decision": "inconclusive",
+   "per_recorder": [
+    {
+     "recorder": "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000",
+     "n_days": 343,
+     "rho": -0.0049,
+     "pooled": true,
+     "perm_p": 0.991,
+     "ci95_days": [
+      -0.1013,
+      0.1006
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.993
+    },
+    {
+     "recorder": "01_Richards_Bay|5708_Richards_Bay_5708.1.24000",
+     "n_days": 108,
+     "rho": 0.0306,
+     "pooled": true,
+     "perm_p": 0.215,
+     "ci95_days": [
+      -0.1493,
+      0.212
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.7883
+    },
+    {
+     "recorder": "01_Richards_Bay|7005_Richards_Bay_7005.1.24000",
+     "n_days": 243,
+     "rho": -0.1936,
+     "pooled": true,
+     "perm_p": 0.993,
+     "ci95_days": [
+      -0.3282,
+      -0.0571
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.993
+    },
+    {
+     "recorder": "02_Durban|8230_ST600_8230.1.48000",
+     "n_days": 31,
+     "rho": -0.1983,
+     "pooled": true,
+     "perm_p": 0.7385,
+     "ci95_days": [
+      -0.5499,
+      0.1846
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.9552
+    },
+    {
+     "recorder": "04_Bird_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": -0.085,
+     "pooled": true,
+     "perm_p": 0.7815,
+     "ci95_days": [
+      -0.4483,
+      0.3108
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.9552
+    },
+    {
+     "recorder": "04_Bird_Island|URN_8321_8321.1.12000",
+     "n_days": 1,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.5447,
+     "pooled": true,
+     "perm_p": 0.476,
+     "ci95_days": [
+      0.2046,
+      0.7726
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.9487
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000",
+     "n_days": 49,
+     "rho": 0.368,
+     "pooled": true,
+     "perm_p": 0.645,
+     "ci95_days": [
+      0.1009,
+      0.6053
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.9552
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN_8321_8321.1.12000",
+     "n_days": 94,
+     "rho": 0.1295,
+     "pooled": true,
+     "perm_p": 0.293,
+     "ci95_days": [
+      -0.0618,
+      0.3203
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.8057
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000",
+     "n_days": 65,
+     "rho": 0.1537,
+     "pooled": true,
+     "perm_p": 0.2005,
+     "ci95_days": [
+      -0.0939,
+      0.3787
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.7883
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_5344_ST5344.1.96000",
+     "n_days": 4,
+     "rho": -0.8,
+     "pooled": false
+    },
+    {
+     "recorder": "10_Sea_Point|ST300_201650217_ST201650217.1.96000",
+     "n_days": 3,
+     "rho": -0.5,
+     "pooled": false
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": -0.0422,
+     "pooled": true,
+     "perm_p": 0.088,
+     "ci95_days": [
+      -0.3105,
+      0.2235
+     ],
+     "perm_p_holm": 0.968,
+     "perm_p_bh": 0.7883
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": -0.1398,
+     "pooled": true,
+     "perm_p": 0.5175,
+     "ci95_days": [
+      -0.4112,
+      0.1983
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.9487
+    }
+   ]
+  },
+  "H1_A1_vs_P2_box10": {
+   "rho": -0.017800703710186005,
+   "ci95": [
+    -0.09374091128113399,
+    0.22077999960571443
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.886,
+   "perm_null_sd": 0.018698085701449815,
+   "decision": "inconclusive",
+   "per_recorder": [
+    {
+     "recorder": "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000",
+     "n_days": 343,
+     "rho": -0.0725,
+     "pooled": true,
+     "perm_p": 0.9885,
+     "ci95_days": [
+      -0.1694,
+      0.0342
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.9955
+    },
+    {
+     "recorder": "01_Richards_Bay|5708_Richards_Bay_5708.1.24000",
+     "n_days": 108,
+     "rho": 0.0622,
+     "pooled": true,
+     "perm_p": 0.2345,
+     "ci95_days": [
+      -0.1123,
+      0.249
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.6129
+    },
+    {
+     "recorder": "01_Richards_Bay|7005_Richards_Bay_7005.1.24000",
+     "n_days": 243,
+     "rho": -0.1986,
+     "pooled": true,
+     "perm_p": 0.9955,
+     "ci95_days": [
+      -0.3295,
+      -0.0617
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.9955
+    },
+    {
+     "recorder": "02_Durban|8230_ST600_8230.1.48000",
+     "n_days": 31,
+     "rho": -0.1718,
+     "pooled": true,
+     "perm_p": 0.68,
+     "ci95_days": [
+      -0.5359,
+      0.2308
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.8311
+    },
+    {
+     "recorder": "04_Bird_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.1206,
+     "pooled": true,
+     "perm_p": 0.39,
+     "ci95_days": [
+      -0.2898,
+      0.4902
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.6129
+    },
+    {
+     "recorder": "04_Bird_Island|URN_8321_8321.1.12000",
+     "n_days": 1,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.5294,
+     "pooled": true,
+     "perm_p": 0.285,
+     "ci95_days": [
+      0.1903,
+      0.743
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.6129
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000",
+     "n_days": 49,
+     "rho": 0.3782,
+     "pooled": true,
+     "perm_p": 0.67,
+     "ci95_days": [
+      0.1156,
+      0.6074
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.8311
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN_8321_8321.1.12000",
+     "n_days": 94,
+     "rho": 0.1514,
+     "pooled": true,
+     "perm_p": 0.1995,
+     "ci95_days": [
+      -0.051,
+      0.3337
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.6129
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000",
+     "n_days": 65,
+     "rho": 0.1261,
+     "pooled": true,
+     "perm_p": 0.202,
+     "ci95_days": [
+      -0.1043,
+      0.3411
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.6129
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_5344_ST5344.1.96000",
+     "n_days": 4,
+     "rho": -1.0,
+     "pooled": false
+    },
+    {
+     "recorder": "10_Sea_Point|ST300_201650217_ST201650217.1.96000",
+     "n_days": 3,
+     "rho": -0.5,
+     "pooled": false
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": -0.131,
+     "pooled": true,
+     "perm_p": 0.2875,
+     "ci95_days": [
+      -0.3975,
+      0.163
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.6129
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": -0.0596,
+     "pooled": true,
+     "perm_p": 0.367,
+     "ci95_days": [
+      -0.3304,
+      0.2309
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.6129
+    }
+   ]
+  },
+  "H2_A2_vs_P1_box10": {
+   "rho": 0.030992327108119166,
+   "ci95": [
+    -0.005179798287329823,
+    0.13352576914892259
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.346,
+   "perm_null_sd": 0.022540924089729474,
+   "decision": "supported",
+   "per_recorder": [
+    {
+     "recorder": "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000",
+     "n_days": 343,
+     "rho": -0.0741,
+     "pooled": true,
+     "perm_p": 0.192,
+     "ci95_days": [
+      -0.1796,
+      0.0449
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.7251
+    },
+    {
+     "recorder": "01_Richards_Bay|5708_Richards_Bay_5708.1.24000",
+     "n_days": 108,
+     "rho": 0.004,
+     "pooled": true,
+     "perm_p": 0.9655,
+     "ci95_days": [
+      -0.2167,
+      0.2178
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.9655
+    },
+    {
+     "recorder": "01_Richards_Bay|7005_Richards_Bay_7005.1.24000",
+     "n_days": 243,
+     "rho": 0.1145,
+     "pooled": true,
+     "perm_p": 0.3945,
+     "ci95_days": [
+      0.0002,
+      0.2349
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.7251
+    },
+    {
+     "recorder": "02_Durban|8230_ST600_8230.1.48000",
+     "n_days": 31,
+     "rho": 0.1428,
+     "pooled": true,
+     "perm_p": 0.3955,
+     "ci95_days": [
+      -0.195,
+      0.4885
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.7251
+    },
+    {
+     "recorder": "04_Bird_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": -0.0529,
+     "pooled": true,
+     "perm_p": 0.9275,
+     "ci95_days": [
+      -0.2775,
+      0.2285
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.9655
+    },
+    {
+     "recorder": "04_Bird_Island|URN_8321_8321.1.12000",
+     "n_days": 1,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.0951,
+     "pooled": true,
+     "perm_p": 0.603,
+     "ci95_days": [
+      -0.3104,
+      0.466
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.8676
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000",
+     "n_days": 49,
+     "rho": 0.4497,
+     "pooled": true,
+     "perm_p": 0.001,
+     "ci95_days": [
+      0.1423,
+      0.659
+     ],
+     "perm_p_holm": 0.011,
+     "perm_p_bh": 0.011
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN_8321_8321.1.12000",
+     "n_days": 94,
+     "rho": 0.0545,
+     "pooled": true,
+     "perm_p": 0.631,
+     "ci95_days": [
+      -0.1451,
+      0.2486
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.8676
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000",
+     "n_days": 65,
+     "rho": -0.008,
+     "pooled": true,
+     "perm_p": 0.9405,
+     "ci95_days": [
+      -0.2401,
+      0.2339
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.9655
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_5344_ST5344.1.96000",
+     "n_days": 4,
+     "rho": 0.2582,
+     "pooled": false
+    },
+    {
+     "recorder": "10_Sea_Point|ST300_201650217_ST201650217.1.96000",
+     "n_days": 3,
+     "rho": 0.866,
+     "pooled": false
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": 0.1382,
+     "pooled": true,
+     "perm_p": 0.34,
+     "ci95_days": [
+      -0.152,
+      0.4025
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.7251
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": -0.1505,
+     "pooled": true,
+     "perm_p": 0.283,
+     "ci95_days": [
+      -0.3952,
+      0.0727
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.7251
+    }
+   ]
+  },
+  "H2_A2_vs_P2_box10": {
+   "rho": 0.03399098773091489,
+   "ci95": [
+    -0.013789572539848851,
+    0.12628615857469322
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.3895,
+   "perm_null_sd": 0.022751391179738827,
+   "decision": "supported",
+   "per_recorder": [
+    {
+     "recorder": "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000",
+     "n_days": 343,
+     "rho": -0.0428,
+     "pooled": true,
+     "perm_p": 0.281,
+     "ci95_days": [
+      -0.1514,
+      0.0683
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.853
+    },
+    {
+     "recorder": "01_Richards_Bay|5708_Richards_Bay_5708.1.24000",
+     "n_days": 108,
+     "rho": -0.0224,
+     "pooled": true,
+     "perm_p": 0.853,
+     "ci95_days": [
+      -0.2348,
+      0.1897
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.853
+    },
+    {
+     "recorder": "01_Richards_Bay|7005_Richards_Bay_7005.1.24000",
+     "n_days": 243,
+     "rho": 0.1081,
+     "pooled": true,
+     "perm_p": 0.5,
+     "ci95_days": [
+      -0.0053,
+      0.2301
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.853
+    },
+    {
+     "recorder": "02_Durban|8230_ST600_8230.1.48000",
+     "n_days": 31,
+     "rho": 0.1015,
+     "pooled": true,
+     "perm_p": 0.5365,
+     "ci95_days": [
+      -0.2424,
+      0.4438
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.853
+    },
+    {
+     "recorder": "04_Bird_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": -0.0607,
+     "pooled": true,
+     "perm_p": 0.7045,
+     "ci95_days": [
+      -0.4015,
+      0.3277
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.853
+    },
+    {
+     "recorder": "04_Bird_Island|URN_8321_8321.1.12000",
+     "n_days": 1,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.0285,
+     "pooled": true,
+     "perm_p": 0.838,
+     "ci95_days": [
+      -0.3606,
+      0.4021
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.853
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000",
+     "n_days": 49,
+     "rho": 0.4414,
+     "pooled": true,
+     "perm_p": 0.0015,
+     "ci95_days": [
+      0.1291,
+      0.6599
+     ],
+     "perm_p_holm": 0.0165,
+     "perm_p_bh": 0.0165
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN_8321_8321.1.12000",
+     "n_days": 94,
+     "rho": 0.0672,
+     "pooled": true,
+     "perm_p": 0.4975,
+     "ci95_days": [
+      -0.1379,
+      0.2723
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.853
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000",
+     "n_days": 65,
+     "rho": -0.0533,
+     "pooled": true,
+     "perm_p": 0.732,
+     "ci95_days": [
+      -0.306,
+      0.194
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.853
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_5344_ST5344.1.96000",
+     "n_days": 4,
+     "rho": -0.2582,
+     "pooled": false
+    },
+    {
+     "recorder": "10_Sea_Point|ST300_201650217_ST201650217.1.96000",
+     "n_days": 3,
+     "rho": 0.866,
+     "pooled": false
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": 0.0909,
+     "pooled": true,
+     "perm_p": 0.5285,
+     "ci95_days": [
+      -0.2414,
+      0.3878
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.853
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": -0.0539,
+     "pooled": true,
+     "perm_p": 0.712,
+     "ci95_days": [
+      -0.3262,
+      0.1902
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.853
+    }
+   ]
+  },
+  "H3_A3_vs_P1_box10": {
+   "rho": 0.10249736271489014,
+   "ci95": [
+    -0.09164275119694223,
+    0.17392416649240897
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.2445,
+   "perm_null_sd": 0.017400322093271785,
+   "decision": "does not follow (CI includes 0)",
+   "per_recorder": [
+    {
+     "recorder": "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000",
+     "n_days": 343,
+     "rho": 0.1785,
+     "pooled": true,
+     "perm_p": 0.089,
+     "ci95_days": [
+      0.0783,
+      0.2723
+     ],
+     "perm_p_holm": 0.89,
+     "perm_p_bh": 0.4895
+    },
+    {
+     "recorder": "01_Richards_Bay|5708_Richards_Bay_5708.1.24000",
+     "n_days": 108,
+     "rho": -0.0249,
+     "pooled": true,
+     "perm_p": 0.4305,
+     "ci95_days": [
+      -0.2178,
+      0.1652
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.6765
+    },
+    {
+     "recorder": "01_Richards_Bay|7005_Richards_Bay_7005.1.24000",
+     "n_days": 243,
+     "rho": 0.2981,
+     "pooled": true,
+     "perm_p": 0.727,
+     "ci95_days": [
+      0.1837,
+      0.4101
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.7997
+    },
+    {
+     "recorder": "02_Durban|8230_ST600_8230.1.48000",
+     "n_days": 31,
+     "rho": -0.0126,
+     "pooled": true,
+     "perm_p": 0.4305,
+     "ci95_days": [
+      -0.3558,
+      0.3338
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.6765
+    },
+    {
+     "recorder": "04_Bird_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.2683,
+     "pooled": true,
+     "perm_p": 0.173,
+     "ci95_days": [
+      -0.118,
+      0.5905
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.6343
+    },
+    {
+     "recorder": "04_Bird_Island|URN_8321_8321.1.12000",
+     "n_days": 1,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": -0.2688,
+     "pooled": true,
+     "perm_p": 0.6815,
+     "ci95_days": [
+      -0.5631,
+      0.1235
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.7997
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000",
+     "n_days": 49,
+     "rho": 0.0045,
+     "pooled": true,
+     "perm_p": 0.6105,
+     "ci95_days": [
+      -0.282,
+      0.2872
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.7997
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN_8321_8321.1.12000",
+     "n_days": 94,
+     "rho": -0.079,
+     "pooled": true,
+     "perm_p": 0.407,
+     "ci95_days": [
+      -0.2667,
+      0.1456
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.6765
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000",
+     "n_days": 65,
+     "rho": -0.1775,
+     "pooled": true,
+     "perm_p": 0.9365,
+     "ci95_days": [
+      -0.3939,
+      0.0517
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.9365
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_5344_ST5344.1.96000",
+     "n_days": 4,
+     "rho": -0.8,
+     "pooled": false
+    },
+    {
+     "recorder": "10_Sea_Point|ST300_201650217_ST201650217.1.96000",
+     "n_days": 3,
+     "rho": 0.5,
+     "pooled": false
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": 0.114,
+     "pooled": true,
+     "perm_p": 0.046,
+     "ci95_days": [
+      -0.1694,
+      0.3542
+     ],
+     "perm_p_holm": 0.506,
+     "perm_p_bh": 0.4895
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": -0.0894,
+     "pooled": true,
+     "perm_p": 0.3795,
+     "ci95_days": [
+      -0.3305,
+      0.1733
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.6765
+    }
+   ]
+  },
+  "H3_A3_vs_P2_box10": {
+   "rho": 0.052528606204988455,
+   "ci95": [
+    -0.17113826000104268,
+    0.13023975362505263
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.2565,
+   "perm_null_sd": 0.01710606237748086,
+   "decision": "does not follow (CI includes 0)",
+   "per_recorder": [
+    {
+     "recorder": "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000",
+     "n_days": 343,
+     "rho": 0.0757,
+     "pooled": true,
+     "perm_p": 0.1535,
+     "ci95_days": [
+      -0.0246,
+      0.1677
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.5637
+    },
+    {
+     "recorder": "01_Richards_Bay|5708_Richards_Bay_5708.1.24000",
+     "n_days": 108,
+     "rho": -0.0184,
+     "pooled": true,
+     "perm_p": 0.205,
+     "ci95_days": [
+      -0.2053,
+      0.1696
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.5637
+    },
+    {
+     "recorder": "01_Richards_Bay|7005_Richards_Bay_7005.1.24000",
+     "n_days": 243,
+     "rho": 0.3022,
+     "pooled": true,
+     "perm_p": 0.7115,
+     "ci95_days": [
+      0.1878,
+      0.4106
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.8696
+    },
+    {
+     "recorder": "02_Durban|8230_ST600_8230.1.48000",
+     "n_days": 31,
+     "rho": -0.078,
+     "pooled": true,
+     "perm_p": 0.5765,
+     "ci95_days": [
+      -0.4091,
+      0.2695
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.8009
+    },
+    {
+     "recorder": "04_Bird_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.2964,
+     "pooled": true,
+     "perm_p": 0.163,
+     "ci95_days": [
+      -0.0995,
+      0.6617
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.5637
+    },
+    {
+     "recorder": "04_Bird_Island|URN_8321_8321.1.12000",
+     "n_days": 1,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": -0.3562,
+     "pooled": true,
+     "perm_p": 0.8635,
+     "ci95_days": [
+      -0.6138,
+      0.0255
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.943
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000",
+     "n_days": 49,
+     "rho": -0.0173,
+     "pooled": true,
+     "perm_p": 0.5825,
+     "ci95_days": [
+      -0.3044,
+      0.2923
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.8009
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN_8321_8321.1.12000",
+     "n_days": 94,
+     "rho": -0.1253,
+     "pooled": true,
+     "perm_p": 0.436,
+     "ci95_days": [
+      -0.3168,
+      0.0874
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.8009
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000",
+     "n_days": 65,
+     "rho": -0.3535,
+     "pooled": true,
+     "perm_p": 0.943,
+     "ci95_days": [
+      -0.5702,
+      -0.1169
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.943
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_5344_ST5344.1.96000",
+     "n_days": 4,
+     "rho": -1.0,
+     "pooled": false
+    },
+    {
+     "recorder": "10_Sea_Point|ST300_201650217_ST201650217.1.96000",
+     "n_days": 3,
+     "rho": 0.5,
+     "pooled": false
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": 0.1563,
+     "pooled": true,
+     "perm_p": 0.0205,
+     "ci95_days": [
+      -0.1212,
+      0.41
+     ],
+     "perm_p_holm": 0.2255,
+     "perm_p_bh": 0.2255
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": -0.1398,
+     "pooled": true,
+     "perm_p": 0.491,
+     "ci95_days": [
+      -0.3926,
+      0.1426
+     ],
+     "perm_p_holm": 1.0,
+     "perm_p_bh": 0.8009
+    }
+   ]
+  }
+ },
+ "confirmatory_sensitivity": {
+  "H1_A1_63_vs_P1_box10": {
+   "rho": -0.021183800726874296,
+   "ci95": [
+    -0.138868405837218,
+    0.1864016742186081
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.98,
+   "perm_null_sd": 0.01906942779722715
+  },
+  "H1_A1_63_vs_P2_box10": {
+   "rho": -0.014953905607337175,
+   "ci95": [
+    -0.11327195238169539,
+    0.2525061231468305
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.9185,
+   "perm_null_sd": 0.018642463092887855
+  },
+  "H1_A1_125_vs_P1_box10": {
+   "rho": 0.007557952770570513,
+   "ci95": [
+    -0.057415615244932196,
+    0.17227506664875297
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.5125,
+   "perm_null_sd": 0.018871623705221264
+  },
+  "H1_A1_125_vs_P2_box10": {
+   "rho": -0.02026378999162387,
+   "ci95": [
+    -0.07656536641888671,
+    0.14644003306979386
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.6625,
+   "perm_null_sd": 0.018631943109342408
+  },
+  "H1_A1b_vs_P1_box10": {
+   "rho": -0.01945663415207494,
+   "ci95": [
+    -0.05693177839613821,
+    0.07461879223235963
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.8725,
+   "perm_null_sd": 0.021659168994564427
+  },
+  "H1_A1b_vs_P2_box10": {
+   "rho": -0.039486972409193105,
+   "ci95": [
+    -0.08641471975414369,
+    0.0812480269906015
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.8675,
+   "perm_null_sd": 0.02144427429202484
+  },
+  "H1_A1_vs_P1_box25": {
+   "rho": 0.02019924316486466,
+   "ci95": [
+    -0.06443521672654605,
+    0.20099109812152796
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.864,
+   "perm_null_sd": 0.01826054959133837,
+   "decision_if_primary": "inconclusive"
+  },
+  "H1_A1_vs_P2_box25": {
+   "rho": 0.008553241893616602,
+   "ci95": [
+    -0.07968687955377271,
+    0.19565986980487157
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.8805,
+   "perm_null_sd": 0.01808360109276111,
+   "decision_if_primary": "inconclusive"
+  },
+  "H1_A1_vs_P1_box10_saldanha_alternative_coordinate": {
+   "rho": 0.0003963064968061412,
+   "ci95": [
+    -0.06910422694788199,
+    0.20340240472725282
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.903,
+   "perm_null_sd": 0.019105645695603184,
+   "decision_if_primary": "inconclusive",
+   "saldanha_recorders": [
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": 0.0549,
+     "pooled": true,
+     "perm_p": 0.093
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": -0.1058,
+     "pooled": true,
+     "perm_p": 0.467
+    }
+   ]
+  },
+  "H1_A1_vs_P2_box10_saldanha_alternative_coordinate": {
+   "rho": -0.011216768156734114,
+   "ci95": [
+    -0.08828035057734988,
+    0.22149646734792375
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.848,
+   "perm_null_sd": 0.01870453603695168,
+   "decision_if_primary": "inconclusive",
+   "saldanha_recorders": [
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": -0.0667,
+     "pooled": true,
+     "perm_p": 0.262
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": 0.0176,
+     "pooled": true,
+     "perm_p": 0.1625
+    }
+   ]
+  },
+  "H2_A2_vs_P1_box25": {
+   "rho": 0.037399544371088896,
+   "ci95": [
+    -0.032211916781555515,
+    0.08041590338985895
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.252,
+   "perm_null_sd": 0.021093690393716277,
+   "decision_if_primary": "supported"
+  },
+  "H2_A2_vs_P2_box25": {
+   "rho": 0.0507012157888169,
+   "ci95": [
+    0.006846309865804353,
+    0.10021774735771559
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.1135,
+   "perm_null_sd": 0.020894621551885616,
+   "decision_if_primary": "supported"
+  },
+  "H2_A2_vs_P1_box10_saldanha_alternative_coordinate": {
+   "rho": 0.026644842002003427,
+   "ci95": [
+    -0.03143191988964408,
+    0.13171625785199848
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.417,
+   "perm_null_sd": 0.022813749095130727,
+   "decision_if_primary": "supported",
+   "saldanha_recorders": [
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": 0.105,
+     "pooled": true,
+     "perm_p": 0.474
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": -0.2099,
+     "pooled": true,
+     "perm_p": 0.1445
+    }
+   ]
+  },
+  "H2_A2_vs_P2_box10_saldanha_alternative_coordinate": {
+   "rho": 0.03281533321041963,
+   "ci95": [
+    -0.017727452657824952,
+    0.12628615857469322
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.4055,
+   "perm_null_sd": 0.022837299376903777,
+   "decision_if_primary": "supported",
+   "saldanha_recorders": [
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": 0.0901,
+     "pooled": true,
+     "perm_p": 0.5395
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": -0.0775,
+     "pooled": true,
+     "perm_p": 0.5895
+    }
+   ]
+  },
+  "H3_A3_vs_P1_box25": {
+   "rho": 0.18200912537813158,
+   "ci95": [
+    -0.0008460592618140745,
+    0.24852798265071047
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.154,
+   "perm_null_sd": 0.016453254367253332,
+   "decision_if_primary": "does not follow (CI includes 0)"
+  },
+  "H3_A3_vs_P2_box25": {
+   "rho": 0.17127476578862527,
+   "ci95": [
+    -0.01929965391449629,
+    0.24045971088497778
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.157,
+   "perm_null_sd": 0.016522790965542333,
+   "decision_if_primary": "does not follow (CI includes 0)"
+  },
+  "H3_A3_vs_P1_box10_saldanha_alternative_coordinate": {
+   "rho": 0.1132745035688573,
+   "ci95": [
+    -0.08615175523622488,
+    0.1813328496905602
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.1435,
+   "perm_null_sd": 0.01758998367551591,
+   "decision_if_primary": "does not follow (CI includes 0)",
+   "saldanha_recorders": [
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": 0.335,
+     "pooled": true,
+     "perm_p": 0.003
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": -0.0702,
+     "pooled": true,
+     "perm_p": 0.4325
+    }
+   ]
+  },
+  "H3_A3_vs_P2_box10_saldanha_alternative_coordinate": {
+   "rho": 0.06106449972382142,
+   "ci95": [
+    -0.16373293561191565,
+    0.13748781589248585
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.158,
+   "perm_null_sd": 0.01713535360293773,
+   "decision_if_primary": "does not follow (CI includes 0)",
+   "saldanha_recorders": [
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": 0.2756,
+     "pooled": true,
+     "perm_p": 0.003
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": -0.0731,
+     "pooled": true,
+     "perm_p": 0.3015
+    }
+   ]
+  }
+ },
+ "exploratory": {
+  "E1_clock_offset": "results/gfw_clock_offset.json",
+  "E1_summary": {
+   "pooled": {
+    "dw25": {
+     "recorders": 11,
+     "lag_star_h": 2,
+     "lag_star_ci95": [
+      2.0,
+      2.0
+     ],
+     "rho_at_lag_star": 0.0488501956471349,
+     "prominence": 0.0264324594300994,
+     "share_of_draws_at": {
+      "-2": 0.0,
+      "-1": 0.0,
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.996,
+      "3": 0.0
+     },
+     "rho_by_lag": {
+      "-12": 0.015334272586321659,
+      "-11": 0.01008441247680126,
+      "-10": 0.00684105353648032,
+      "-9": -0.0008355875968414395,
+      "-8": 0.004903700097548844,
+      "-7": 0.002988660374465738,
+      "-6": 0.0013619732649678452,
+      "-5": 0.0036432597875836826,
+      "-4": 0.009673548725340087,
+      "-3": 0.009874660034120998,
+      "-2": 0.017064837880437472,
+      "-1": 0.014714143802909195,
+      "0": 0.015590253671839287,
+      "1": 0.03782885896969789,
+      "2": 0.0488501956471349,
+      "3": 0.023517788239392302,
+      "4": 0.028120597832680803,
+      "5": 0.019720237525222627,
+      "6": 0.0224177362170355,
+      "7": 0.01802251637053777,
+      "8": 0.015160990364659423,
+      "9": 0.013503355922610046,
+      "10": 0.008848858879203628,
+      "11": 0.006201540683180149,
+      "12": 0.006723461741695641
+     },
+     "rho_by_lag_ci95": {
+      "-12": [
+       -0.008444813509002091,
+       0.03721166472813942
+      ],
+      "-11": [
+       -0.014338096125816394,
+       0.029929605253380984
+      ],
+      "-10": [
+       -0.01572211177177814,
+       0.026847193705520505
+      ],
+      "-9": [
+       -0.023231924007802347,
+       0.017852693298180577
+      ],
+      "-8": [
+       -0.016965119547419416,
+       0.02268061823602219
+      ],
+      "-7": [
+       -0.019790229686065062,
+       0.02219435853652143
+      ],
+      "-6": [
+       -0.02055692335003523,
+       0.019599621746860432
+      ],
+      "-5": [
+       -0.01720192357322575,
+       0.021635721170956242
+      ],
+      "-4": [
+       -0.00974390709621053,
+       0.02858596686831069
+      ],
+      "-3": [
+       -0.010956739055647252,
+       0.029113229977540536
+      ],
+      "-2": [
+       -0.003419212375506642,
+       0.03497999233776751
+      ],
+      "-1": [
+       -0.0038125036778512023,
+       0.03171691257074185
+      ],
+      "0": [
+       -0.00434227395088762,
+       0.03531752535120389
+      ],
+      "1": [
+       0.019049662174566974,
+       0.05793257697345201
+      ],
+      "2": [
+       0.02992632404133041,
+       0.06807629525376205
+      ],
+      "3": [
+       0.004206801868496781,
+       0.04147506669861015
+      ],
+      "4": [
+       0.009734555576198147,
+       0.04750714730247642
+      ],
+      "5": [
+       0.0002909353158564998,
+       0.04025351895039415
+      ],
+      "6": [
+       0.003465408154439601,
+       0.043048757107650965
+      ],
+      "7": [
+       -0.00038948801427896105,
+       0.038196752637974514
+      ],
+      "8": [
+       -0.005027147488974609,
+       0.03432692172659265
+      ],
+      "9": [
+       -0.007787986147907122,
+       0.03446006359920543
+      ],
+      "10": [
+       -0.011427795431426921,
+       0.02914686272657257
+      ],
+      "11": [
+       -0.014433190898400785,
+       0.026723808617067187
+      ],
+      "12": [
+       -0.014304685633678354,
+       0.026181213100339794
+      ]
+     }
+    },
+    "c5": {
+     "recorders": 11,
+     "lag_star_h": 2,
+     "lag_star_ci95": [
+      2.0,
+      2.0
+     ],
+     "rho_at_lag_star": 0.05669703554815124,
+     "prominence": 0.030161525077424294,
+     "share_of_draws_at": {
+      "-2": 0.0,
+      "-1": 0.0,
+      "0": 0.0,
+      "1": 0.0,
+      "2": 1.0,
+      "3": 0.0
+     },
+     "rho_by_lag": {
+      "-12": 0.006193314378817021,
+      "-11": 0.00798538757746083,
+      "-10": 0.013016017995540781,
+      "-9": 0.012950909146443423,
+      "-8": 0.018349410443705687,
+      "-7": 0.02056217247121195,
+      "-6": 0.014811977471467995,
+      "-5": 0.015310265426409527,
+      "-4": 0.013907455671184043,
+      "-3": 0.015463711428401925,
+      "-2": 0.022200749888872353,
+      "-1": 0.021445611174977786,
+      "0": 0.027265672398600983,
+      "1": 0.032850616204438125,
+      "2": 0.05669703554815124,
+      "3": 0.04251716234225982,
+      "4": 0.037432516171215506,
+      "5": 0.02583232205971976,
+      "6": 0.026535510470726945,
+      "7": 0.02374362939302818,
+      "8": 0.022168762215874212,
+      "9": 0.021238390007667557,
+      "10": 0.01043046908255807,
+      "11": 0.011012333572594056,
+      "12": 0.00859131474047201
+     },
+     "rho_by_lag_ci95": {
+      "-12": [
+       -0.01801611002455451,
+       0.027782752812495426
+      ],
+      "-11": [
+       -0.01582435713730172,
+       0.028895211193716755
+      ],
+      "-10": [
+       -0.01226264103874269,
+       0.03449819347269061
+      ],
+      "-9": [
+       -0.012675577494218495,
+       0.03428512580237229
+      ],
+      "-8": [
+       -0.004327201418917569,
+       0.040066109485480096
+      ],
+      "-7": [
+       -0.004165420457357364,
+       0.04005112996468864
+      ],
+      "-6": [
+       -0.00838417024410402,
+       0.03354199763661659
+      ],
+      "-5": [
+       -0.008478411875655999,
+       0.03507710762747687
+      ],
+      "-4": [
+       -0.008541688054868967,
+       0.03271257538610795
+      ],
+      "-3": [
+       -0.006333572695091556,
+       0.03336039511504009
+      ],
+      "-2": [
+       2.3473664550190156e-05,
+       0.04095662016717395
+      ],
+      "-1": [
+       -0.00056501250649089,
+       0.03886404239205131
+      ],
+      "0": [
+       0.004255001888337099,
+       0.04410817706159301
+      ],
+      "1": [
+       0.010610951245490403,
+       0.050677134331867
+      ],
+      "2": [
+       0.03443680113646976,
+       0.07475503116967747
+      ],
+      "3": [
+       0.01979618312312745,
+       0.06088898528490866
+      ],
+      "4": [
+       0.013874646557816506,
+       0.05542372211840387
+      ],
+      "5": [
+       0.004039495601118522,
+       0.04549391673777853
+      ],
+      "6": [
+       0.005086401255570938,
+       0.04764995239990203
+      ],
+      "7": [
+       0.001623088841251516,
+       0.045581577038207505
+      ],
+      "8": [
+       0.0011101114709945801,
+       0.04371045890807905
+      ],
+      "9": [
+       0.0004033983360471362,
+       0.043365931157123054
+      ],
+      "10": [
+       -0.01009748389029006,
+       0.030552768384089258
+      ],
+      "11": [
+       -0.008560378693812036,
+       0.03338707080581344
+      ],
+      "12": [
+       -0.011544218533690581,
+       0.030865876769107754
+      ]
+     }
+    },
+    "mvdw25": {
+     "recorders": 11,
+     "lag_star_h": 1,
+     "lag_star_ci95": [
+      1.0,
+      1.0
+     ],
+     "rho_at_lag_star": 0.1335047413647441,
+     "prominence": 0.10474484682642854,
+     "share_of_draws_at": {
+      "-2": 0.0,
+      "-1": 0.0,
+      "0": 0.0,
+      "1": 1.0,
+      "2": 0.0,
+      "3": 0.0
+     },
+     "rho_by_lag": {
+      "-12": 0.003300855059052239,
+      "-11": 0.003262618092453487,
+      "-10": 0.005372146638033005,
+      "-9": 0.004452471760510241,
+      "-8": 0.001458079370217475,
+      "-7": 0.006768712062027324,
+      "-6": -0.002563789927463639,
+      "-5": 0.01139430964829349,
+      "-4": 0.00911358384003276,
+      "-3": 0.005162112027124691,
+      "-2": 0.0047241052663735475,
+      "-1": 0.024390920965626447,
+      "0": 0.043269643661001084,
+      "1": 0.1335047413647441,
+      "2": 0.11516866326600175,
+      "3": 0.044118694226839394,
+      "4": 0.028759894538315567,
+      "5": 0.023929982331562537,
+      "6": 0.02237287931336483,
+      "7": 0.01534644122308324,
+      "8": 0.008643250705253045,
+      "9": 0.01805514965773252,
+      "10": 0.004579717758631526,
+      "11": 0.003487649889079744,
+      "12": 0.0015711297045684037
+     },
+     "rho_by_lag_ci95": {
+      "-12": [
+       -0.012614247264695642,
+       0.019892061056294628
+      ],
+      "-11": [
+       -0.013559805845748767,
+       0.019295950796305528
+      ],
+      "-10": [
+       -0.010585271209655323,
+       0.021242108430077976
+      ],
+      "-9": [
+       -0.014144373176271544,
+       0.020191749869131134
+      ],
+      "-8": [
+       -0.014122600579186155,
+       0.01687142958181638
+      ],
+      "-7": [
+       -0.00948883533801483,
+       0.021282678845368438
+      ],
+      "-6": [
+       -0.018379579921525408,
+       0.013068258808123193
+      ],
+      "-5": [
+       -0.0038915032968296977,
+       0.026144329712026168
+      ],
+      "-4": [
+       -0.005199070530594834,
+       0.02269835190718035
+      ],
+      "-3": [
+       -0.009156295695559617,
+       0.01926415883654518
+      ],
+      "-2": [
+       -0.010692797639099328,
+       0.01844607805359097
+      ],
+      "-1": [
+       0.010135483243976805,
+       0.038540386780063544
+      ],
+      "0": [
+       0.02816910323108526,
+       0.058202448079125606
+      ],
+      "1": [
+       0.11725905636642295,
+       0.14928907628227914
+      ],
+      "2": [
+       0.09952640536652323,
+       0.1308975846805289
+      ],
+      "3": [
+       0.02709623407506497,
+       0.05967439230139742
+      ],
+      "4": [
+       0.013678632413285983,
+       0.04352993166187474
+      ],
+      "5": [
+       0.008449216670574647,
+       0.03846592569994947
+      ],
+      "6": [
+       0.005975439640667477,
+       0.03633553055783836
+      ],
+      "7": [
+       0.0010360488189203405,
+       0.03158267762745183
+      ],
+      "8": [
+       -0.006495454148992646,
+       0.023470372205687085
+      ],
+      "9": [
+       0.0019387130749726426,
+       0.033556747519705755
+      ],
+      "10": [
+       -0.009669813933347517,
+       0.020725635777840215
+      ],
+      "11": [
+       -0.010441748379699552,
+       0.018497640698379572
+      ],
+      "12": [
+       -0.011914006737981679,
+       0.01585435926944327
+      ]
+     }
+    }
+   },
+   "lag_star_by_recorder": {
+    "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000": -12,
+    "01_Richards_Bay|5708_Richards_Bay_5708.1.24000": 12,
+    "01_Richards_Bay|7005_Richards_Bay_7005.1.24000": 11,
+    "02_Durban|8230_ST600_8230.1.48000": -11,
+    "04_Bird_Island|URN.BirdIsland.2022_6509.1.24000": -12,
+    "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000": 2,
+    "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000": 2,
+    "05_St_Croix_Island|URN_8321_8321.1.12000": 2,
+    "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000": 2,
+    "13_Saldhana_Bay|ST300_5344_ST5344.1.96000": 1,
+    "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000": 2
+   },
+   "consistent_within_1h": false,
+   "alignment_used_for_E3": {
+    "lag_h": 2,
+    "reason": "pooled CI includes +2 h and excludes 0"
+   }
+  },
+  "E2_band_spectrum": {
+   "file": "results/gfw_band_spectrum.csv",
+   "peak_daily_band_hz": 1000.0,
+   "mean_rho_31_250Hz": -0.011092005781093891,
+   "mean_rho_above_1kHz": 0.05564512643222018
+  },
+  "E3_event_alignment": {
+   "lag0h_det": {
+    "rr_mh": 1.0076467565678136,
+    "ci95": [
+     0.9990007829318288,
+     1.0157864333958717
+    ],
+    "hours_with_event": 593,
+    "hours_without": 23382,
+    "p_ais_given_event": 0.9679595278246206,
+    "p_ais_given_none": 0.9319989735694124,
+    "strata": 86
+   },
+   "lag0h_rise": {
+    "rr_mh": 1.0014772740930316,
+    "ci95": [
+     0.9970642522658277,
+     1.005996473884776
+    ],
+    "hours_with_event": 15553,
+    "hours_without": 9537,
+    "p_ais_given_event": 0.9195010608885745,
+    "p_ais_given_none": 0.9277550592429485,
+    "strata": 98
+   },
+   "lag2h_det": {
+    "rr_mh": 1.0078121324409202,
+    "ci95": [
+     0.9992905653143379,
+     1.0151706809522318
+    ],
+    "hours_with_event": 593,
+    "hours_without": 23382,
+    "p_ais_given_event": 0.9679595278246206,
+    "p_ais_given_none": 0.9318279018048071,
+    "strata": 86
+   },
+   "lag2h_rise": {
+    "rr_mh": 1.0010041716563542,
+    "ci95": [
+     0.9964240861436467,
+     1.0055068479907139
+    ],
+    "hours_with_event": 15553,
+    "hours_without": 9537,
+    "p_ais_given_event": 0.9191152832251013,
+    "p_ais_given_none": 0.9277550592429485,
+    "strata": 98
+   }
+  },
+  "E4_robustness": {
+   "H1_A1_vs_P1_c5": {
+    "rho": -0.0033856884992942366,
+    "ci95": [
+     -0.08608693656688929,
+     0.19072291688005275
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H1_A1_vs_P2_c5": {
+    "rho": -0.018461348111274933,
+    "ci95": [
+     -0.0974752134524018,
+     0.2139730241321996
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H1_A1_vs_P1_c10": {
+    "rho": -0.01585096246478835,
+    "ci95": [
+     -0.0790374704032189,
+     0.14982256205022135
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H1_A1_vs_P2_c10": {
+    "rho": -0.031876075630193776,
+    "ci95": [
+     -0.09680683108149289,
+     0.17160111438779707
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H1_A1_vs_P1_c25": {
+    "rho": 0.013619292908501047,
+    "ci95": [
+     -0.09187282046289262,
+     0.18899303670214665
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H1_A1_vs_P2_c25": {
+    "rho": 0.005959442988132924,
+    "ci95": [
+     -0.10460125146444105,
+     0.19323115997006854
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H1_A1_vs_P1_dw25": {
+    "rho": -0.00443221774501749,
+    "ci95": [
+     -0.08234888983718328,
+     0.2206059725156865
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H1_A1_vs_P2_dw25": {
+    "rho": -0.02604501902311534,
+    "ci95": [
+     -0.11555186400178759,
+     0.2543535183331633
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H1_A1_vs_P1_box10_lagm1": {
+    "rho": -0.018165365607688402,
+    "ci95": [
+     -0.10011711756008762,
+     0.1924758675603828
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H1_A1_vs_P1_box10_lagp1": {
+    "rho": -0.000973385805942993,
+    "ci95": [
+     -0.11833668257366971,
+     0.21610928933660217
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H1_A1_vs_P2_box10_lagm1": {
+    "rho": -0.04390321905148748,
+    "ci95": [
+     -0.1436166531932593,
+     0.21076555845813724
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H1_A1_vs_P2_box10_lagp1": {
+    "rho": -0.01800455956834175,
+    "ci95": [
+     -0.10868757332525891,
+     0.2113683586813345
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H1_A1_vs_P1_box10_rank_residual_after_month_and_weekday": {
+    "rho": -0.048342754796404916,
+    "ci95": [
+     -0.09517734246522119,
+     0.0914495178973819
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H1_A1_vs_P2_box10_rank_residual_after_month_and_weekday": {
+    "rho": -0.047621638718011144,
+    "ci95": [
+     -0.09288819586595147,
+     0.06918619935946009
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H2_A2_vs_P1_c5": {
+    "rho": 0.024210388127551306,
+    "ci95": [
+     0.005107544143348887,
+     0.1156204855055281
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H2_A2_vs_P2_c5": {
+    "rho": 0.04040161865970695,
+    "ci95": [
+     0.016734911055346528,
+     0.16024639223439482
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H2_A2_vs_P1_c10": {
+    "rho": 0.03350306468395202,
+    "ci95": [
+     0.0005318086278848959,
+     0.09435891107210298
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H2_A2_vs_P2_c10": {
+    "rho": 0.03287330243064035,
+    "ci95": [
+     -0.027960240294544966,
+     0.10673742604445766
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H2_A2_vs_P1_c25": {
+    "rho": 0.03589399051953176,
+    "ci95": [
+     -0.02793355575303413,
+     0.07705996705374292
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H2_A2_vs_P2_c25": {
+    "rho": 0.05328743138999481,
+    "ci95": [
+     0.02444865038638943,
+     0.10592736179414375
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H2_A2_vs_P1_dw25": {
+    "rho": 0.04343692381250968,
+    "ci95": [
+     0.0161437733700316,
+     0.07128204681076794
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H2_A2_vs_P2_dw25": {
+    "rho": 0.06287224856544572,
+    "ci95": [
+     0.05198337648791255,
+     0.1054190802320198
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H2_A2_vs_P1_box10_lagm1": {
+    "rho": 0.04910907390008047,
+    "ci95": [
+     0.0058404385470340525,
+     0.1740598389404197
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H2_A2_vs_P1_box10_lagp1": {
+    "rho": 0.040315407122963255,
+    "ci95": [
+     -0.00066734253852874,
+     0.11727819249230442
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H2_A2_vs_P2_box10_lagm1": {
+    "rho": 0.0465073810539062,
+    "ci95": [
+     0.015412848905418292,
+     0.13800073392592765
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H2_A2_vs_P2_box10_lagp1": {
+    "rho": 0.056012220117523756,
+    "ci95": [
+     0.005280376190343957,
+     0.1235904270746931
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H2_A2_vs_P1_box10_rank_residual_after_month_and_weekday": {
+    "rho": 0.013781297670988834,
+    "ci95": [
+     -0.016602264559416845,
+     0.10570598938688577
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H2_A2_vs_P2_box10_rank_residual_after_month_and_weekday": {
+    "rho": 0.004924872044904135,
+    "ci95": [
+     -0.02676934281587194,
+     0.09573381186199975
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H3_A3_vs_P1_c5": {
+    "rho": 0.0055024610202775905,
+    "ci95": [
+     -0.15568242997334253,
+     0.05562281909191032
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H3_A3_vs_P2_c5": {
+    "rho": -0.0368435867262194,
+    "ci95": [
+     -0.21165789821945136,
+     0.0454044348070317
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H3_A3_vs_P1_c10": {
+    "rho": 0.09573365844989909,
+    "ci95": [
+     -0.09572497711784195,
+     0.16890458017111923
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H3_A3_vs_P2_c10": {
+    "rho": 0.0504406278531152,
+    "ci95": [
+     -0.132888696405682,
+     0.11677835079871407
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H3_A3_vs_P1_c25": {
+    "rho": 0.18192015729884364,
+    "ci95": [
+     0.0035475598258562072,
+     0.24849412822963515
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H3_A3_vs_P2_c25": {
+    "rho": 0.17213703262541577,
+    "ci95": [
+     -0.007546300270753131,
+     0.2395543254787868
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H3_A3_vs_P1_dw25": {
+    "rho": 0.035464443758768775,
+    "ci95": [
+     -0.1159522635244795,
+     0.0868191720888011
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H3_A3_vs_P2_dw25": {
+    "rho": 0.00730175092120426,
+    "ci95": [
+     -0.1727462888901925,
+     0.07454411523066685
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H3_A3_vs_P1_box10_lagm1": {
+    "rho": 0.11131487692221907,
+    "ci95": [
+     -0.06615981965219671,
+     0.18167681843364727
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H3_A3_vs_P1_box10_lagp1": {
+    "rho": 0.047535571285394554,
+    "ci95": [
+     -0.23724587627063828,
+     0.1346496094394168
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H3_A3_vs_P2_box10_lagm1": {
+    "rho": 0.05639278272173881,
+    "ci95": [
+     -0.11664856348223275,
+     0.12352453857067981
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H3_A3_vs_P2_box10_lagp1": {
+    "rho": 0.006982453153512264,
+    "ci95": [
+     -0.2717023455939067,
+     0.08374718667103193
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H3_A3_vs_P1_box10_rank_residual_after_month_and_weekday": {
+    "rho": 0.020283114223378102,
+    "ci95": [
+     -0.10497268671641896,
+     0.07823504169689374
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   },
+   "H3_A3_vs_P2_box10_rank_residual_after_month_and_weekday": {
+    "rho": 0.021194733162518995,
+    "ci95": [
+     -0.10737865815152474,
+     0.08113205385511832
+    ],
+    "recorders": 11,
+    "stations": 6,
+    "days": 1099
+   }
+  },
+  "E5_coverage": {
+   "01_Richards_Bay": {
+    "recorders": 3,
+    "days_12_observed_hours": 694,
+    "days_12_clock_hours": 702,
+    "first": "2017-05-09",
+    "last": "2024-05-25",
+    "days_with_vessel_box10": 702,
+    "days_with_vessel_c5": 702,
+    "median_peak_vessels_box10": 27.0,
+    "median_vessel_hours_box10": 590.0,
+    "median_peak_moving_vessels_box10": 3.0,
+    "median_peak_vessels_box25": 41.0,
+    "median_vessel_hours_box25": 922.5,
+    "max_peak_vessels_box10": 51.0
+   },
+   "02_Durban": {
+    "recorders": 1,
+    "days_12_observed_hours": 31,
+    "days_12_clock_hours": 31,
+    "first": "2025-10-28",
+    "last": "2025-12-06",
+    "days_with_vessel_box10": 31,
+    "days_with_vessel_c5": 31,
+    "median_peak_vessels_box10": 60.0,
+    "median_vessel_hours_box10": 1398.0,
+    "median_peak_moving_vessels_box10": 4.0,
+    "median_peak_vessels_box25": 76.0,
+    "median_vessel_hours_box25": 1726.0,
+    "max_peak_vessels_box10": 69.0
+   },
+   "03_Cape_Recife": {
+    "recorders": 1,
+    "days_12_observed_hours": 0,
+    "days_12_clock_hours": 19,
+    "first": "2024-03-05",
+    "last": "2024-03-23",
+    "days_with_vessel_box10": 19,
+    "days_with_vessel_c5": 19,
+    "median_peak_vessels_box10": 23.0,
+    "median_vessel_hours_box10": 463.0,
+    "median_peak_moving_vessels_box10": 3.0,
+    "median_peak_vessels_box25": 43.0,
+    "median_vessel_hours_box25": 921.0,
+    "max_peak_vessels_box10": 33.0
+   },
+   "04_Bird_Island": {
+    "recorders": 2,
+    "days_12_observed_hours": 33,
+    "days_12_clock_hours": 33,
+    "first": "2022-03-21",
+    "last": "2024-06-29",
+    "days_with_vessel_box10": 33,
+    "days_with_vessel_c5": 32,
+    "median_peak_vessels_box10": 2.0,
+    "median_vessel_hours_box10": 13.0,
+    "median_peak_moving_vessels_box10": 2.0,
+    "median_peak_vessels_box25": 6.0,
+    "median_vessel_hours_box25": 88.0,
+    "max_peak_vessels_box10": 4.0
+   },
+   "05_St_Croix_Island": {
+    "recorders": 3,
+    "days_12_observed_hours": 175,
+    "days_12_clock_hours": 176,
+    "first": "2022-04-06",
+    "last": "2025-09-19",
+    "days_with_vessel_box10": 176,
+    "days_with_vessel_c5": 176,
+    "median_peak_vessels_box10": 20.5,
+    "median_vessel_hours_box10": 435.0,
+    "median_peak_moving_vessels_box10": 3.0,
+    "median_peak_vessels_box25": 44.0,
+    "median_vessel_hours_box25": 942.5,
+    "max_peak_vessels_box10": 40.0
+   },
+   "06_Riy_Banks": {
+    "recorders": 1,
+    "days_12_observed_hours": 0,
+    "days_12_clock_hours": 14,
+    "first": "2024-03-05",
+    "last": "2024-04-05",
+    "days_with_vessel_box10": 14,
+    "days_with_vessel_c5": 13,
+    "median_peak_vessels_box10": 4.0,
+    "median_vessel_hours_box10": 29.0,
+    "median_peak_moving_vessels_box10": 3.0,
+    "median_peak_vessels_box25": 55.0,
+    "median_vessel_hours_box25": 1176.5,
+    "max_peak_vessels_box10": 6.0
+   },
+   "07_St_Francis": {
+    "recorders": 1,
+    "days_12_observed_hours": 0,
+    "days_12_clock_hours": 473,
+    "first": "2015-04-21",
+    "last": "2018-02-28",
+    "days_with_vessel_box10": 376,
+    "days_with_vessel_c5": 190,
+    "median_peak_vessels_box10": 1.0,
+    "median_vessel_hours_box10": 11.0,
+    "median_peak_moving_vessels_box10": 1.0,
+    "median_peak_vessels_box25": 4.0,
+    "median_vessel_hours_box25": 44.0,
+    "max_peak_vessels_box10": 10.0
+   },
+   "09_Fish_Hoek": {
+    "recorders": 2,
+    "days_12_observed_hours": 69,
+    "days_12_clock_hours": 72,
+    "first": "2016-09-13",
+    "last": "2021-09-28",
+    "days_with_vessel_box10": 72,
+    "days_with_vessel_c5": 36,
+    "median_peak_vessels_box10": 8.0,
+    "median_vessel_hours_box10": 126.0,
+    "median_peak_moving_vessels_box10": 3.0,
+    "median_peak_vessels_box25": 32.0,
+    "median_vessel_hours_box25": 617.5,
+    "max_peak_vessels_box10": 17.0
+   },
+   "10_Sea_Point": {
+    "recorders": 1,
+    "days_12_observed_hours": 3,
+    "days_12_clock_hours": 3,
+    "first": "2018-10-11",
+    "last": "2018-10-13",
+    "days_with_vessel_box10": 3,
+    "days_with_vessel_c5": 3,
+    "median_peak_vessels_box10": 74.0,
+    "median_vessel_hours_box10": 1585.0,
+    "median_peak_moving_vessels_box10": 4.0,
+    "median_peak_vessels_box25": 85.0,
+    "median_vessel_hours_box25": 1749.0,
+    "max_peak_vessels_box10": 79.0
+   },
+   "13_Saldhana_Bay": {
+    "recorders": 2,
+    "days_12_observed_hours": 102,
+    "days_12_clock_hours": 102,
+    "first": "2022-03-22",
+    "last": "2023-05-28",
+    "days_with_vessel_box10": 102,
+    "days_with_vessel_c5": 102,
+    "median_peak_vessels_box10": 22.0,
+    "median_vessel_hours_box10": 434.5,
+    "median_peak_moving_vessels_box10": 3.0,
+    "median_peak_vessels_box25": 25.0,
+    "median_vessel_hours_box25": 469.0,
+    "max_peak_vessels_box10": 35.0
+   }
+  }
+ },
+ "post_hoc": {
+  "Pa_H1_A1_vs_P1_box10_days_with_12_clock_hours": {
+   "rho": 0.004580125090732882,
+   "ci95": [
+    -0.05417750919490348,
+    0.14933393979174558
+   ],
+   "recorders": 14,
+   "stations": 9,
+   "days": 1617,
+   "perm_p": 0.7765,
+   "perm_null_sd": 0.014788804605192371,
+   "decision_if_primary": "inconclusive",
+   "per_recorder": [
+    {
+     "recorder": "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000",
+     "n_days": 345,
+     "rho": -0.0074,
+     "pooled": true,
+     "perm_p": 0.9865
+    },
+    {
+     "recorder": "01_Richards_Bay|5708_Richards_Bay_5708.1.24000",
+     "n_days": 112,
+     "rho": 0.0265,
+     "pooled": true,
+     "perm_p": 0.1615
+    },
+    {
+     "recorder": "01_Richards_Bay|7005_Richards_Bay_7005.1.24000",
+     "n_days": 245,
+     "rho": -0.1749,
+     "pooled": true,
+     "perm_p": 0.965
+    },
+    {
+     "recorder": "02_Durban|8230_ST600_8230.1.48000",
+     "n_days": 31,
+     "rho": -0.1983,
+     "pooled": true,
+     "perm_p": 0.7595
+    },
+    {
+     "recorder": "03_Cape_Recife|8210_ST600_8210.1.48000",
+     "n_days": 19,
+     "rho": 0.4175,
+     "pooled": true,
+     "perm_p": 0.035
+    },
+    {
+     "recorder": "04_Bird_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": -0.085,
+     "pooled": true,
+     "perm_p": 0.78
+    },
+    {
+     "recorder": "04_Bird_Island|URN_8321_8321.1.12000",
+     "n_days": 1,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.5447,
+     "pooled": true,
+     "perm_p": 0.4755
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000",
+     "n_days": 49,
+     "rho": 0.368,
+     "pooled": true,
+     "perm_p": 0.625
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN_8321_8321.1.12000",
+     "n_days": 95,
+     "rho": 0.1194,
+     "pooled": true,
+     "perm_p": 0.2885
+    },
+    {
+     "recorder": "06_Riy_Banks|8230_ST600_8230.1.48000",
+     "n_days": 14,
+     "rho": 0.2462,
+     "pooled": true,
+     "perm_p": 0.312
+    },
+    {
+     "recorder": "07_St_Francis|SM2M_Cape_StFrancis_SM2M.1.48000",
+     "n_days": 473,
+     "rho": 0.0011,
+     "pooled": true,
+     "perm_p": 0.7005
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000",
+     "n_days": 68,
+     "rho": 0.1396,
+     "pooled": true,
+     "perm_p": 0.19
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_5344_ST5344.1.96000",
+     "n_days": 4,
+     "rho": -0.8,
+     "pooled": false
+    },
+    {
+     "recorder": "10_Sea_Point|ST300_201650217_ST201650217.1.96000",
+     "n_days": 3,
+     "rho": -0.5,
+     "pooled": false
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": -0.0422,
+     "pooled": true,
+     "perm_p": 0.0905
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": -0.1398,
+     "pooled": true,
+     "perm_p": 0.4935
+    }
+   ]
+  },
+  "Pb_H1_A1_vs_P1_mvbox10_moving_vessels": {
+   "rho": -0.0014675056405496322,
+   "ci95": [
+    -0.11878058159355595,
+    0.04217951263570632
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.781,
+   "perm_null_sd": 0.022919851452011086,
+   "decision_if_primary": "contradicted",
+   "per_recorder": [
+    {
+     "recorder": "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000",
+     "n_days": 343,
+     "rho": 0.1338,
+     "pooled": true,
+     "perm_p": 0.313,
+     "ci95_days": [
+      0.0232,
+      0.238
+     ]
+    },
+    {
+     "recorder": "01_Richards_Bay|5708_Richards_Bay_5708.1.24000",
+     "n_days": 108,
+     "rho": 0.0843,
+     "pooled": true,
+     "perm_p": 0.045,
+     "ci95_days": [
+      -0.0946,
+      0.2597
+     ]
+    },
+    {
+     "recorder": "01_Richards_Bay|7005_Richards_Bay_7005.1.24000",
+     "n_days": 243,
+     "rho": -0.1095,
+     "pooled": true,
+     "perm_p": 0.691,
+     "ci95_days": [
+      -0.2377,
+      0.0283
+     ]
+    },
+    {
+     "recorder": "02_Durban|8230_ST600_8230.1.48000",
+     "n_days": 31,
+     "rho": -0.2007,
+     "pooled": true,
+     "perm_p": 0.892,
+     "ci95_days": [
+      -0.5791,
+      0.2074
+     ]
+    },
+    {
+     "recorder": "04_Bird_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": -0.0988,
+     "pooled": true,
+     "perm_p": 0.8945,
+     "ci95_days": [
+      -0.4382,
+      0.2714
+     ]
+    },
+    {
+     "recorder": "04_Bird_Island|URN_8321_8321.1.12000",
+     "n_days": 1,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.2263,
+     "pooled": true,
+     "perm_p": 0.861,
+     "ci95_days": [
+      -0.1425,
+      0.5372
+     ]
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000",
+     "n_days": 49,
+     "rho": -0.2903,
+     "pooled": true,
+     "perm_p": 0.9815,
+     "ci95_days": [
+      -0.5612,
+      0.0002
+     ]
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN_8321_8321.1.12000",
+     "n_days": 94,
+     "rho": -0.1575,
+     "pooled": true,
+     "perm_p": 0.857,
+     "ci95_days": [
+      -0.3672,
+      0.0438
+     ]
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000",
+     "n_days": 65,
+     "rho": 0.1288,
+     "pooled": true,
+     "perm_p": 0.3725,
+     "ci95_days": [
+      -0.1211,
+      0.3556
+     ]
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_5344_ST5344.1.96000",
+     "n_days": 4,
+     "rho": 1.0,
+     "pooled": false
+    },
+    {
+     "recorder": "10_Sea_Point|ST300_201650217_ST201650217.1.96000",
+     "n_days": 3,
+     "rho": 0.5,
+     "pooled": false
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": 0.0761,
+     "pooled": true,
+     "perm_p": 0.219,
+     "ci95_days": [
+      -0.1627,
+      0.3217
+     ]
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": -0.2063,
+     "pooled": true,
+     "perm_p": 0.712,
+     "ci95_days": [
+      -0.4982,
+      0.1313
+     ]
+    }
+   ]
+  },
+  "Pb_H1_A1_vs_P2_mvbox10_moving_vessels": {
+   "rho": 0.05105365623372158,
+   "ci95": [
+    -0.05615880895304758,
+    0.07761899640515073
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.1505,
+   "perm_null_sd": 0.022725282209159717,
+   "decision_if_primary": "inconclusive",
+   "per_recorder": [
+    {
+     "recorder": "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000",
+     "n_days": 343,
+     "rho": 0.2074,
+     "pooled": true,
+     "perm_p": 0.011,
+     "ci95_days": [
+      0.0923,
+      0.3107
+     ]
+    },
+    {
+     "recorder": "01_Richards_Bay|5708_Richards_Bay_5708.1.24000",
+     "n_days": 108,
+     "rho": 0.0338,
+     "pooled": true,
+     "perm_p": 0.093,
+     "ci95_days": [
+      -0.1462,
+      0.2223
+     ]
+    },
+    {
+     "recorder": "01_Richards_Bay|7005_Richards_Bay_7005.1.24000",
+     "n_days": 243,
+     "rho": -0.0761,
+     "pooled": true,
+     "perm_p": 0.633,
+     "ci95_days": [
+      -0.2,
+      0.0523
+     ]
+    },
+    {
+     "recorder": "02_Durban|8230_ST600_8230.1.48000",
+     "n_days": 31,
+     "rho": -0.332,
+     "pooled": true,
+     "perm_p": 0.928,
+     "ci95_days": [
+      -0.6243,
+      0.0403
+     ]
+    },
+    {
+     "recorder": "04_Bird_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.115,
+     "pooled": true,
+     "perm_p": 0.442,
+     "ci95_days": [
+      -0.2789,
+      0.4916
+     ]
+    },
+    {
+     "recorder": "04_Bird_Island|URN_8321_8321.1.12000",
+     "n_days": 1,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.2579,
+     "pooled": true,
+     "perm_p": 0.9365,
+     "ci95_days": [
+      -0.1133,
+      0.5759
+     ]
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000",
+     "n_days": 49,
+     "rho": 0.0483,
+     "pooled": true,
+     "perm_p": 0.881,
+     "ci95_days": [
+      -0.2294,
+      0.3064
+     ]
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN_8321_8321.1.12000",
+     "n_days": 94,
+     "rho": -0.058,
+     "pooled": true,
+     "perm_p": 0.4475,
+     "ci95_days": [
+      -0.2636,
+      0.1577
+     ]
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000",
+     "n_days": 65,
+     "rho": 0.0903,
+     "pooled": true,
+     "perm_p": 0.4655,
+     "ci95_days": [
+      -0.1598,
+      0.3166
+     ]
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_5344_ST5344.1.96000",
+     "n_days": 4,
+     "rho": 0.8,
+     "pooled": false
+    },
+    {
+     "recorder": "10_Sea_Point|ST300_201650217_ST201650217.1.96000",
+     "n_days": 3,
+     "rho": -0.5,
+     "pooled": false
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": 0.2405,
+     "pooled": true,
+     "perm_p": 0.0325,
+     "ci95_days": [
+      -0.0072,
+      0.4795
+     ]
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": -0.3091,
+     "pooled": true,
+     "perm_p": 0.7615,
+     "ci95_days": [
+      -0.5628,
+      -0.0053
+     ]
+    }
+   ]
+  },
+  "Pb_H1_A1_vs_P1_mvdw25_moving_vessels": {
+   "rho": 0.011961818325411872,
+   "ci95": [
+    -0.13438581835041488,
+    0.0603939643001927
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.563,
+   "perm_null_sd": 0.02322934347708731,
+   "decision_if_primary": "inconclusive",
+   "per_recorder": [
+    {
+     "recorder": "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000",
+     "n_days": 343,
+     "rho": 0.1614,
+     "pooled": true,
+     "perm_p": 0.089,
+     "ci95_days": [
+      0.0505,
+      0.2649
+     ]
+    },
+    {
+     "recorder": "01_Richards_Bay|5708_Richards_Bay_5708.1.24000",
+     "n_days": 108,
+     "rho": 0.0651,
+     "pooled": true,
+     "perm_p": 0.7345,
+     "ci95_days": [
+      -0.1321,
+      0.2619
+     ]
+    },
+    {
+     "recorder": "01_Richards_Bay|7005_Richards_Bay_7005.1.24000",
+     "n_days": 243,
+     "rho": -0.0744,
+     "pooled": true,
+     "perm_p": 0.2935,
+     "ci95_days": [
+      -0.1985,
+      0.0467
+     ]
+    },
+    {
+     "recorder": "02_Durban|8230_ST600_8230.1.48000",
+     "n_days": 31,
+     "rho": -0.3008,
+     "pooled": true,
+     "perm_p": 0.939,
+     "ci95_days": [
+      -0.6112,
+      0.0595
+     ]
+    },
+    {
+     "recorder": "04_Bird_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.1232,
+     "pooled": true,
+     "perm_p": 0.5575,
+     "ci95_days": [
+      -0.2515,
+      0.4768
+     ]
+    },
+    {
+     "recorder": "04_Bird_Island|URN_8321_8321.1.12000",
+     "n_days": 1,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": -0.0711,
+     "pooled": true,
+     "perm_p": 0.936,
+     "ci95_days": [
+      -0.4137,
+      0.2966
+     ]
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000",
+     "n_days": 49,
+     "rho": -0.24,
+     "pooled": true,
+     "perm_p": 0.993,
+     "ci95_days": [
+      -0.5042,
+      0.0525
+     ]
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN_8321_8321.1.12000",
+     "n_days": 94,
+     "rho": -0.1469,
+     "pooled": true,
+     "perm_p": 0.823,
+     "ci95_days": [
+      -0.3432,
+      0.0579
+     ]
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000",
+     "n_days": 65,
+     "rho": 0.0308,
+     "pooled": true,
+     "perm_p": 0.193,
+     "ci95_days": [
+      -0.2447,
+      0.277
+     ]
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_5344_ST5344.1.96000",
+     "n_days": 4,
+     "rho": 0.8,
+     "pooled": false
+    },
+    {
+     "recorder": "10_Sea_Point|ST300_201650217_ST201650217.1.96000",
+     "n_days": 3,
+     "rho": 1.0,
+     "pooled": false
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": 0.2215,
+     "pooled": true,
+     "perm_p": 0.161,
+     "ci95_days": [
+      -0.0483,
+      0.4784
+     ]
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": -0.2035,
+     "pooled": true,
+     "perm_p": 0.495,
+     "ci95_days": [
+      -0.4534,
+      0.0766
+     ]
+    }
+   ]
+  },
+  "Pd_H1_A1_vs_P1_box10_day_shift_minus_2h": {
+   "rho": -0.008593052303466756,
+   "ci95": [
+    -0.08959068244163189,
+    0.18802706719246018
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1091,
+   "perm_p": 0.917,
+   "perm_null_sd": 0.019157216881979487,
+   "decision_if_primary": "inconclusive"
+  },
+  "Pd_H1_A1_vs_P2_box10_day_shift_minus_2h": {
+   "rho": -0.021285635925927218,
+   "ci95": [
+    -0.09457493444308297,
+    0.21016757585937829
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1091,
+   "perm_p": 0.8835,
+   "perm_null_sd": 0.018842212808643614,
+   "decision_if_primary": "inconclusive"
+  },
+  "Pa_H2_A2_vs_P1_box10_days_with_12_clock_hours": {
+   "rho": 0.02291942237206784,
+   "ci95": [
+    -0.0068143549871022,
+    0.09493309746454921
+   ],
+   "recorders": 12,
+   "stations": 7,
+   "days": 1584,
+   "perm_p": 0.2435,
+   "perm_null_sd": 0.01827909606745811,
+   "decision_if_primary": "supported",
+   "per_recorder": [
+    {
+     "recorder": "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000",
+     "n_days": 345,
+     "rho": -0.0783,
+     "pooled": true,
+     "perm_p": 0.1875
+    },
+    {
+     "recorder": "01_Richards_Bay|5708_Richards_Bay_5708.1.24000",
+     "n_days": 112,
+     "rho": -0.0046,
+     "pooled": true,
+     "perm_p": 0.9765
+    },
+    {
+     "recorder": "01_Richards_Bay|7005_Richards_Bay_7005.1.24000",
+     "n_days": 245,
+     "rho": 0.1198,
+     "pooled": true,
+     "perm_p": 0.2915
+    },
+    {
+     "recorder": "02_Durban|8230_ST600_8230.1.48000",
+     "n_days": 31,
+     "rho": 0.1428,
+     "pooled": true,
+     "perm_p": 0.3675
+    },
+    {
+     "recorder": "03_Cape_Recife|8210_ST600_8210.1.48000",
+     "n_days": 19,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "04_Bird_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": -0.0529,
+     "pooled": true,
+     "perm_p": 0.939
+    },
+    {
+     "recorder": "04_Bird_Island|URN_8321_8321.1.12000",
+     "n_days": 1,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.0951,
+     "pooled": true,
+     "perm_p": 0.585
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000",
+     "n_days": 49,
+     "rho": 0.4497,
+     "pooled": true,
+     "perm_p": 0.0015
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN_8321_8321.1.12000",
+     "n_days": 95,
+     "rho": 0.0679,
+     "pooled": true,
+     "perm_p": 0.556
+    },
+    {
+     "recorder": "06_Riy_Banks|8230_ST600_8230.1.48000",
+     "n_days": 14,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "07_St_Francis|SM2M_Cape_StFrancis_SM2M.1.48000",
+     "n_days": 473,
+     "rho": 0.0121,
+     "pooled": true,
+     "perm_p": 0.697
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000",
+     "n_days": 68,
+     "rho": -0.0637,
+     "pooled": true,
+     "perm_p": 0.5965
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_5344_ST5344.1.96000",
+     "n_days": 4,
+     "rho": 0.2582,
+     "pooled": false
+    },
+    {
+     "recorder": "10_Sea_Point|ST300_201650217_ST201650217.1.96000",
+     "n_days": 3,
+     "rho": 0.866,
+     "pooled": false
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": 0.1382,
+     "pooled": true,
+     "perm_p": 0.34
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": -0.1505,
+     "pooled": true,
+     "perm_p": 0.277
+    }
+   ]
+  },
+  "Pb_H2_A2_vs_P1_mvbox10_moving_vessels": {
+   "rho": 0.0935097806964968,
+   "ci95": [
+    0.01944423986163722,
+    0.10962964652623905
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.0015,
+   "perm_null_sd": 0.026555999741360914,
+   "decision_if_primary": "supported",
+   "per_recorder": [
+    {
+     "recorder": "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000",
+     "n_days": 343,
+     "rho": 0.0319,
+     "pooled": true,
+     "perm_p": 0.6635,
+     "ci95_days": [
+      -0.0741,
+      0.1247
+     ]
+    },
+    {
+     "recorder": "01_Richards_Bay|5708_Richards_Bay_5708.1.24000",
+     "n_days": 108,
+     "rho": 0.2506,
+     "pooled": true,
+     "perm_p": 0.0095,
+     "ci95_days": [
+      0.0623,
+      0.4282
+     ]
+    },
+    {
+     "recorder": "01_Richards_Bay|7005_Richards_Bay_7005.1.24000",
+     "n_days": 243,
+     "rho": 0.1665,
+     "pooled": true,
+     "perm_p": 0.092,
+     "ci95_days": [
+      0.0449,
+      0.2803
+     ]
+    },
+    {
+     "recorder": "02_Durban|8230_ST600_8230.1.48000",
+     "n_days": 31,
+     "rho": 0.1047,
+     "pooled": true,
+     "perm_p": 0.542,
+     "ci95_days": [
+      -0.2371,
+      0.4274
+     ]
+    },
+    {
+     "recorder": "04_Bird_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.004,
+     "pooled": true,
+     "perm_p": 1.0,
+     "ci95_days": [
+      -0.2161,
+      0.3031
+     ]
+    },
+    {
+     "recorder": "04_Bird_Island|URN_8321_8321.1.12000",
+     "n_days": 1,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.027,
+     "pooled": true,
+     "perm_p": 0.872,
+     "ci95_days": [
+      -0.4022,
+      0.4218
+     ]
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000",
+     "n_days": 49,
+     "rho": 0.0811,
+     "pooled": true,
+     "perm_p": 0.5125,
+     "ci95_days": [
+      -0.1692,
+      0.3272
+     ]
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN_8321_8321.1.12000",
+     "n_days": 94,
+     "rho": 0.1376,
+     "pooled": true,
+     "perm_p": 0.2045,
+     "ci95_days": [
+      -0.0668,
+      0.3252
+     ]
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000",
+     "n_days": 65,
+     "rho": 0.0435,
+     "pooled": true,
+     "perm_p": 0.715,
+     "ci95_days": [
+      -0.1994,
+      0.2861
+     ]
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_5344_ST5344.1.96000",
+     "n_days": 4,
+     "rho": 0.2582,
+     "pooled": false
+    },
+    {
+     "recorder": "10_Sea_Point|ST300_201650217_ST201650217.1.96000",
+     "n_days": 3,
+     "rho": 0.0,
+     "pooled": false
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": 0.1381,
+     "pooled": true,
+     "perm_p": 0.337,
+     "ci95_days": [
+      -0.1249,
+      0.3812
+     ]
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": -0.1214,
+     "pooled": true,
+     "perm_p": 0.3985,
+     "ci95_days": [
+      -0.3334,
+      0.0954
+     ]
+    }
+   ]
+  },
+  "Pb_H2_A2_vs_P2_mvbox10_moving_vessels": {
+   "rho": 0.10245580193108131,
+   "ci95": [
+    0.0035290842844418863,
+    0.12730962628951095
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.0005,
+   "perm_null_sd": 0.025703195178987146,
+   "decision_if_primary": "inconclusive",
+   "per_recorder": [
+    {
+     "recorder": "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000",
+     "n_days": 343,
+     "rho": -0.0106,
+     "pooled": true,
+     "perm_p": 0.932,
+     "ci95_days": [
+      -0.1099,
+      0.093
+     ]
+    },
+    {
+     "recorder": "01_Richards_Bay|5708_Richards_Bay_5708.1.24000",
+     "n_days": 108,
+     "rho": 0.2467,
+     "pooled": true,
+     "perm_p": 0.013,
+     "ci95_days": [
+      0.0612,
+      0.4314
+     ]
+    },
+    {
+     "recorder": "01_Richards_Bay|7005_Richards_Bay_7005.1.24000",
+     "n_days": 243,
+     "rho": 0.2827,
+     "pooled": true,
+     "perm_p": 0.0005,
+     "ci95_days": [
+      0.1671,
+      0.39
+     ]
+    },
+    {
+     "recorder": "02_Durban|8230_ST600_8230.1.48000",
+     "n_days": 31,
+     "rho": -0.0627,
+     "pooled": true,
+     "perm_p": 0.731,
+     "ci95_days": [
+      -0.4045,
+      0.2752
+     ]
+    },
+    {
+     "recorder": "04_Bird_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": -0.0382,
+     "pooled": true,
+     "perm_p": 0.803,
+     "ci95_days": [
+      -0.3921,
+      0.3326
+     ]
+    },
+    {
+     "recorder": "04_Bird_Island|URN_8321_8321.1.12000",
+     "n_days": 1,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.1142,
+     "pooled": true,
+     "perm_p": 0.641,
+     "ci95_days": [
+      -0.2652,
+      0.443
+     ]
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000",
+     "n_days": 49,
+     "rho": 0.1698,
+     "pooled": true,
+     "perm_p": 0.293,
+     "ci95_days": [
+      -0.1681,
+      0.4439
+     ]
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN_8321_8321.1.12000",
+     "n_days": 94,
+     "rho": 0.0422,
+     "pooled": true,
+     "perm_p": 0.649,
+     "ci95_days": [
+      -0.1708,
+      0.2378
+     ]
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000",
+     "n_days": 65,
+     "rho": 0.1514,
+     "pooled": true,
+     "perm_p": 0.2075,
+     "ci95_days": [
+      -0.0833,
+      0.3664
+     ]
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_5344_ST5344.1.96000",
+     "n_days": 4,
+     "rho": 0.2582,
+     "pooled": false
+    },
+    {
+     "recorder": "10_Sea_Point|ST300_201650217_ST201650217.1.96000",
+     "n_days": 3,
+     "rho": 0.866,
+     "pooled": false
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": -0.038,
+     "pooled": true,
+     "perm_p": 0.8145,
+     "ci95_days": [
+      -0.3356,
+      0.2413
+     ]
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": 0.0026,
+     "pooled": true,
+     "perm_p": 0.9865,
+     "ci95_days": [
+      -0.2302,
+      0.2366
+     ]
+    }
+   ]
+  },
+  "Pb_H2_A2_vs_P1_mvdw25_moving_vessels": {
+   "rho": 0.06175455038900387,
+   "ci95": [
+    -0.012994380957072792,
+    0.09126559210688868
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.059,
+   "perm_null_sd": 0.027692429732845334,
+   "decision_if_primary": "supported",
+   "per_recorder": [
+    {
+     "recorder": "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000",
+     "n_days": 343,
+     "rho": -0.031,
+     "pooled": true,
+     "perm_p": 0.836,
+     "ci95_days": [
+      -0.1364,
+      0.072
+     ]
+    },
+    {
+     "recorder": "01_Richards_Bay|5708_Richards_Bay_5708.1.24000",
+     "n_days": 108,
+     "rho": 0.1623,
+     "pooled": true,
+     "perm_p": 0.089,
+     "ci95_days": [
+      -0.0157,
+      0.3361
+     ]
+    },
+    {
+     "recorder": "01_Richards_Bay|7005_Richards_Bay_7005.1.24000",
+     "n_days": 243,
+     "rho": 0.2146,
+     "pooled": true,
+     "perm_p": 0.112,
+     "ci95_days": [
+      0.0963,
+      0.3298
+     ]
+    },
+    {
+     "recorder": "02_Durban|8230_ST600_8230.1.48000",
+     "n_days": 31,
+     "rho": 0.0252,
+     "pooled": true,
+     "perm_p": 0.876,
+     "ci95_days": [
+      -0.3036,
+      0.3399
+     ]
+    },
+    {
+     "recorder": "04_Bird_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.1048,
+     "pooled": true,
+     "perm_p": 0.666,
+     "ci95_days": [
+      -0.2808,
+      0.4196
+     ]
+    },
+    {
+     "recorder": "04_Bird_Island|URN_8321_8321.1.12000",
+     "n_days": 1,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.066,
+     "pooled": true,
+     "perm_p": 0.6995,
+     "ci95_days": [
+      -0.3597,
+      0.4731
+     ]
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000",
+     "n_days": 49,
+     "rho": -0.1841,
+     "pooled": true,
+     "perm_p": 0.2335,
+     "ci95_days": [
+      -0.4374,
+      0.0882
+     ]
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN_8321_8321.1.12000",
+     "n_days": 94,
+     "rho": 0.0799,
+     "pooled": true,
+     "perm_p": 0.404,
+     "ci95_days": [
+      -0.1217,
+      0.2726
+     ]
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000",
+     "n_days": 65,
+     "rho": 0.1524,
+     "pooled": true,
+     "perm_p": 0.2255,
+     "ci95_days": [
+      -0.0719,
+      0.379
+     ]
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_5344_ST5344.1.96000",
+     "n_days": 4,
+     "rho": 0.2582,
+     "pooled": false
+    },
+    {
+     "recorder": "10_Sea_Point|ST300_201650217_ST201650217.1.96000",
+     "n_days": 3,
+     "rho": -0.866,
+     "pooled": false
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": -0.0052,
+     "pooled": true,
+     "perm_p": 0.982,
+     "ci95_days": [
+      -0.2873,
+      0.2732
+     ]
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": -0.1052,
+     "pooled": true,
+     "perm_p": 0.467,
+     "ci95_days": [
+      -0.3604,
+      0.1749
+     ]
+    }
+   ]
+  },
+  "Pd_H2_A2_vs_P1_box10_day_shift_minus_2h": {
+   "rho": 0.041299123356644006,
+   "ci95": [
+    -0.008210728778449713,
+    0.15481327603449616
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1091,
+   "perm_p": 0.23,
+   "perm_null_sd": 0.022048085850553217,
+   "decision_if_primary": "inconclusive"
+  },
+  "Pd_H2_A2_vs_P2_box10_day_shift_minus_2h": {
+   "rho": 0.043486127795944275,
+   "ci95": [
+    -0.0051522380826992936,
+    0.1305766242145249
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1091,
+   "perm_p": 0.2755,
+   "perm_null_sd": 0.021932552042595997,
+   "decision_if_primary": "supported"
+  },
+  "Pa_H3_A3_vs_P1_box10_days_with_12_clock_hours": {
+   "rho": -0.0033647945448143438,
+   "ci95": [
+    -0.20570038167527116,
+    0.15854615890095658
+   ],
+   "recorders": 14,
+   "stations": 9,
+   "days": 1617,
+   "perm_p": 0.458,
+   "perm_null_sd": 0.013270036031157109,
+   "decision_if_primary": "does not follow (CI includes 0)",
+   "per_recorder": [
+    {
+     "recorder": "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000",
+     "n_days": 345,
+     "rho": 0.1849,
+     "pooled": true,
+     "perm_p": 0.0915
+    },
+    {
+     "recorder": "01_Richards_Bay|5708_Richards_Bay_5708.1.24000",
+     "n_days": 112,
+     "rho": -0.0073,
+     "pooled": true,
+     "perm_p": 0.305
+    },
+    {
+     "recorder": "01_Richards_Bay|7005_Richards_Bay_7005.1.24000",
+     "n_days": 245,
+     "rho": 0.3068,
+     "pooled": true,
+     "perm_p": 0.4945
+    },
+    {
+     "recorder": "02_Durban|8230_ST600_8230.1.48000",
+     "n_days": 31,
+     "rho": -0.0126,
+     "pooled": true,
+     "perm_p": 0.4155
+    },
+    {
+     "recorder": "03_Cape_Recife|8210_ST600_8210.1.48000",
+     "n_days": 19,
+     "rho": -0.3703,
+     "pooled": true,
+     "perm_p": 0.947
+    },
+    {
+     "recorder": "04_Bird_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.2683,
+     "pooled": true,
+     "perm_p": 0.174
+    },
+    {
+     "recorder": "04_Bird_Island|URN_8321_8321.1.12000",
+     "n_days": 1,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": -0.2688,
+     "pooled": true,
+     "perm_p": 0.6885
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000",
+     "n_days": 49,
+     "rho": 0.0045,
+     "pooled": true,
+     "perm_p": 0.608
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN_8321_8321.1.12000",
+     "n_days": 95,
+     "rho": -0.0999,
+     "pooled": true,
+     "perm_p": 0.443
+    },
+    {
+     "recorder": "06_Riy_Banks|8230_ST600_8230.1.48000",
+     "n_days": 14,
+     "rho": -0.0547,
+     "pooled": true,
+     "perm_p": 0.4375
+    },
+    {
+     "recorder": "07_St_Francis|SM2M_Cape_StFrancis_SM2M.1.48000",
+     "n_days": 473,
+     "rho": -0.2378,
+     "pooled": true,
+     "perm_p": 0.8795
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000",
+     "n_days": 68,
+     "rho": -0.2129,
+     "pooled": true,
+     "perm_p": 0.9485
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_5344_ST5344.1.96000",
+     "n_days": 4,
+     "rho": -0.8,
+     "pooled": false
+    },
+    {
+     "recorder": "10_Sea_Point|ST300_201650217_ST201650217.1.96000",
+     "n_days": 3,
+     "rho": 0.5,
+     "pooled": false
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": 0.114,
+     "pooled": true,
+     "perm_p": 0.036
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": -0.0894,
+     "pooled": true,
+     "perm_p": 0.3425
+    }
+   ]
+  },
+  "Pb_H3_A3_vs_P1_mvbox10_moving_vessels": {
+   "rho": 0.12871058378599934,
+   "ci95": [
+    0.09545815319952117,
+    0.19051008152514562
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.0005,
+   "perm_null_sd": 0.021463133775426448,
+   "decision_if_primary": "supported (weak positive)",
+   "per_recorder": [
+    {
+     "recorder": "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000",
+     "n_days": 343,
+     "rho": 0.1049,
+     "pooled": true,
+     "perm_p": 0.1295,
+     "ci95_days": [
+      0.0069,
+      0.204
+     ]
+    },
+    {
+     "recorder": "01_Richards_Bay|5708_Richards_Bay_5708.1.24000",
+     "n_days": 108,
+     "rho": 0.0402,
+     "pooled": true,
+     "perm_p": 0.903,
+     "ci95_days": [
+      -0.1407,
+      0.2137
+     ]
+    },
+    {
+     "recorder": "01_Richards_Bay|7005_Richards_Bay_7005.1.24000",
+     "n_days": 243,
+     "rho": 0.172,
+     "pooled": true,
+     "perm_p": 0.0075,
+     "ci95_days": [
+      0.0427,
+      0.2929
+     ]
+    },
+    {
+     "recorder": "02_Durban|8230_ST600_8230.1.48000",
+     "n_days": 31,
+     "rho": 0.2496,
+     "pooled": true,
+     "perm_p": 0.133,
+     "ci95_days": [
+      -0.1242,
+      0.576
+     ]
+    },
+    {
+     "recorder": "04_Bird_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.2697,
+     "pooled": true,
+     "perm_p": 0.19,
+     "ci95_days": [
+      -0.107,
+      0.5824
+     ]
+    },
+    {
+     "recorder": "04_Bird_Island|URN_8321_8321.1.12000",
+     "n_days": 1,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": -0.0524,
+     "pooled": true,
+     "perm_p": 0.4045,
+     "ci95_days": [
+      -0.3853,
+      0.3026
+     ]
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000",
+     "n_days": 49,
+     "rho": 0.2407,
+     "pooled": true,
+     "perm_p": 0.0215,
+     "ci95_days": [
+      -0.0315,
+      0.5236
+     ]
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN_8321_8321.1.12000",
+     "n_days": 94,
+     "rho": 0.2104,
+     "pooled": true,
+     "perm_p": 0.2035,
+     "ci95_days": [
+      0.0217,
+      0.4056
+     ]
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000",
+     "n_days": 65,
+     "rho": -0.027,
+     "pooled": true,
+     "perm_p": 0.5865,
+     "ci95_days": [
+      -0.2712,
+      0.2222
+     ]
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_5344_ST5344.1.96000",
+     "n_days": 4,
+     "rho": 1.0,
+     "pooled": false
+    },
+    {
+     "recorder": "10_Sea_Point|ST300_201650217_ST201650217.1.96000",
+     "n_days": 3,
+     "rho": -0.5,
+     "pooled": false
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": 0.1593,
+     "pooled": true,
+     "perm_p": 0.1305,
+     "ci95_days": [
+      -0.1239,
+      0.4485
+     ]
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": 0.1326,
+     "pooled": true,
+     "perm_p": 0.1235,
+     "ci95_days": [
+      -0.1468,
+      0.3927
+     ]
+    }
+   ]
+  },
+  "Pb_H3_A3_vs_P2_mvbox10_moving_vessels": {
+   "rho": 0.12806557841573468,
+   "ci95": [
+    0.07756783198769368,
+    0.15982623783434305
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.003,
+   "perm_null_sd": 0.02039192070940234,
+   "decision_if_primary": "supported (weak positive)",
+   "per_recorder": [
+    {
+     "recorder": "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000",
+     "n_days": 343,
+     "rho": 0.1129,
+     "pooled": true,
+     "perm_p": 0.3065,
+     "ci95_days": [
+      0.0222,
+      0.2096
+     ]
+    },
+    {
+     "recorder": "01_Richards_Bay|5708_Richards_Bay_5708.1.24000",
+     "n_days": 108,
+     "rho": 0.0619,
+     "pooled": true,
+     "perm_p": 0.6815,
+     "ci95_days": [
+      -0.1226,
+      0.231
+     ]
+    },
+    {
+     "recorder": "01_Richards_Bay|7005_Richards_Bay_7005.1.24000",
+     "n_days": 243,
+     "rho": 0.1901,
+     "pooled": true,
+     "perm_p": 0.0105,
+     "ci95_days": [
+      0.071,
+      0.3095
+     ]
+    },
+    {
+     "recorder": "02_Durban|8230_ST600_8230.1.48000",
+     "n_days": 31,
+     "rho": 0.0838,
+     "pooled": true,
+     "perm_p": 0.259,
+     "ci95_days": [
+      -0.2806,
+      0.4211
+     ]
+    },
+    {
+     "recorder": "04_Bird_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.2943,
+     "pooled": true,
+     "perm_p": 0.1635,
+     "ci95_days": [
+      -0.1056,
+      0.6643
+     ]
+    },
+    {
+     "recorder": "04_Bird_Island|URN_8321_8321.1.12000",
+     "n_days": 1,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.022,
+     "pooled": true,
+     "perm_p": 0.1765,
+     "ci95_days": [
+      -0.3198,
+      0.3714
+     ]
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000",
+     "n_days": 49,
+     "rho": 0.0938,
+     "pooled": true,
+     "perm_p": 0.233,
+     "ci95_days": [
+      -0.1872,
+      0.409
+     ]
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN_8321_8321.1.12000",
+     "n_days": 94,
+     "rho": 0.1926,
+     "pooled": true,
+     "perm_p": 0.195,
+     "ci95_days": [
+      -0.0139,
+      0.3917
+     ]
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000",
+     "n_days": 65,
+     "rho": -0.0351,
+     "pooled": true,
+     "perm_p": 0.7055,
+     "ci95_days": [
+      -0.2633,
+      0.2027
+     ]
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_5344_ST5344.1.96000",
+     "n_days": 4,
+     "rho": 0.8,
+     "pooled": false
+    },
+    {
+     "recorder": "10_Sea_Point|ST300_201650217_ST201650217.1.96000",
+     "n_days": 3,
+     "rho": 0.5,
+     "pooled": false
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": 0.2332,
+     "pooled": true,
+     "perm_p": 0.061,
+     "ci95_days": [
+      -0.0314,
+      0.4715
+     ]
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": 0.0865,
+     "pooled": true,
+     "perm_p": 0.1155,
+     "ci95_days": [
+      -0.1798,
+      0.3552
+     ]
+    }
+   ]
+  },
+  "Pb_H3_A3_vs_P1_mvdw25_moving_vessels": {
+   "rho": 0.1573177308750003,
+   "ci95": [
+    0.08091954268284243,
+    0.17960683501297728
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1099,
+   "perm_p": 0.0025,
+   "perm_null_sd": 0.02105903204207194,
+   "decision_if_primary": "follows presence",
+   "per_recorder": [
+    {
+     "recorder": "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000",
+     "n_days": 343,
+     "rho": 0.1231,
+     "pooled": true,
+     "perm_p": 0.3705,
+     "ci95_days": [
+      0.0192,
+      0.2272
+     ]
+    },
+    {
+     "recorder": "01_Richards_Bay|5708_Richards_Bay_5708.1.24000",
+     "n_days": 108,
+     "rho": 0.1398,
+     "pooled": true,
+     "perm_p": 0.3705,
+     "ci95_days": [
+      -0.0513,
+      0.3065
+     ]
+    },
+    {
+     "recorder": "01_Richards_Bay|7005_Richards_Bay_7005.1.24000",
+     "n_days": 243,
+     "rho": 0.2386,
+     "pooled": true,
+     "perm_p": 0.0065,
+     "ci95_days": [
+      0.1154,
+      0.3501
+     ]
+    },
+    {
+     "recorder": "02_Durban|8230_ST600_8230.1.48000",
+     "n_days": 31,
+     "rho": 0.0581,
+     "pooled": true,
+     "perm_p": 0.3045,
+     "ci95_days": [
+      -0.3427,
+      0.416
+     ]
+    },
+    {
+     "recorder": "04_Bird_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.0524,
+     "pooled": true,
+     "perm_p": 0.494,
+     "ci95_days": [
+      -0.3377,
+      0.4078
+     ]
+    },
+    {
+     "recorder": "04_Bird_Island|URN_8321_8321.1.12000",
+     "n_days": 1,
+     "rho": null,
+     "pooled": false
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000",
+     "n_days": 32,
+     "rho": 0.2049,
+     "pooled": true,
+     "perm_p": 0.086,
+     "ci95_days": [
+      -0.1592,
+      0.5135
+     ]
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000",
+     "n_days": 49,
+     "rho": 0.2382,
+     "pooled": true,
+     "perm_p": 0.126,
+     "ci95_days": [
+      -0.0154,
+      0.4512
+     ]
+    },
+    {
+     "recorder": "05_St_Croix_Island|URN_8321_8321.1.12000",
+     "n_days": 94,
+     "rho": 0.1957,
+     "pooled": true,
+     "perm_p": 0.054,
+     "ci95_days": [
+      0.0141,
+      0.3798
+     ]
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000",
+     "n_days": 65,
+     "rho": 0.0559,
+     "pooled": true,
+     "perm_p": 0.806,
+     "ci95_days": [
+      -0.1744,
+      0.2964
+     ]
+    },
+    {
+     "recorder": "09_Fish_Hoek|ST300_5344_ST5344.1.96000",
+     "n_days": 4,
+     "rho": 0.8,
+     "pooled": false
+    },
+    {
+     "recorder": "10_Sea_Point|ST300_201650217_ST201650217.1.96000",
+     "n_days": 3,
+     "rho": -1.0,
+     "pooled": false
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST300_5344_ST5344.1.96000",
+     "n_days": 49,
+     "rho": 0.2197,
+     "pooled": true,
+     "perm_p": 0.123,
+     "ci95_days": [
+      -0.058,
+      0.4795
+     ]
+    },
+    {
+     "recorder": "13_Saldhana_Bay|ST500_5350_ST500_5350.1.48000",
+     "n_days": 53,
+     "rho": 0.0578,
+     "pooled": true,
+     "perm_p": 0.2315,
+     "ci95_days": [
+      -0.2238,
+      0.3101
+     ]
+    }
+   ]
+  },
+  "Pd_H3_A3_vs_P1_box10_day_shift_minus_2h": {
+   "rho": 0.10576284939022651,
+   "ci95": [
+    -0.08339929537484794,
+    0.1789647994564956
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1091,
+   "perm_p": 0.176,
+   "perm_null_sd": 0.01763887962540193,
+   "decision_if_primary": "does not follow (CI includes 0)"
+  },
+  "Pd_H3_A3_vs_P2_box10_day_shift_minus_2h": {
+   "rho": 0.05543666997085017,
+   "ci95": [
+    -0.15906863456499376,
+    0.13150131565336526
+   ],
+   "recorders": 11,
+   "stations": 6,
+   "days": 1091,
+   "perm_p": 0.2185,
+   "perm_null_sd": 0.017451961986628226,
+   "decision_if_primary": "does not follow (CI includes 0)"
+  },
+  "Pc_det_hours_presence_percentile_dw25_lag2h": {
+   "mean_percentile": 0.5101853985169686,
+   "ci95": [
+    0.48092532668904475,
+    0.5436981716884663
+   ],
+   "mean_percentile_other_hours": 0.5017691861868283,
+   "hours": 593,
+   "days": 384
+  },
+  "Pc_rise_hours_presence_percentile_dw25_lag2h": {
+   "mean_percentile": 0.5037764619141316,
+   "ci95": [
+    0.48953014118152816,
+    0.5165229855982192
+   ],
+   "mean_percentile_other_hours": 0.49900470676725905,
+   "hours": 15621,
+   "days": 1098
+  },
+  "Pc_det_hours_presence_percentile_mvbox10_lag2h": {
+   "mean_percentile": 0.5452780632693295,
+   "ci95": [
+    0.5236666837908065,
+    0.5667002993386285
+   ],
+   "mean_percentile_other_hours": 0.5009220479739991,
+   "hours": 593,
+   "days": 384
+  },
+  "Pc_rise_hours_presence_percentile_mvbox10_lag2h": {
+   "mean_percentile": 0.5266269460357081,
+   "ci95": [
+    0.5217210983862322,
+    0.5316066818407021
+   ],
+   "mean_percentile_other_hours": 0.46157706574144935,
+   "hours": 15621,
+   "days": 1098
+  }
+ }
+}

@@ -1,0 +1,307 @@
+{
+ "within_1_blocks": {
+  "held_out_blocks": 37,
+  "neighbour_blocks": 56,
+  "pooled": {
+   "ratio": 2.09207540688152,
+   "ci95": [
+    1.5175757682736937,
+    2.837798858804576
+   ],
+   "held_out_days": 245,
+   "neighbour_days": 306,
+   "held_out_events": 178,
+   "neighbour_events": 109,
+   "held_out_rate_per_24h_obs": 1.0262816508912698,
+   "neighbour_rate_per_24h_obs": 0.49055672062082184
+  },
+  "by_recorder": {
+   "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000": {
+    "ratio": 1.116359342752818,
+    "ci95": [
+     0.6734487789710613,
+     1.93279123430298
+    ],
+    "held_out_days": 46,
+    "neighbour_days": 75,
+    "held_out_events": 27,
+    "neighbour_events": 40,
+    "held_out_rate_per_24h_obs": 0.6172408318780759,
+    "neighbour_rate_per_24h_obs": 0.5529051518089405
+   },
+   "01_Richards_Bay|5708_Richards_Bay_5708.1.24000": {
+    "ratio": 1.5900741185897433,
+    "ci95": [
+     0.6413521572770755,
+     3.5571249536406637
+    ],
+    "held_out_days": 19,
+    "neighbour_days": 16,
+    "held_out_events": 28,
+    "neighbour_events": 15,
+    "held_out_rate_per_24h_obs": 1.5144230769230769,
+    "neighbour_rate_per_24h_obs": 0.952422946338022
+   },
+   "01_Richards_Bay|7005_Richards_Bay_7005.1.24000": {
+    "ratio": 4.616557739503953,
+    "ci95": [
+     1.9311970871183828,
+     15.947879687834499
+    ],
+    "held_out_days": 41,
+    "neighbour_days": 46,
+    "held_out_events": 30,
+    "neighbour_events": 7,
+    "held_out_rate_per_24h_obs": 0.7355319837229496,
+    "neighbour_rate_per_24h_obs": 0.1593247664659301
+   },
+   "02_Durban|8230_ST600_8230.1.48000": {
+    "ratio": 3.375,
+    "ci95": [
+     0.75,
+     20.25
+    ],
+    "held_out_days": 4,
+    "neighbour_days": 9,
+    "held_out_events": 6,
+    "neighbour_events": 4,
+    "held_out_rate_per_24h_obs": 1.5,
+    "neighbour_rate_per_24h_obs": 0.4444444444444444
+   },
+   "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000": {
+    "ratio": null,
+    "ci95": [
+     null,
+     null
+    ],
+    "held_out_days": 10,
+    "neighbour_days": 1,
+    "held_out_events": 5,
+    "neighbour_events": 0,
+    "held_out_rate_per_24h_obs": 1.0,
+    "neighbour_rate_per_24h_obs": 0.0
+   },
+   "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000": {
+    "ratio": 2.8534501642935375,
+    "ci95": [
+     0.5778428646249002,
+     null
+    ],
+    "held_out_days": 18,
+    "neighbour_days": 22,
+    "held_out_events": 13,
+    "neighbour_events": 5,
+    "held_out_rate_per_24h_obs": 1.366922234392114,
+    "neighbour_rate_per_24h_obs": 0.47904191616766467
+   },
+   "05_St_Croix_Island|URN_8321_8321.1.12000": {
+    "ratio": 2.1402842111282667,
+    "ci95": [
+     1.102444552175494,
+     4.378604286104284
+    ],
+    "held_out_days": 23,
+    "neighbour_days": 38,
+    "held_out_events": 38,
+    "neighbour_events": 29,
+    "held_out_rate_per_24h_obs": 2.2686567164179103,
+    "neighbour_rate_per_24h_obs": 1.0599791862324544
+   },
+   "07_St_Francis|SM2M_Cape_StFrancis_SM2M.1.48000": {
+    "ratio": 16.104964539007092,
+    "ci95": [
+     3.3188193213159973,
+     null
+    ],
+    "held_out_days": 47,
+    "neighbour_days": 48,
+    "held_out_events": 16,
+    "neighbour_events": 1,
+    "held_out_rate_per_24h_obs": 1.3617021276595744,
+    "neighbour_rate_per_24h_obs": 0.08455169984146557
+   },
+   "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000": {
+    "ratio": 3.3311350225616105,
+    "ci95": [
+     0.8767688145419527,
+     19.980874696286012
+    ],
+    "held_out_days": 8,
+    "neighbour_days": 18,
+    "held_out_events": 6,
+    "neighbour_events": 4,
+    "held_out_rate_per_24h_obs": 1.4994793474488024,
+    "neighbour_rate_per_24h_obs": 0.4501406689590497
+   },
+   "13_Saldhana_Bay|ST300_5344_ST5344.1.96000": {
+    "ratio": 1.6238401341531583,
+    "ci95": [
+     0.0,
+     null
+    ],
+    "held_out_days": 9,
+    "neighbour_days": 17,
+    "held_out_events": 3,
+    "neighbour_events": 4,
+    "held_out_rate_per_24h_obs": 0.4829513694801565,
+    "neighbour_rate_per_24h_obs": 0.297413125419528
+   }
+  }
+ },
+ "within_2_blocks": {
+  "held_out_blocks": 41,
+  "neighbour_blocks": 88,
+  "pooled": {
+   "ratio": 2.308045571360004,
+   "ci95": [
+    1.7133713659519674,
+    3.080833353707478
+   ],
+   "held_out_days": 269,
+   "neighbour_days": 472,
+   "held_out_events": 193,
+   "neighbour_events": 153,
+   "held_out_rate_per_24h_obs": 1.0535413728790428,
+   "neighbour_rate_per_24h_obs": 0.45646471887392115
+  },
+  "by_recorder": {
+   "01_Richards_Bay|201383949_Richards_Bay_201383949.1.24000": {
+    "ratio": 1.0761275086267057,
+    "ci95": [
+     0.6842331386983571,
+     1.7179567300769434
+    ],
+    "held_out_days": 51,
+    "neighbour_days": 110,
+    "held_out_events": 30,
+    "neighbour_events": 59,
+    "held_out_rate_per_24h_obs": 0.6154722894999287,
+    "neighbour_rate_per_24h_obs": 0.5719324936552922
+   },
+   "01_Richards_Bay|5708_Richards_Bay_5708.1.24000": {
+    "ratio": 1.8403044871794871,
+    "ci95": [
+     0.7672205322007629,
+     4.684768160464095
+    ],
+    "held_out_days": 19,
+    "neighbour_days": 19,
+    "held_out_events": 28,
+    "neighbour_events": 15,
+    "held_out_rate_per_24h_obs": 1.5144230769230769,
+    "neighbour_rate_per_24h_obs": 0.8229198415117343
+   },
+   "01_Richards_Bay|7005_Richards_Bay_7005.1.24000": {
+    "ratio": 2.482347475622125,
+    "ci95": [
+     1.1248656824026306,
+     5.967485516228917
+    ],
+    "held_out_days": 41,
+    "neighbour_days": 73,
+    "held_out_events": 30,
+    "neighbour_events": 21,
+    "held_out_rate_per_24h_obs": 0.7355319837229496,
+    "neighbour_rate_per_24h_obs": 0.29630500602604426
+   },
+   "02_Durban|8230_ST600_8230.1.48000": {
+    "ratio": 4.5,
+    "ci95": [
+     1.125,
+     15.768749999999983
+    ],
+    "held_out_days": 4,
+    "neighbour_days": 18,
+    "held_out_events": 6,
+    "neighbour_events": 6,
+    "held_out_rate_per_24h_obs": 1.5,
+    "neighbour_rate_per_24h_obs": 0.33333333333333337
+   },
+   "05_St_Croix_Island|URN.BirdIsland.2022_6509.1.24000": {
+    "ratio": 3.5,
+    "ci95": [
+     0.8783881578947368,
+     null
+    ],
+    "held_out_days": 10,
+    "neighbour_days": 6,
+    "held_out_events": 5,
+    "neighbour_events": 1,
+    "held_out_rate_per_24h_obs": 1.0,
+    "neighbour_rate_per_24h_obs": 0.2857142857142857
+   },
+   "05_St_Croix_Island|URN.StCroix.2022_6509.1.24000": {
+    "ratio": 2.8534501642935375,
+    "ci95": [
+     0.5888228782933859,
+     null
+    ],
+    "held_out_days": 18,
+    "neighbour_days": 22,
+    "held_out_events": 13,
+    "neighbour_events": 5,
+    "held_out_rate_per_24h_obs": 1.366922234392114,
+    "neighbour_rate_per_24h_obs": 0.47904191616766467
+   },
+   "05_St_Croix_Island|URN_8321_8321.1.12000": {
+    "ratio": 3.0992626955313525,
+    "ci95": [
+     1.5037737458224927,
+     5.674013940947079
+    ],
+    "held_out_days": 23,
+    "neighbour_days": 67,
+    "held_out_events": 38,
+    "neighbour_events": 37,
+    "held_out_rate_per_24h_obs": 2.2686567164179103,
+    "neighbour_rate_per_24h_obs": 0.7319988459477654
+   },
+   "07_St_Francis|SM2M_Cape_StFrancis_SM2M.1.48000": {
+    "ratio": 38.78636363636363,
+    "ci95": [
+     9.956579861111111,
+     null
+    ],
+    "held_out_days": 66,
+    "neighbour_days": 93,
+    "held_out_events": 28,
+    "neighbour_events": 1,
+    "held_out_rate_per_24h_obs": 1.6969696969696968,
+    "neighbour_rate_per_24h_obs": 0.04375170905113481
+   },
+   "09_Fish_Hoek|ST300_201650217_ST201650217.1.96000": {
+    "ratio": 3.3311350225616105,
+    "ci95": [
+     0.728484238208184,
+     18.058324633957632
+    ],
+    "held_out_days": 8,
+    "neighbour_days": 18,
+    "held_out_events": 6,
+    "neighbour_events": 4,
+    "held_out_rate_per_24h_obs": 1.4994793474488024,
+    "neighbour_rate_per_24h_obs": 0.4501406689590497
+   },
+   "13_Saldhana_Bay|ST300_5344_ST5344.1.96000": {
+    "ratio": 1.7194242593627724,
+    "ci95": [
+     0.0,
+     null
+    ],
+    "held_out_days": 9,
+    "neighbour_days": 18,
+    "held_out_events": 3,
+    "neighbour_events": 4,
+    "held_out_rate_per_24h_obs": 0.4829513694801565,
+    "neighbour_rate_per_24h_obs": 0.28087969961476567
+   }
+  }
+ },
+ "held_out_real_windows": {
+  "windows": 19827,
+  "with_evidence_gt_0_5": 194,
+  "fraction": 0.009784637111010238,
+  "note": "real held-out windows, nothing added; compare the 1.8% false-alarm rate on held-out mixtures, which carry added non-ship sound"
+ },
+ "all_real_windows_fraction": 0.005247148288973384
+}

@@ -1,0 +1,18 @@
+{
+ "_source": "Public leaderboard scores (1 - RMSE on ~30% of the hidden test), copied from the team's upload records: main route docs/EXPERIMENTS.md (slots 1-39) and fresh route RESULTS.md (22 Nov - 7 Dec 2026).",
+ "g3_ens8": {"score": 0.9465, "submission": "n8Jc47En", "date": "2026-12-07", "what": "the 8 models used in this write-up (old2 x B2ma)"},
+ "team_best_clean": {"score": 0.959596722, "slot": 25, "date": "2026-11-15", "what": "32-model per-cell median, main route"},
+ "uploads_total": 58,
+ "levers": [
+  {"change": "Add sound that must not count (non-ship ocean recordings) to training", "before": 0.6805, "after": 0.8667, "route": "main", "note": "bundled with re-timing and envelopes"},
+  {"change": "Uncounted pool = VTUAD's own ambient recordings", "before": 0.9175, "after": 0.9378, "route": "main", "note": ""},
+  {"change": "Convert ship clips exactly like the organisers' notebook", "before": 0.9429, "after": 0.9472, "route": "main", "note": "bundled with a second family"},
+  {"change": "Several recipe families, per-cell median instead of average", "before": 0.9520, "after": 0.9551, "route": "main", "note": "4-family average vs 7-family median"},
+  {"change": "Teach VTUAD's 38 background clips at a low dose", "before": 0.9552, "after": 0.9596, "route": "main", "note": "3-epoch top-up"},
+  {"change": "1-3 pieces of uncounted sound per window instead of 1", "before": 0.9399, "after": 0.9434, "route": "fresh", "note": "detection AUC 0.819 -> 0.861"},
+  {"change": "Old model design with exact settings, same recipe", "before": 0.9387, "after": 0.9431, "route": "fresh", "note": ""},
+  {"change": "Hide 6 of the 38 uncounted clips from training", "before": 0.9323, "after": 0.8239, "route": "fresh", "note": "single seed vs single seed: the library matters"},
+  {"change": "Frequency slide on half the ships", "before": 0.9596, "after": 0.9421, "route": "main", "note": "keep spectra intact"},
+  {"change": "Uniform share rule instead of log-odds", "before": 0.9431, "after": 0.9348, "route": "fresh", "note": ""}
+ ]
+}

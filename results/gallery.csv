@@ -1,0 +1,13 @@
+station,recorder,t_start,evidence,share,n_obs,label,chosen_by
+01_Richards_Bay,201383949_Richards_Bay_201383949.1.24000,2019-07-30 07:15:00,0.6360028386116028,0.025048889219760895,15,"['rise in high bands', 'peak at window edge']",
+01_Richards_Bay,5708_Richards_Bay_5708.1.24000,2021-07-24 15:45:00,0.9986305236816406,0.002332267351448536,14,"['rise across bands', 'no model-free rise']",
+01_Richards_Bay,7005_Richards_Bay_7005.1.24000,2023-07-20 21:29:00,0.5504429340362549,0.0062882802449166775,15,"['rise across bands', 'no model-free rise']",Figure A1a: lowest evidence
+02_Durban,8230_ST600_8230.1.48000,2025-11-25 08:00:00,0.6765233278274536,0.027030672878026962,15,"['rise in high bands', 'peak at window edge']",
+02_Durban,8230_ST600_8230.1.48000,2025-12-03 06:45:00,0.9200583100318909,0.00904543325304985,15,"['rise across bands', 'no model-free rise']",
+04_Bird_Island,URN.BirdIsland.2022_6509.1.24000,2022-04-21 19:05:00,0.8172532916069031,0.026064086705446243,15,"['rise in low bands', 'model-free rise']","Figure A1b: first with a rise only in low bands (not A1a, A1c, A1d)"
+05_St_Croix_Island,URN.StCroix.2022_6509.1.24000,2023-06-26 09:00:00,0.9993603229522705,0.030624110251665115,15,"['rise in high bands', 'model-free rise']",
+05_St_Croix_Island,URN_8321_8321.1.12000,2025-07-14 00:45:00,0.7446287870407104,0.012160728685557842,15,"['12 kHz unit, top bands blanked', 'rise in high bands']",Figure A1d: first from the 12 kHz unit
+07_St_Francis,SM2M_Cape_StFrancis_SM2M.1.48000,2017-02-17 09:00:00,0.9425498247146606,0.06986793875694275,5,"['5 of 15 minutes observed', 'rise across bands']",Figure A1c: first with fewer than 10 observed minutes
+09_Fish_Hoek,ST300_201650217_ST201650217.1.96000,2016-12-29 07:00:00,0.9255673289299011,0.007042162586003542,11,"['rise in low bands', 'no model-free rise']",
+10_Sea_Point,ST300_201650217_ST201650217.1.96000,2018-10-13 14:00:00,0.5685989260673523,0.008325938135385513,15,"['rise across bands', 'no model-free rise']",
+13_Saldhana_Bay,ST500_5350_ST500_5350.1.48000,2023-05-23 16:41:00,0.963241457939148,0.051872409880161285,15,"['rise in high bands', 'model-free rise']",

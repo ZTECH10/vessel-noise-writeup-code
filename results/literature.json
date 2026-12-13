@@ -1,0 +1,50 @@
+{
+ "reference": "Schoeman, Erbe & Plon 2022, J. Mar. Sci. Eng. 10(6):746, doi:10.3390/jmse10060746: vessels in 11-28% of samples, St Francis / Algoa Bay, 2015-2018",
+ "unit_note": "their unit: an acoustic sample with a detected vessel; ours: a clock hour with >= 1 observed minute in a window, or a 15-minute window",
+ "span": [
+  "2015-04-21 00:00:00",
+  "2018-02-28 14:00:00"
+ ],
+ "all": {
+  "recorded_hours": 11302,
+  "hours_with_event": 0.004600955583082641,
+  "hours_with_proxy": 0.264289506282074,
+  "windows": 27153,
+  "windows_with_event": 0.0019887305270135896,
+  "windows_with_proxy": 0.11663536257503775
+ },
+ "by_year": {
+  "2015": {
+   "recorded_hours": 2631,
+   "hours_with_event": 0.00798175598631699,
+   "hours_with_proxy": 0.44963892056252375,
+   "windows": 2631,
+   "windows_with_event": 0.00798175598631699,
+   "windows_with_proxy": 0.44963892056252375
+  },
+  "2016": {
+   "recorded_hours": 3616,
+   "hours_with_event": 0.0038716814159292035,
+   "hours_with_proxy": 0.26023230088495575,
+   "windows": 9364,
+   "windows_with_event": 0.00149508756941478,
+   "windows_with_proxy": 0.10753951302862025
+  },
+  "2017": {
+   "recorded_hours": 4584,
+   "hours_with_event": 0.0034904013961605585,
+   "hours_with_proxy": 0.17102966841186737,
+   "windows": 13747,
+   "windows_with_event": 0.001309376591256274,
+   "windows_with_proxy": 0.0643049392594748
+  },
+  "2018": {
+   "recorded_hours": 471,
+   "hours_with_event": 0.0021231422505307855,
+   "hours_with_proxy": 0.16772823779193205,
+   "windows": 1411,
+   "windows_with_event": 0.0007087172218284905,
+   "windows_with_proxy": 0.06591070163004961
+  }
+ }
+}

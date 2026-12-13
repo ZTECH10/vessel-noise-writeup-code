@@ -1,0 +1,411 @@
+{
+ "recorders": {
+  "01_Richards_Bay | 201383949_Richards_Bay_201383949.1.24000": {
+   "events": 232,
+   "p": 0.001,
+   "top_minutes": [
+    {
+     "minute": 59,
+     "events": 26,
+     "expected": 31.42646386441918
+    },
+    {
+     "minute": 14,
+     "events": 9,
+     "expected": 2.050781845337885
+    },
+    {
+     "minute": 44,
+     "events": 9,
+     "expected": 5.643185905447009
+    }
+   ],
+   "event_windows_with_spike": 1,
+   "windows_with_spike": 6399,
+   "windows": 32807,
+   "p_holm": 0.011,
+   "events_masked": 309,
+   "events_removed": 0,
+   "events_added": 77,
+   "fraction_removed": 0.0,
+   "rate_per_24h_obs": 0.6790105892156664,
+   "rate_masked_per_24h_obs": 0.9043718623605211
+  },
+  "01_Richards_Bay | 5708_Richards_Bay_5708.1.24000": {
+   "events": 74,
+   "p": 0.01,
+   "top_minutes": [
+    {
+     "minute": 58,
+     "events": 7,
+     "expected": 1.1737981004601978
+    },
+    {
+     "minute": 59,
+     "events": 3,
+     "expected": 1.5215901302261823
+    },
+    {
+     "minute": 52,
+     "events": 3,
+     "expected": 1.0796044257319102
+    }
+   ],
+   "event_windows_with_spike": 1,
+   "windows_with_spike": 1988,
+   "windows": 10213,
+   "p_holm": 0.09,
+   "events_masked": 102,
+   "events_removed": 0,
+   "events_added": 28,
+   "fraction_removed": 0.0,
+   "rate_per_24h_obs": 0.6993778057808931,
+   "rate_masked_per_24h_obs": 0.964007245806096
+  },
+  "01_Richards_Bay | 7005_Richards_Bay_7005.1.24000": {
+   "events": 124,
+   "p": 0.032,
+   "top_minutes": [
+    {
+     "minute": 44,
+     "events": 7,
+     "expected": 4.376470588235294
+    },
+    {
+     "minute": 59,
+     "events": 6,
+     "expected": 6.663563887093299
+    },
+    {
+     "minute": 16,
+     "events": 6,
+     "expected": 2.041284205990088
+    }
+   ],
+   "event_windows_with_spike": 1,
+   "windows_with_spike": 4728,
+   "windows": 23205,
+   "p_holm": 0.224,
+   "events_masked": 153,
+   "events_removed": 0,
+   "events_added": 29,
+   "fraction_removed": 0.0,
+   "rate_per_24h_obs": 0.5130297371067375,
+   "rate_masked_per_24h_obs": 0.633012498204281
+  },
+  "02_Durban | 8230_ST600_8230.1.48000": {
+   "events": 14,
+   "p": 0.359,
+   "top_minutes": [
+    {
+     "minute": 46,
+     "events": 2,
+     "expected": 0.2540322580645161
+    },
+    {
+     "minute": 14,
+     "events": 2,
+     "expected": 0.385752688172043
+    },
+    {
+     "minute": 29,
+     "events": 1,
+     "expected": 0.36693548387096775
+    }
+   ],
+   "event_windows_with_spike": 0,
+   "windows_with_spike": 12,
+   "windows": 2976,
+   "p_holm": 1.0,
+   "events_masked": 14,
+   "events_removed": 0,
+   "events_added": 0,
+   "fraction_removed": 0.0,
+   "rate_per_24h_obs": 0.45161290322580644,
+   "rate_masked_per_24h_obs": 0.45161290322580644
+  },
+  "05_St_Croix_Island | URN.BirdIsland.2022_6509.1.24000": {
+   "events": 20,
+   "p": 0.116,
+   "top_minutes": [
+    {
+     "minute": 29,
+     "events": 3,
+     "expected": 0.6050531914893618
+    },
+    {
+     "minute": 26,
+     "events": 3,
+     "expected": 0.3324468085106383
+    },
+    {
+     "minute": 57,
+     "events": 2,
+     "expected": 0.2726063829787234
+    }
+   ],
+   "event_windows_with_spike": 0,
+   "windows_with_spike": 35,
+   "windows": 3008,
+   "p_holm": 0.63,
+   "events_masked": 20,
+   "events_removed": 0,
+   "events_added": 0,
+   "fraction_removed": 0.0,
+   "rate_per_24h_obs": 0.6382978723404256,
+   "rate_masked_per_24h_obs": 0.6382978723404256
+  },
+  "05_St_Croix_Island | URN.StCroix.2022_6509.1.24000": {
+   "events": 23,
+   "p": 0.371,
+   "top_minutes": [
+    {
+     "minute": 12,
+     "events": 2,
+     "expected": 0.3790667808219178
+    },
+    {
+     "minute": 47,
+     "events": 2,
+     "expected": 0.3446061643835616
+    },
+    {
+     "minute": 15,
+     "events": 2,
+     "expected": 0.4775256849315068
+    }
+   ],
+   "event_windows_with_spike": 0,
+   "windows_with_spike": 64,
+   "windows": 4672,
+   "p_holm": 1.0,
+   "events_masked": 23,
+   "events_removed": 0,
+   "events_added": 0,
+   "fraction_removed": 0.0,
+   "rate_per_24h_obs": 0.4726769327377299,
+   "rate_masked_per_24h_obs": 0.4726769327377299
+  },
+  "05_St_Croix_Island | URN_8321_8321.1.12000": {
+   "events": 95,
+   "p": 0.105,
+   "top_minutes": [
+    {
+     "minute": 29,
+     "events": 4,
+     "expected": 2.567851999556885
+    },
+    {
+     "minute": 3,
+     "events": 4,
+     "expected": 1.5996455079206824
+    },
+    {
+     "minute": 6,
+     "events": 4,
+     "expected": 1.3260219341974078
+    }
+   ],
+   "event_windows_with_spike": 0,
+   "windows_with_spike": 67,
+   "windows": 9027,
+   "p_holm": 0.63,
+   "events_masked": 95,
+   "events_removed": 0,
+   "events_added": 0,
+   "fraction_removed": 0.0,
+   "rate_per_24h_obs": 1.0103845074375526,
+   "rate_masked_per_24h_obs": 1.0103845074375526
+  },
+  "07_St_Francis | SM2M_Cape_StFrancis_SM2M.1.48000": {
+   "events": 54,
+   "p": 0.002,
+   "top_minutes": [
+    {
+     "minute": 40,
+     "events": 6,
+     "expected": 3.4484587338415644
+    },
+    {
+     "minute": 7,
+     "events": 5,
+     "expected": 0.4255883327809082
+    },
+    {
+     "minute": 24,
+     "events": 4,
+     "expected": 3.352999668544912
+    }
+   ],
+   "event_windows_with_spike": 0,
+   "windows_with_spike": 225,
+   "windows": 27153,
+   "p_holm": 0.02,
+   "events_masked": 55,
+   "events_removed": 0,
+   "events_added": 1,
+   "fraction_removed": 0.0,
+   "rate_per_24h_obs": 0.45880707799602316,
+   "rate_masked_per_24h_obs": 0.4673035053663199
+  },
+  "09_Fish_Hoek | ST300_201650217_ST201650217.1.96000": {
+   "events": 22,
+   "p": 0.024,
+   "top_minutes": [
+    {
+     "minute": 20,
+     "events": 3,
+     "expected": 1.526114135914499
+    },
+    {
+     "minute": 10,
+     "events": 3,
+     "expected": 1.5837870538415004
+    },
+    {
+     "minute": 40,
+     "events": 2,
+     "expected": 1.7257511595079653
+    }
+   ],
+   "event_windows_with_spike": 0,
+   "windows_with_spike": 16,
+   "windows": 4959,
+   "p_holm": 0.192,
+   "events_masked": 22,
+   "events_removed": 0,
+   "events_added": 0,
+   "fraction_removed": 0.0,
+   "rate_per_24h_obs": 0.6432617921176065,
+   "rate_masked_per_24h_obs": 0.6432617921176065
+  },
+  "13_Saldhana_Bay | ST300_5344_ST5344.1.96000": {
+   "events": 14,
+   "p": 0.881,
+   "top_minutes": [
+    {
+     "minute": 59,
+     "events": 1,
+     "expected": 0.4029520295202952
+    },
+    {
+     "minute": 44,
+     "events": 1,
+     "expected": 0.4752767527675277
+    },
+    {
+     "minute": 2,
+     "events": 1,
+     "expected": 0.2204182041820418
+    }
+   ],
+   "event_windows_with_spike": 0,
+   "windows_with_spike": 37,
+   "windows": 4065,
+   "p_holm": 1.0,
+   "events_masked": 15,
+   "events_removed": 0,
+   "events_added": 1,
+   "fraction_removed": 0.0,
+   "rate_per_24h_obs": 0.3309692671394799,
+   "rate_masked_per_24h_obs": 0.35460992907801414
+  },
+  "13_Saldhana_Bay | ST500_5350_ST500_5350.1.48000": {
+   "events": 11,
+   "p": 0.741,
+   "top_minutes": [
+    {
+     "minute": 59,
+     "events": 1,
+     "expected": 0.2051489965538212
+    },
+    {
+     "minute": 49,
+     "events": 1,
+     "expected": 0.16055138860733834
+    },
+    {
+     "minute": 13,
+     "events": 1,
+     "expected": 0.17170079059395907
+    }
+   ],
+   "event_windows_with_spike": 0,
+   "windows_with_spike": 36,
+   "windows": 4933,
+   "p_holm": 1.0,
+   "events_masked": 11,
+   "events_removed": 0,
+   "events_added": 0,
+   "fraction_removed": 0.0,
+   "rate_per_24h_obs": 0.21460215956971182,
+   "rate_masked_per_24h_obs": 0.21460215956971182
+  },
+  "03_Cape_Recife | 8210_ST600_8210.1.48000": {
+   "events": 0,
+   "events_masked": 0,
+   "events_removed": 0,
+   "events_added": 0,
+   "fraction_removed": 0.0,
+   "rate_per_24h_obs": 0.0,
+   "rate_masked_per_24h_obs": 0.0
+  },
+  "04_Bird_Island | URN.BirdIsland.2022_6509.1.24000": {
+   "events": 5,
+   "events_masked": 5,
+   "events_removed": 0,
+   "events_added": 0,
+   "fraction_removed": 0.0,
+   "rate_per_24h_obs": 0.15522259351083323,
+   "rate_masked_per_24h_obs": 0.15522259351083323
+  },
+  "04_Bird_Island | URN_8321_8321.1.12000": {
+   "events": 0,
+   "events_masked": 0,
+   "events_removed": 0,
+   "events_added": 0,
+   "fraction_removed": 0.0,
+   "rate_per_24h_obs": 0.0,
+   "rate_masked_per_24h_obs": 0.0
+  },
+  "06_Riy_Banks | 8230_ST600_8230.1.48000": {
+   "events": 0,
+   "events_masked": 0,
+   "events_removed": 0,
+   "events_added": 0,
+   "fraction_removed": 0.0,
+   "rate_per_24h_obs": 0.0,
+   "rate_masked_per_24h_obs": 0.0
+  },
+  "09_Fish_Hoek | ST300_5344_ST5344.1.96000": {
+   "events": 1,
+   "events_masked": 1,
+   "events_removed": 0,
+   "events_added": 0,
+   "fraction_removed": 0.0,
+   "rate_per_24h_obs": 0.3195739014647137,
+   "rate_masked_per_24h_obs": 0.3195739014647137
+  },
+  "10_Sea_Point | ST300_201650217_ST201650217.1.96000": {
+   "events": 1,
+   "events_masked": 1,
+   "events_removed": 0,
+   "events_added": 0,
+   "fraction_removed": 0.0,
+   "rate_per_24h_obs": 0.39344262295081966,
+   "rate_masked_per_24h_obs": 0.39344262295081966
+  }
+ },
+ "all": {
+  "events": 690,
+  "events_masked": 826,
+  "removed": 0,
+  "added": 136,
+  "event_windows_with_spike": 3,
+  "windows_with_spike": 14395
+ },
+ "flagged": [
+  "01_Richards_Bay | 201383949_Richards_Bay_201383949.1.24000",
+  "07_St_Francis | SM2M_Cape_StFrancis_SM2M.1.48000"
+ ]
+}

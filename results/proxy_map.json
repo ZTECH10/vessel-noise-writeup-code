@@ -1,0 +1,338 @@
+{
+ "windows": 131500,
+ "proxy_fraction_of_windows": 0.2451254752851711,
+ "p_proxy_given_event": 0.28840579710144926,
+ "p_event_given_proxy": 0.006173605509710244,
+ "p_event_given_no_proxy": 0.004946305885197348,
+ "events": 690,
+ "proxy_windows": 32234,
+ "stations": {
+  "01_Richards_Bay": {
+   "windows": 66225,
+   "proxy_fraction_of_windows": 0.2960966402416006,
+   "proxy": {
+    "per_obs_hour": 1.1855215109670865,
+    "ci95": [
+     1.1438472165705693,
+     1.2295014507343986
+    ],
+    "day_clusters": 742,
+    "count": 19609
+   },
+   "events": {
+    "per_obs_hour": 0.025996952915286205,
+    "ci95": [
+     0.023136030558436837,
+     0.029128812072033987
+    ],
+    "day_clusters": 742,
+    "count": 430
+   },
+   "events_held_out": {
+    "per_obs_hour": 0.033944724102682795,
+    "ci95": [
+     0.024825611591589275,
+     0.043621510969994275
+    ],
+    "day_clusters": 111,
+    "count": 88
+   },
+   "held_out_windows": 10395,
+   "p_proxy_given_event": 0.3372093023255814,
+   "p_event_given_proxy": 0.007394563720740477
+  },
+  "02_Durban": {
+   "windows": 2976,
+   "proxy_fraction_of_windows": 0.22748655913978494,
+   "proxy": {
+    "per_obs_hour": 0.9099462365591398,
+    "ci95": [
+     0.7634408602150538,
+     1.0685819892473118
+    ],
+    "day_clusters": 31,
+    "count": 677
+   },
+   "events": {
+    "per_obs_hour": 0.01881720430107527,
+    "ci95": [
+     0.009408602150537635,
+     0.02956989247311828
+    ],
+    "day_clusters": 31,
+    "count": 14
+   },
+   "events_held_out": {
+    "per_obs_hour": 0.0625,
+    "ci95": null,
+    "day_clusters": 4,
+    "count": 6
+   },
+   "held_out_windows": 384,
+   "p_proxy_given_event": 0.21428571428571427,
+   "p_event_given_proxy": 0.004431314623338257
+  },
+  "03_Cape_Recife": {
+   "windows": 455,
+   "proxy_fraction_of_windows": 0.1076923076923077,
+   "proxy": {
+    "per_obs_hour": 0.497041420118343,
+    "ci95": [
+     0.2948153168417484,
+     0.7404902789518171
+    ],
+    "day_clusters": 19,
+    "count": 49
+   },
+   "events": {
+    "per_obs_hour": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "day_clusters": 19,
+    "count": 0
+   },
+   "events_held_out": null,
+   "held_out_windows": 0,
+   "p_proxy_given_event": null,
+   "p_event_given_proxy": 0.0
+  },
+  "04_Bird_Island": {
+   "windows": 3165,
+   "proxy_fraction_of_windows": 0.4663507109004739,
+   "proxy": {
+    "per_obs_hour": 1.8657958495733697,
+    "ci95": [
+     1.6552024983677522,
+     2.0588692024912523
+    ],
+    "day_clusters": 66,
+    "count": 1476
+   },
+   "events": {
+    "per_obs_hour": 0.006320446644896239,
+    "ci95": [
+     0.0012428761192371275,
+     0.01349865469045848
+    ],
+    "day_clusters": 66,
+    "count": 5
+   },
+   "events_held_out": {
+    "per_obs_hour": 0.03189368770764119,
+    "ci95": [
+     0.005954198473282451,
+     0.06640101646067152
+    ],
+    "day_clusters": 11,
+    "count": 4
+   },
+   "held_out_windows": 502,
+   "p_proxy_given_event": 0.6,
+   "p_event_given_proxy": 0.0020325203252032522
+  },
+  "05_St_Croix_Island": {
+   "windows": 16707,
+   "proxy_fraction_of_windows": 0.15239121326390137,
+   "proxy": {
+    "per_obs_hour": 0.6096183699612504,
+    "ci95": [
+     0.5581207085758206,
+     0.6629964185291626
+    ],
+    "day_clusters": 291,
+    "count": 2546
+   },
+   "events": {
+    "per_obs_hour": 0.033042943854930305,
+    "ci95": [
+     0.025139106009320542,
+     0.041159027627238685
+    ],
+    "day_clusters": 291,
+    "count": 138
+   },
+   "events_held_out": {
+    "per_obs_hour": 0.07464178607130956,
+    "ci95": [
+     0.047819046095219635,
+     0.10807236620434994
+    ],
+    "day_clusters": 51,
+    "count": 56
+   },
+   "held_out_windows": 3001,
+   "p_proxy_given_event": 0.2028985507246377,
+   "p_event_given_proxy": 0.010997643362136685
+  },
+  "06_Riy_Banks": {
+   "windows": 316,
+   "proxy_fraction_of_windows": 0.0379746835443038,
+   "proxy": {
+    "per_obs_hour": 0.17526777020447898,
+    "ci95": [
+     0.07166746297181079,
+     0.3096832050966972
+    ],
+    "day_clusters": 14,
+    "count": 12
+   },
+   "events": {
+    "per_obs_hour": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "day_clusters": 14,
+    "count": 0
+   },
+   "events_held_out": null,
+   "held_out_windows": 0,
+   "p_proxy_given_event": null,
+   "p_event_given_proxy": 0.0
+  },
+  "07_St_Francis": {
+   "windows": 27153,
+   "proxy_fraction_of_windows": 0.11663536257503775,
+   "proxy": {
+    "per_obs_hour": 1.1211743950720727,
+    "ci95": [
+     1.0381870187701305,
+     1.1983474323547874
+    ],
+    "day_clusters": 476,
+    "count": 3167
+   },
+   "events": {
+    "per_obs_hour": 0.01911696158316764,
+    "ci95": [
+     0.01346868423061676,
+     0.0257625392744681
+    ],
+    "day_clusters": 476,
+    "count": 54
+   },
+   "events_held_out": {
+    "per_obs_hour": 0.07070707070707075,
+    "ci95": [
+     0.04040404040404042,
+     0.10612373737373737
+    ],
+    "day_clusters": 66,
+    "count": 28
+   },
+   "held_out_windows": 3360,
+   "p_proxy_given_event": 0.12962962962962962,
+   "p_event_given_proxy": 0.0022102936532996525
+  },
+  "09_Fish_Hoek": {
+   "windows": 5261,
+   "proxy_fraction_of_windows": 0.3227523284546664,
+   "proxy": {
+    "per_obs_hour": 1.895265556692402,
+    "ci95": [
+     1.7544228200187064,
+     2.0383520349782094
+    ],
+    "day_clusters": 73,
+    "count": 1698
+   },
+   "events": {
+    "per_obs_hour": 0.025672030508789898,
+    "ci95": [
+     0.014487134571971491,
+     0.037432596959743866
+    ],
+    "day_clusters": 73,
+    "count": 23
+   },
+   "events_held_out": {
+    "per_obs_hour": 0.06247830614370015,
+    "ci95": [
+     0.02082971706300991,
+     0.11450381679389322
+    ],
+    "day_clusters": 8,
+    "count": 6
+   },
+   "held_out_windows": 576,
+   "p_proxy_given_event": 0.2608695652173913,
+   "p_event_given_proxy": 0.0035335689045936395
+  },
+  "10_Sea_Point": {
+   "windows": 244,
+   "proxy_fraction_of_windows": 0.20901639344262296,
+   "proxy": {
+    "per_obs_hour": 0.8360655737704918,
+    "ci95": null,
+    "day_clusters": 3,
+    "count": 51
+   },
+   "events": {
+    "per_obs_hour": 0.01639344262295082,
+    "ci95": null,
+    "day_clusters": 3,
+    "count": 1
+   },
+   "events_held_out": {
+    "per_obs_hour": 0.01639344262295082,
+    "ci95": null,
+    "day_clusters": 3,
+    "count": 1
+   },
+   "held_out_windows": 244,
+   "p_proxy_given_event": 0.0,
+   "p_event_given_proxy": 0.0
+  },
+  "13_Saldhana_Bay": {
+   "windows": 8998,
+   "proxy_fraction_of_windows": 0.327739497666148,
+   "proxy": {
+    "per_obs_hour": 1.313361489871811,
+    "ci95": [
+     1.2221552197984324,
+     1.4077828132127448
+    ],
+    "day_clusters": 104,
+    "count": 2949
+   },
+   "events": {
+    "per_obs_hour": 0.01113395634004587,
+    "ci95": [
+     0.006870902767195516,
+     0.015848301494892504
+    ],
+    "day_clusters": 104,
+    "count": 25
+   },
+   "events_held_out": {
+    "per_obs_hour": 0.0146864444118079,
+    "ci95": [
+     0.00325182543715618,
+     0.026294356854374545
+    ],
+    "day_clusters": 18,
+    "count": 5
+   },
+   "held_out_windows": 1365,
+   "p_proxy_given_event": 0.28,
+   "p_event_given_proxy": 0.002373685995252628
+  }
+ },
+ "spearman_proxy_vs_events (all stations)": {
+  "rho": 0.3161108827136336,
+  "p": 0.3735613327078875,
+  "n": 10
+ },
+ "spearman_proxy_vs_events (stations with >= 30 days)": {
+  "rho": -0.42857142857142866,
+  "p": 0.3373683110858241,
+  "n": 7
+ },
+ "spearman_proxy_vs_held_out_events": {
+  "rho": -0.4047619047619048,
+  "p": 0.3198886412288164,
+  "n": 8
+ }
+}

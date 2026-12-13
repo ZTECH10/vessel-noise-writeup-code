@@ -1,0 +1,31 @@
+{
+ "source": "main repository docs/results/ais_check_all.csv (column mmsi_within_4km: distinct AIS vessels within 4 km of the VTUAD hydrophone during the clip)",
+ "source_file": "ais_check_all.csv",
+ "rows": 525,
+ "groups": {
+  "bg-labelled vessel-archive": {
+   "clips": 22,
+   "with_ais_vessel_within_4km": 21,
+   "without": 1
+  },
+  "strict ambient (negative control)": {
+   "clips": 16,
+   "with_ais_vessel_within_4km": 0,
+   "without": 16
+  },
+  "vessel (all)": {
+   "clips": 487,
+   "with_ais_vessel_within_4km": 470,
+   "without": 17,
+   "without_by_label": {
+    "pleasurecraft": 8,
+    "cargo": 2,
+    "tug": 2,
+    "passengership": 2,
+    "sailing": 1,
+    "fishing": 1,
+    "tanker": 1
+   }
+  }
+ }
+}

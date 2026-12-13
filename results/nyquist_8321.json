@@ -1,0 +1,69 @@
+{
+ "recorders": [
+  "URN_8321_8321.1.12000"
+ ],
+ "units": {
+  "04_Bird_Island | URN_8321_8321.1.12000": {
+   "windows": 72,
+   "reproduce_max_abs_diff_share": 2.2737367544323206e-12,
+   "reproduce_max_abs_diff_evidence": 1.4551915228366852e-10,
+   "share_mean_before": 1.2426245079207496e-07,
+   "share_mean_after": 1.7363883841881034e-07,
+   "share_q999_before": 2.4944437738554415e-06,
+   "share_q999_after": 3.6459473449212965e-06,
+   "evidence_mean_before": 1.1729676411202187e-05,
+   "evidence_mean_after": 1.7686747014522552e-05,
+   "evidence_max_abs_change": 4.907719358016038e-05,
+   "events_before": 0,
+   "events_after": 0,
+   "events_kept": 0,
+   "events_lost": 0,
+   "events_new": 0
+  },
+  "05_St_Croix_Island | URN_8321_8321.1.12000": {
+   "windows": 9027,
+   "reproduce_max_abs_diff_share": 1.3504177331924438e-08,
+   "reproduce_max_abs_diff_evidence": 1.5050172805786133e-06,
+   "share_mean_before": 0.0002813971331406287,
+   "share_mean_after": 0.0006406473694369197,
+   "share_q999_before": 0.015149648193270073,
+   "share_q999_after": 0.04086611047387123,
+   "evidence_mean_before": 0.015874344004313864,
+   "evidence_mean_after": 0.030357029289007187,
+   "evidence_max_abs_change": 0.8887213543057442,
+   "events_before": 29,
+   "events_after": 95,
+   "events_kept": 17,
+   "events_lost": 12,
+   "events_new": 78
+  }
+ },
+ "station_rate_per_24h_obs": {
+  "04_Bird_Island": {
+   "before": 0.15169071947750973,
+   "after": 0.15169071947750973,
+   "events_before": 5,
+   "events_after": 5
+  },
+  "05_St_Croix_Island": {
+   "before": 0.4137551230530403,
+   "after": 0.7930306525183272,
+   "events_before": 72,
+   "events_after": 138
+  }
+ },
+ "all_events_before": 624,
+ "all_events_after": 690,
+ "heldout_false_alarm_12k_unit": {
+  "bands blanked": {
+   "no_ship": 172,
+   "false_alarm": 0.040697674418604654,
+   "hit": 0.9904397705544933
+  },
+  "bands finite": {
+   "no_ship": 159,
+   "false_alarm": 0.025157232704402517,
+   "hit": 0.9832402234636871
+  }
+ }
+}

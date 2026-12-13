@@ -1,0 +1,119 @@
+{
+ "applied_on": "corrected windows (R1 Nyquist fix)",
+ "rules": [
+  {
+   "rule": "Weekly cycle: signature = pooled p < .05 with no level cycle; null = pooled p >= .05",
+   "outcome": {
+    "pooled_p_free": 0.3233383308345827,
+    "pooled_p_within_week": 0.19640179910044978,
+    "level_p_within_week": 0.7446276861569215
+   },
+   "forced_wording": "Null: event rates show no weekly cycle.",
+   "departure": "Within-week shuffle added after the level control came out at p ~ 1 (round 1); exploratory."
+  },
+  {
+   "rule": "Passage shape: null = effect-size intervals include 0",
+   "outcome": {
+    "peak_to_edge": {
+     "difference": -2.261445278788894,
+     "ci95": [
+      -2.6327743798529504,
+      -1.90764057801298
+     ]
+    },
+    "centrality": {
+     "difference": 0.044968944099378884,
+     "ci95": [
+      0.02035242199259541,
+      0.06945048019207682
+     ]
+    },
+    "symmetry": {
+     "difference": 0.025502144721940696,
+     "ci95": [
+      -0.004878685798857964,
+      0.0578995368197925
+     ]
+    },
+    "single_rise_fall": {
+     "difference": 0.003188405797101451,
+     "ci95": [
+      -0.03701381084313455,
+      0.04218024573192171
+     ]
+    },
+    "breadth": {
+     "difference": 1.0214492753623188,
+     "ci95": [
+      0.2536940931347015,
+      1.7563411587687927
+     ]
+    }
+   },
+   "forced_wording": "Null for symmetry, single_rise_fall; peak-to-edge rise smaller in events (opposite of the expected sign); events broader in frequency and slightly more central. Read as: events do not look more like passages than matched windows.",
+   "departure": null
+  },
+  {
+   "rule": "Edge artefacts: effects that do not survive the 24-h trim with Holm p < .05 are called recording-schedule artefacts and lose any human-activity reading; effects that survive are supporting evidence only",
+   "outcome": {
+    "weekly_untrimmed_holm_sig": {
+     "01_Richards_Bay | 5708_Richards_Bay_5708.1.24000": 0.03596403596403597
+    },
+    "weekly_trimmed_holm_sig": {},
+    "hourly_untrimmed_holm_sig": {
+     "01_Richards_Bay | 201383949_Richards_Bay_201383949.1.24000": 0.008991008991008992,
+     "01_Richards_Bay | 5708_Richards_Bay_5708.1.24000": 0.017982017982017984,
+     "05_St_Croix_Island | URN_8321_8321.1.12000": 0.008991008991008992,
+     "07_St_Francis | SM2M_Cape_StFrancis_SM2M.1.48000": 0.013986013986013986
+    },
+    "hourly_trimmed_holm_sig": {
+     "07_St_Francis | SM2M_Cape_StFrancis_SM2M.1.48000": [
+      0.02997002997002997,
+      9
+     ]
+    },
+    "pooled_06h_untrimmed": {
+     "peak_hour": 6,
+     "peak_pct": 0.9749052175482938,
+     "pct_06": 0.9749052175482938,
+     "median_pct": 0.47068947435382247
+    },
+    "pooled_06h_trimmed": {
+     "peak_hour": 6,
+     "peak_pct": 0.8999181892555222,
+     "pct_06": 0.8999181892555222,
+     "median_pct": 0.5106643471750933
+    }
+   },
+   "forced_wording": "Weekday effects: none survives the trim; any untrimmed weekday excess is described as a recording-schedule artefact, with no human-activity reading. Hour of day: 07_St_Francis (peak 09:00, Holm 0.030) survive the trim: supporting evidence only; all other daily peaks, including the pooled 06:00 peak, are described as recording-schedule artefacts.",
+   "departure": "Round 1 wrote \"not an artefact of when the recorder was switched on\" for the Richards Bay Sunday excess although Holm was .066; that sentence is withdrawn under this rule."
+  },
+  {
+   "rule": "Station rates: if edge windows inflate station rates, Table 2 uses trimmed rates",
+   "outcome": {
+    "pooled_untrimmed": 0.5821570277180804,
+    "pooled_trimmed": 0.5849668201610996,
+    "stations_changed_over_15pct": {
+     "05_St_Croix_Island": {
+      "untrimmed": 0.7930306525183272,
+      "trimmed_24h": 0.9520958083832336
+     },
+     "10_Sea_Point": {
+      "untrimmed": 0.39344262295081966,
+      "trimmed_24h": 0.0
+     },
+     "13_Saldhana_Bay": {
+      "untrimmed": 0.2672149521611009,
+      "trimmed_24h": 0.20557812358048566
+     }
+    },
+    "stations_without_trimmed_windows": [
+     "04_Bird_Island",
+     "06_Riy_Banks"
+    ]
+   },
+   "forced_wording": "Table 2 reports the 24-h-trimmed rate next to the untrimmed one; stations whose recordings come in segments of at most two days have no trimmed rate.",
+   "departure": "Round 1 kept untrimmed rates in Table 2 although St Croix and Saldanha Bay fell by more than 15% after trimming; corrected here."
+  }
+ ]
+}

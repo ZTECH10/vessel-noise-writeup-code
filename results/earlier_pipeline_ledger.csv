@@ -1,0 +1,87 @@
+# Earlier-pipeline ledger (R13). Numbers REPORTED from our working records for model families other than the write-up ensemble [G3]; they are NOT reproduced by the code in this archive. Transcribed from docs/mining/SYNTHESIS.md section 2 (9 Dec 2026), which cites the session records named in "source". [K] = earlier pipeline, same network design (old2), recipe of slot 25 and relatives, trained independently; [B2]/[B2h]/[B2m]/[XR] = other fresh-pipeline models. HOME = our own held-out mixtures; BOARD = public leaderboard (used for selection). n blank = not recorded in the synthesis.
+value,quantity,family,condition,n,source
+0.025,RMSE of added share,K,HOME seen backgrounds,,M2
+0.028,RMSE of added share,K,HOME withheld periods,,M2
+0.045,RMSE of added share,K,HOME unheard station,,M2
+1.73,paired error ratio (unheard station / seen),K,HOME,,M2
+1.81,paired error ratio (unheard station / seen),K,HOME (second pairing),,M2
+0.146,RMSE of added share,K,HOME one station group; simulator blanked bands that are real in the data,,R1 lessons / FINDINGS #9
+0.0152,RMSE of added share,K,HOME same station group after the blanking fix,,R1 lessons / FINDINGS #9
+0.020,RMSE of added share,K,unseen-vessel test: library clip,,L140 / L259
+0.17,RMSE of added share,K,unseen-vessel test: other clip of the same vessel (same day),,L140 / L259
+0.19,RMSE of added share,K,unseen-vessel test: new vessel,,L140 / L259
+0.194,RMSE of added share,K,real ONC archive passages,553 passages / 393 vessels,L140 / L259
+0.018,RMSE of added share,K,library clips (same comparison),,L140 / L259
+0.019,RMSE of added share,B2,HOME,,F1 / R3
+0.060,RMSE (1 - score),B2,BOARD,,F1 / R3
+0.0165,RMSE of added share,XR,HOME,,F1 / R3
+0.046,RMSE (1 - score),XR,BOARD,,F1 / R3
+0.78-0.89,share of board squared error outside our simulated worlds,K/B2/XR,HOME vs BOARD,,M2 / M3 / F1
+1.47e-4,MSE,K,world built literally from the organisers' text,,M4
+16.3e-4,MSE,K,BOARD (same file),,M4
+0.050,RMSE,K,HOME unseen station (early proxy),,L93
+0.058,RMSE (1 - score),K,BOARD (same period),,L93
+-40%,change in unseen-station error from station remedies,K,HOME,,L95 (overturned)
+-7%,change in board error from the same remedies,K,BOARD,,L95 (overturned)
+0.034,RMSE of added share,B2rx,HOME,,M1
+0.904,score (1 - RMSE),B2rx,BOARD,,M1
+6 of 9,recipe pairs ranked in the board's order by HOME,K/B2,HOME vs BOARD,9 pairs,M1
+0.00-0.06,correlation of HOME change with BOARD change,K,6-7 uploads,6-7,M6
+0.08-0.19,HOME difference on a 22-clip label question,B2,HOME,,F1
+0.0036,BOARD difference on the same question,B2,BOARD,,F1
+0.133-0.171,RMSE of added share,K,learned baseline: boosted trees on band features,,M2 / M3
+0.025-0.045,RMSE of added share,K,network (same comparison),,M2 / M3
+0.757,score,K,BOARD energy-only file,,M3
+0.754,score,K,BOARD all zeros,,M3
++0.31 to +0.45,bias of the excess-energy rule,K,HOME,,L271
+0.274 / 0.203 / 0.182 / 0.146,RMSE on unseen vessels,K,learning curve at 33 / 66 / 93 / 144 training vessels,,M2
+0.646,predicted / true share for unseen loud ships,K,unseen vessels,,L259
+18%,unseen loud ships refused,K,unseen vessels,,L259
+0.82,AUC (distance to nearest library clip: refused vs counted),K,unseen vessels,,L261
+1.97 vs 1.82,mean distance (dB): archive passages to library vs library to library,K,unseen vessels,,M6
+0.0212,RMSE,K,spectral slide +-0.25 band,,M4
+0.0725,RMSE,K,spectral slide +-0.5 band,,M4
+0.0026,mean predicted share,K,its own 38 non-ship recordings,,M7 / L322
+0.248,mean predicted share,K,held-out ONC ambient,,M7 / L322
+68.5%,windows > 0.02,K,held-out ONC ambient,,M7 / L322
+0.140,mean predicted share,K,never-used NOAA recordings,,M7 / L322
+0.027,mean predicted share,K,NOAA after varying non-ship sound in training,,M7
+0.187,mean predicted share,B2h,6 held-out non-ship clips,,F1 / R3
+0.006,mean predicted share,B2h,seen non-ship clips,,F1 / R3
+0.8239,score,B2h,BOARD,,F1 / R3
+0.9323,score,B2 (single seed),BOARD,,F1 / R3
+0.007 -> 0.178,mean predicted share for 1 -> 5 non-ship pieces,B2,HOME,,F1
++0.0035,BOARD change from 1-3 pieces (B2m),B2m,BOARD,,F1
+0.819 -> 0.861,leaderboard diagnostic detection AUC,B2 -> B2m,BOARD,,F1
+0.51,AUC unseen passage minute vs ambient minute,data (fresh single-minute classifier),one-minute one-third-octave,,SYNTHESIS 2c
+0.88,AUC VTUAD vs SA spectra,data (same classifier),one-minute one-third-octave,,SYNTHESIS 2c
+0.19 -> 0.07,RMSE on unseen ships after training on 2651 archive passages / 490 vessels,K,unseen vessels,,M6
++35-40%,error increase on familiar library clips (same change),K,library clips,,M6
+0.0007,mean predicted share,K,6000 held-out SA windows with nothing added,6000,L321
+0 of 1427,windows reaching P(>0.15),K,Richards Bay unheard fold; windows with > 10 dB low-band rises,1427,M5
+0.014-0.026,RMS difference of predictions between two rebuilds of one recipe,K/B2,HOME,,M2 / M7 / F1
+0.005-0.008,BOARD difference 1 vs 3 seeds,K,BOARD,,SYNTHESIS 2e
+0.004,score difference from which public rows,K,BOARD,,M5
+18 of 28,null closures below the 0.004 floor,K,BOARD,28,M5
+0.994-0.999,correlation of member errors,K,HOME,,R1 / M6
+52-70%,truth outside all 32 models in the most-disputed windows,K,HOME,,R1 / M6
+8%,unseen-ship windows with truth inside the model range,K,unseen vessels,,L259
+0.63,correlation of family disagreement with error,B2 families,HOME,,F1
+0.9448 / 0.9465 / 0.9450,score,G1 / G3 / G4 (old2; uncounted sound in 40% / 80% / 100% of windows),BOARD,,F1 (12-07 19:56; 12-08 16:46)
+21 of 22,VTUAD 'background'-labelled vessel-folder clips with an AIS-tracked ship within 4 km (ONC AIS),data (label audit),VTUAD v1.3.2,22,R1 L4 / L40; R2 records (11-04 to 11-15); SYNTHESIS section 6
+17 of 487,VTUAD vessel-labelled clips with no AIS-tracked ship within 4 km (ONC AIS),data (label audit),VTUAD v1.3.2,487,SYNTHESIS section 6 (from the main repo's ais_check files)
+0.680,score,K (plain CNN without uncounted sound),BOARD,,R2 records / SYNTHESIS section 6
+0.7539,score,all zeros,BOARD,,R2 records / SYNTHESIS section 6
+0.867,score,K (after teaching uncounted ambient),BOARD,,R2 records / SYNTHESIS section 6
+13-47%,windows with >= 2 consecutive minutes > 3 dB above the window median (model-free proxy) at most recorders; 2-11% at quiet ones,data (no model),released SA data,,fresh DESIGN.md fact 6
+0.0025,max abs difference in predicted share: a GPU (Modal L4) rebuild vs the same model built on CPU (B2rx2); CPU rebuild identical (0.0),B2,GPU vs CPU training,,vessel-fresh DESIGN.md (update 7 Dec 13:25 EST)
+0.83 / 0.93,"Spearman rho, home vs public-board ranking of 17 board uploads (seeds 2-4)",fresh-route families (B2mav and others),HOME base world / HOME with sub-minute passage offsets,17,"docs/FINDINGS_BATCH.md #45 (vessel-fresh RESULTS.md, 10 Dec)"
+1.7x (0.022-0.026 -> 0.036-0.043),home RMSE of base families on windows with sub-minute passage offsets (board 0.046),fresh-route base families,HOME offset world,,docs/FINDINGS_BATCH.md #46 (10 Dec)
+0.43-0.57 (0.27 rescaled),RMSE of a training-free noise-floor estimator; best blend weight with the network 0,no model (estimator),HOME,,docs/FINDINGS_BATCH.md #47 (9 Dec)
+1.7-1.8,"RMSE ratio unheard station / seen (main route: seen .0168, withheld .0194, unheard .0307)",K,HOME unheard station,,docs/FINDINGS_BATCH.md item 6
+0.040,"RMSE (1 - score) of our best leaderboard file: 1 - 0.9596 (32-model per-cell median, main route, slot 25, 15 Nov)",K,BOARD,,results/board.json team_best_clean
+0.036,"RMSE (1 - score) of the team best leaderboard file sub_XT2m.csv: public 0.964114 (per-panel median of the timing-offset families G7, G8, G10, T10, G11, T11)",fresh-route XT2m,BOARD,,"vessel-fresh RESULTS.md ""11 Dec 2026 ... XT2m on the board""; sub_XT2m.csv"
+0.0462 against 0.0458,home error of the reference file XR in the j_ot + more scattered blank cells world (home score 0.9538) vs its board error (0.9542),fresh-route XR,HOME judge world vs BOARD,,"vessel-fresh RESULTS.md ""10 Dec 2026 ... round 11 blank-cell judge worlds"""
+0.98,"Spearman rho, home judge world (j_ot + more scattered blank cells) vs board, 19 board files (137/141 clear pairs)",fresh-route families,HOME judge world vs BOARD,19,"vessel-fresh RESULTS.md ""round 11 blank-cell judge worlds"" and ""round 9 judge refresh (19 board points)"""
++0.0073,board score step XT vs XR (0.9542 -> 0.961543): dropping families trained without timing offsets,"fresh-route XT, XR",BOARD,,"vessel-fresh RESULTS.md ""10 Dec 2026 ... XT and XT2 on the board""; sub_XT.csv, sub_XR.csv"
+-0.0003,board score step XT2G14m vs XT2m (0.964114 -> 0.963836): adding the blank-cell-trained family G14,fresh-route XT2G14m,BOARD,,"vessel-fresh RESULTS.md ""11 Dec 2026 ... XT2G14m on the board""; sub_XT2G14m.csv"
